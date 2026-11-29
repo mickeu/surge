@@ -1,4 +1,4 @@
-# NAME: Global_All
+# NAME: Proxy
 # MAINTAINER: mickeu
 # UPDATED: 2026-11-29
 DOMAIN,1password.drift.click
@@ -44,6 +44,7 @@ DOMAIN,firstsearch.oclc.org
 DOMAIN,github-api.arkoselabs.com
 DOMAIN,gog-cdn-lumen.secure2.footprint.net
 DOMAIN,gog.qtlglb.com
+DOMAIN,gss0.bdstatic.com
 DOMAIN,hb4bbbbb.pmhcjk.com
 DOMAIN,holoxx.f5.si
 DOMAIN,hpstore.corpmerchandise.com
@@ -54,6 +55,7 @@ DOMAIN,lgelectronics.122.2o7.net
 DOMAIN,linkedin.sc.omtrdc.net
 DOMAIN,live-patreon-marketing.pantheonsite.io
 DOMAIN,login.microsoftonline.com
+DOMAIN,m.hotmail.com
 DOMAIN,medone-education.thieme.com
 DOMAIN,muse.jhu.edu
 DOMAIN,nationalaustraliaban.tt.omtrdc.net
@@ -103,9 +105,13 @@ DOMAIN,rsshub.umzzz.com
 DOMAIN,rsshub.woodland.cafe
 DOMAIN,rsshub2.asailor.org
 DOMAIN,rt.services.visualstudio.com
+DOMAIN,ss0.bdstatic.com
 DOMAIN,standchartbank.sc.omtrdc.net
 DOMAIN,standchartbank.tt.omtrdc.net
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
+DOMAIN,stun.chat.bilibili.com
+DOMAIN,stun.hitv.com
+DOMAIN,stun.miwifi.com
 DOMAIN,tesla-cdn.thron.com
 DOMAIN,time.windows.com
 DOMAIN,translomatic.foxfortmobile.com
@@ -922,6 +928,7 @@ DOMAIN-SUFFIX,accountkit.com
 DOMAIN-SUFFIX,accountpaypal.com
 DOMAIN-SUFFIX,accountpaypal.net
 DOMAIN-SUFFIX,accountpaypal.org
+DOMAIN-SUFFIX,accounts.google.com
 DOMAIN-SUFFIX,accounts.googlers.com
 DOMAIN-SUFFIX,accross.ac.uk
 DOMAIN-SUFFIX,accs.ac.uk
@@ -2669,6 +2676,7 @@ DOMAIN-SUFFIX,auricularesbeatsbaratosshop.com
 DOMAIN-SUFFIX,auricularesbeatsmarkt.com
 DOMAIN-SUFFIX,auroraoss.com
 DOMAIN-SUFFIX,ausbeatsbydrdre.com
+DOMAIN-SUFFIX,auth.googleapis.com
 DOMAIN-SUFFIX,authorxml.com
 DOMAIN-SUFFIX,authpass.app
 DOMAIN-SUFFIX,authy.com
@@ -4089,6 +4097,7 @@ DOMAIN-SUFFIX,blinw.com
 DOMAIN-SUFFIX,blip.tv
 DOMAIN-SUFFIX,blizzak-juken.jp
 DOMAIN-SUFFIX,blms.ac.uk
+DOMAIN-SUFFIX,blob.core.windows.net
 DOMAIN-SUFFIX,blockcast.it
 DOMAIN-SUFFIX,blockchain.com
 DOMAIN-SUFFIX,blockchair.com
@@ -5052,6 +5061,7 @@ DOMAIN-SUFFIX,brotli.org
 DOMAIN-SUFFIX,brourou.com
 DOMAIN-SUFFIX,browser.kagi.com
 DOMAIN-SUFFIX,browser.run
+DOMAIN-SUFFIX,browserleaks.com
 DOMAIN-SUFFIX,brox-coll.ac.uk
 DOMAIN-SUFFIX,broxtowe.ac.uk
 DOMAIN-SUFFIX,brucewang.net
@@ -6922,6 +6932,7 @@ DOMAIN-SUFFIX,coova.org
 DOMAIN-SUFFIX,copac.ac.uk
 DOMAIN-SUFFIX,copilot-stg.com
 DOMAIN-SUFFIX,copilot.com
+DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,copim.ac.uk
 DOMAIN-SUFFIX,copior.ac.uk
 DOMAIN-SUFFIX,copro.pw
@@ -10215,6 +10226,7 @@ DOMAIN-SUFFIX,fanhaolou.com
 DOMAIN-SUFFIX,fanhowab.buzz
 DOMAIN-SUFFIX,fank.ru
 DOMAIN-SUFFIX,fanleakstoday.com
+DOMAIN-SUFFIX,fanmingming.cn
 DOMAIN-SUFFIX,fanqiang.network
 DOMAIN-SUFFIX,fanqiang.tk
 DOMAIN-SUFFIX,fanqiangdang.com
@@ -10621,6 +10633,7 @@ DOMAIN-SUFFIX,firebase.com
 DOMAIN-SUFFIX,firebase.dev
 DOMAIN-SUFFIX,firebase.io
 DOMAIN-SUFFIX,firebaseapp.com
+DOMAIN-SUFFIX,firebaseio.com
 DOMAIN-SUFFIX,firech.at
 DOMAIN-SUFFIX,fireflyresearch.ac.uk
 DOMAIN-SUFFIX,firefox-portal-detection.com
@@ -16619,6 +16632,7 @@ DOMAIN-SUFFIX,lghvacstory.com
 DOMAIN-SUFFIX,lgrecyclingprogram.com
 DOMAIN-SUFFIX,lgsalesportal.com
 DOMAIN-SUFFIX,lgu.ac.uk
+DOMAIN-SUFFIX,lh3.googleusercontent.com
 DOMAIN-SUFFIX,lhakar.org
 DOMAIN-SUFFIX,lhasocialwork.org
 DOMAIN-SUFFIX,lhc.ac.uk
@@ -20560,6 +20574,7 @@ DOMAIN-SUFFIX,oath.cloud
 DOMAIN-SUFFIX,oath.com
 DOMAIN-SUFFIX,oatridge.ac.uk
 DOMAIN-SUFFIX,oauth.net
+DOMAIN-SUFFIX,oauth2.googleapis.com
 DOMAIN-SUFFIX,oauthz.com
 DOMAIN-SUFFIX,obc.ac.uk
 DOMAIN-SUFFIX,obhe.ac.uk
@@ -24111,6 +24126,7 @@ DOMAIN-SUFFIX,saynow.com
 DOMAIN-SUFFIX,sb-cd.com
 DOMAIN-SUFFIX,sb-mobile.jp
 DOMAIN-SUFFIX,sb-telecom.net
+DOMAIN-SUFFIX,sb.sb
 DOMAIN-SUFFIX,sb24.com
 DOMAIN-SUFFIX,sbank.ir
 DOMAIN-SUFFIX,sbc.ac.uk
@@ -25800,6 +25816,7 @@ DOMAIN-SUFFIX,sshs.pw
 DOMAIN-SUFFIX,sshs.xyz
 DOMAIN-SUFFIX,ssl-certificate.ch
 DOMAIN-SUFFIX,ssl.com
+DOMAIN-SUFFIX,ssl.gstatic.com
 DOMAIN-SUFFIX,ssl443.org
 DOMAIN-SUFFIX,sslpaypal.org
 DOMAIN-SUFFIX,ssmh.ac.uk
@@ -25999,6 +26016,9 @@ DOMAIN-SUFFIX,stdavidscollege.ac.uk
 DOMAIN-SUFFIX,stdavidsdaygroup.ac.uk
 DOMAIN-SUFFIX,stdoms.ac.uk
 DOMAIN-SUFFIX,stealthex.io
+DOMAIN-SUFFIX,steam.com
+DOMAIN-SUFFIX,steamcommunity.com
+DOMAIN-SUFFIX,steamcontent.com
 DOMAIN-SUFFIX,steamos.cloud
 DOMAIN-SUFFIX,stec.ac.uk
 DOMAIN-SUFFIX,steel-storm.com
@@ -30553,6 +30573,8 @@ DOMAIN-SUFFIX,www-bestbuystores.com
 DOMAIN-SUFFIX,www-facebook.com
 DOMAIN-SUFFIX,www-paypal.info
 DOMAIN-SUFFIX,www-paypal.us
+DOMAIN-SUFFIX,www.google.com
+DOMAIN-SUFFIX,www.googleapis.com
 DOMAIN-SUFFIX,www.pxcc.com
 DOMAIN-SUFFIX,www.sb
 DOMAIN-SUFFIX,www1.biz
@@ -32063,6 +32085,7 @@ IP-CIDR,101.32.118.0/23
 IP-CIDR,101.32.96.0/20
 IP-CIDR,103.2.28.0/22
 IP-CIDR,103.4.96.0/22
+IP-CIDR,104.27.168.0/24,no-resolve
 IP-CIDR,109.239.140.0/24
 IP-CIDR,119.235.224.0/21
 IP-CIDR,119.235.232.0/23
@@ -32155,6 +32178,7 @@ IP-CIDR,69.65.19.160/32
 IP-CIDR,72.52.81.22/32
 IP-CIDR,74.119.76.0/22
 IP-CIDR,74.125.0.0/16
+IP-CIDR,74.125.16.64/26,no-resolve
 IP-CIDR,74.86.0.0/16
 IP-CIDR,75.126.0.0/16
 IP-CIDR,91.105.192.0/23
