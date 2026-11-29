@@ -1,12 +1,8 @@
 # NAME: AI
 # 合并自 OpenAI / Claude / Gemini / AppleIntelligence / Apple_Services（完整，不参与跨集合去重）
-DOMAIN,a-api.anthropic.com
-DOMAIN,a-cdn.anthropic.com
 DOMAIN,accountcapabilities-pa.googleapis.com
 DOMAIN,ai.google.dev
-DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
-DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,api3.siftscience.com
 DOMAIN,bag.itunes.apple.com
@@ -21,9 +17,7 @@ DOMAIN,makersuite.google.com
 DOMAIN,meta-ohttp-config-prod.fastly-edge.com
 DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
 DOMAIN,notifications-pa.googleapis.com
-DOMAIN,o1158394.ingest.us.sentry.io
 DOMAIN,oauthaccountmanager.googleapis.com
-DOMAIN,openai-api.arkoselabs.com
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,pplx-res.cloudinary.com
