@@ -1,40 +1,13 @@
-# 补充直连规则集（ChinaMax_All 未覆盖、或需在广告拦截/Global_All 前置直连的域名）
-# 避免广告规则覆盖私网，保持局域网直连
-IP-CIDR,10.72.25.0/24,no-resolve
-# 腾讯/字节（ChinaMax 未收录的独立域）
-DOMAIN-SUFFIX,yuanbao.com
-DOMAIN-SUFFIX,snssdk.com
-# 其他国内业务
-DOMAIN-SUFFIX,didi.com
-DOMAIN-SUFFIX,gov.cn
-DOMAIN-SUFFIX,lqnature.com
-# 规则集/脚本下载源
-DOMAIN,cdn.jsdelivr.net
-# 厂商国内直连（Global_All 误判走代理，前置直连）
-DOMAIN-SUFFIX,acer.com
-DOMAIN-SUFFIX,sensenova.cn
-DOMAIN-SUFFIX,sensecoreapi.cn
-DOMAIN-SUFFIX,wechatpay.cn
-DOMAIN-SUFFIX,amplifi.com
-DOMAIN-SUFFIX,crisp.chat
-DOMAIN-SUFFIX,eprintsw.com
-DOMAIN-SUFFIX,eset.com
-DOMAIN-SUFFIX,fantv.hk
-DOMAIN-SUFFIX,kaspersky.com
-DOMAIN-SUFFIX,msi.com
-DOMAIN-SUFFIX,ntp.org
-DOMAIN-SUFFIX,oasisfeng.com
-
-DOMAIN-SUFFIX,redhat.com
-DOMAIN-SUFFIX,samsungapps.com
-DOMAIN-SUFFIX,sc.com
-DOMAIN-SUFFIX,ssl-images-amazon.com
-DOMAIN-SUFFIX,tvb.com
-DOMAIN-SUFFIX,widevine.com
-
-DOMAIN-SUFFIX,xuite.net
-# Dell 精确域名（厂商主域走代理，只直连国内节点/更新站）
+# NAME: Direct_Supplement
+# MAINTAINER: mickeu
+# UPDATED: 2026-11-29
+DOMAIN,4gsuzhou1.speedtest.jsinfo.net
+DOMAIN,4gsuzhou1.speedtest.jsinfo.net.prod.hosts.ooklaserver.net
+DOMAIN,5gzhenjiang.speedtest.jsinfo.net
+DOMAIN,5gzhenjiang.speedtest.jsinfo.net.prod.hosts.ooklaserver.net
 DOMAIN,afcs.dell.com
+DOMAIN,aspect-upush.umeng.com
+DOMAIN,cdn.jsdelivr.net
 DOMAIN,clientperipherals.dell.com
 DOMAIN,customization-cdn.dell.com
 DOMAIN,dds.dell.com
@@ -42,116 +15,113 @@ DOMAIN,dl.dell.com
 DOMAIN,ea2cn-dev-outlet.dell.com
 DOMAIN,firmware.dell.com
 DOMAIN,ftp.dell.com
+DOMAIN,hk.mymonitor.space
 DOMAIN,i.dell.com
+DOMAIN,images.samsung.com
 DOMAIN,landing-cdn.dell.com
+DOMAIN,mobile.shunicomtest.com
+DOMAIN,mobile.shunicomtest.com.prod.hosts.ooklaserver.net
 DOMAIN,omsftp.dell.com
 DOMAIN,profiles.dell.com
 DOMAIN,r3dp-webapp.dell.com
+DOMAIN,scripting.roayc.com
 DOMAIN,support.dell.com
 DOMAIN,supportal.dell.com
 DOMAIN,tsmapi.dell.com
 DOMAIN,utility.dell.com
 DOMAIN,www.dell.com
-DOMAIN,images.samsung.com
-# 测速站点直连（避免走代理测不出真实网速）
-DOMAIN-SUFFIX,speedtest.net
-DOMAIN-SUFFIX,ookla.com
-DOMAIN-SUFFIX,speed.cloudflare.com
-DOMAIN-SUFFIX,speedtestcustom.com
-DOMAIN-SUFFIX,ziffstatic.com
-DOMAIN-SUFFIX,cdnst.net
-DOMAIN-SUFFIX,ooklaserver.net
-DOMAIN-KEYWORD,speedtest
-DOMAIN-KEYWORD,ookla
-DOMAIN,hk.mymonitor.space
-DOMAIN-SUFFIX,speedtest.cn
-# 国内运营商官方测速节点（防被 FINAL 兜底误走代理）
-DOMAIN,mobile.shunicomtest.com
-DOMAIN,4gsuzhou1.speedtest.jsinfo.net
-DOMAIN,5gzhenjiang.speedtest.jsinfo.net
-DOMAIN,mobile.shunicomtest.com.prod.hosts.ooklaserver.net
-DOMAIN,4gsuzhou1.speedtest.jsinfo.net.prod.hosts.ooklaserver.net
-DOMAIN,5gzhenjiang.speedtest.jsinfo.net.prod.hosts.ooklaserver.net
-# 极点云 PolarNode（VPS 预约站，走代理 500）
-DOMAIN-SUFFIX,polarnode.vip
-# 上海 AI Lab（OpenXLab/InternLM，被 Advertising_All 误判广告拦截）
-DOMAIN-SUFFIX,openxlab.org.cn
-DOMAIN-SUFFIX,intern-ai.org.cn
-# 美的智能家居（漏走代理会导致登录/验证码失败）
-DOMAIN-SUFFIX,smartmidea.com
-DOMAIN-SUFFIX,midea-mcc.com
-DOMAIN-SUFFIX,did-cloud.com
-# 阿里用户域（ChinaMax 未收录）
-DOMAIN-SUFFIX,alibabauser.com
-# 视频资源站通用 CDN（ChinaMax 未收录的，漏走代理会卡）
-DOMAIN-SUFFIX,vodup.ai
-DOMAIN-SUFFIX,mycdn.me
-DOMAIN-SUFFIX,upcdn.com
-DOMAIN-SUFFIX,upimg.com
-DOMAIN-SUFFIX,uservod.com
-DOMAIN-SUFFIX,bdximg.com
-DOMAIN-SUFFIX,imgcdn.cn
-DOMAIN-SUFFIX,vfcdn.net
-DOMAIN-SUFFIX,vfimg.com
-# 视频资源站 IP（直连比代理快 3 倍；元宝/腾讯 API DNS 空应答会致规则集求值失败，必须 no-resolve）
-DOMAIN-SUFFIX,one.one.one.one
-IP-CIDR,69.30.226.42/32,no-resolve
-IP-CIDR,192.187.115.106/32,no-resolve
-IP-CIDR,38.75.136.137/32,no-resolve
-IP-CIDR,63.141.250.98/32,no-resolve
-IP-CIDR,69.197.146.178/32,no-resolve
-IP-CIDR,142.54.162.26/32,no-resolve
-IP-CIDR,204.12.241.18/32,no-resolve
-# 视频 CDN（联合数字/Longzu，DNS 解析到英国 IP）
-DOMAIN-SUFFIX,lzcdn31.com
-DOMAIN-SUFFIX,lzcdn32.com
-DOMAIN-SUFFIX,lzcdn.com
-# 蛋蛋不语播放源 CDN（原被 FINAL 送代理，卡顿/dns-failed）
-DOMAIN-SUFFIX,lzcdn27.com
-DOMAIN-SUFFIX,blbtgg.com
-DOMAIN-SUFFIX,bfvp26.com
-# 国内音源 API 直连（lx-music 源，原走代理被站点 403 拒绝）
-DOMAIN-SUFFIX,nxinxz.com
-DOMAIN-SUFFIX,oiapi.net
-
-# DNSPod HTTPDNS 直连（QQ/微信依赖，走代理导致解析失败、日签卡等功能进不去）
-IP-CIDR,1.101.198.0/24,no-resolve
-IP-CIDR,1.101.199.0/24,no-resolve
-# 中国联通补充域名（ChinaMax_All 已有 10010.com，此处补充未收录的子域）
 DOMAIN-SUFFIX,10010hyn.com
 DOMAIN-SUFFIX,16510010.com
-DOMAIN-SUFFIX,wostore.cn
-DOMAIN-SUFFIX,wo.cn
-DOMAIN-SUFFIX,wo.com.cn
-# 广告规则集误判拦截的正常服务（前置直连放行）
-DOMAIN-SUFFIX,juejin.cn
-DOMAIN-SUFFIX,kingsoft.com
-DOMAIN-SUFFIX,ijinshan.com
-DOMAIN-SUFFIX,ucweb.com
+DOMAIN-SUFFIX,acer.com
+DOMAIN-SUFFIX,alibabauser.com
+DOMAIN-SUFFIX,amplifi.com
 DOMAIN-SUFFIX,baixing.com
-DOMAIN-SUFFIX,maka.im
-DOMAIN-SUFFIX,youzu.com
-DOMAIN-SUFFIX,live800.com
-DOMAIN-SUFFIX,xiaobai51.top
-# 医院官网（国内电信服务器，走境外代理被掐 TLS）
-DOMAIN-SUFFIX,lhxzyyy.com
-# 豆瓣接口（蛋蛋不语影视App依赖，被 Advertising_All 误杀）
+DOMAIN-SUFFIX,bdximg.com
+DOMAIN-SUFFIX,bfvp26.com
+DOMAIN-SUFFIX,blbtgg.com
+DOMAIN-SUFFIX,cdnst.net
+DOMAIN-SUFFIX,crisp.chat
+DOMAIN-SUFFIX,cybersource.com
+DOMAIN-SUFFIX,did-cloud.com
+DOMAIN-SUFFIX,didi.com
+DOMAIN-SUFFIX,eprintsw.com
 DOMAIN-SUFFIX,erebor.douban.com
-# 云知声语音云（蛋蛋不语语音功能，被广告规则误杀）
-DOMAIN-SUFFIX,ossp.voicecloud.cn
-# 友盟推送合法接口（被广告规则误杀）
-DOMAIN,aspect-upush.umeng.com
-# Scripting 脚本商店（Cloudflare 托管，走代理连接被重置/超时，需直连）
-DOMAIN,scripting.roayc.com
-# Oracle 注册/控制台全程直连（Global_All 会把 cloud.oracle.com 和 *.oraclecloud.com 送代理，需前置直连压过）
+DOMAIN-SUFFIX,eset.com
+DOMAIN-SUFFIX,fantv.hk
+DOMAIN-SUFFIX,gov.cn
+DOMAIN-SUFFIX,ijinshan.com
+DOMAIN-SUFFIX,imgcdn.cn
+DOMAIN-SUFFIX,intern-ai.org.cn
+DOMAIN-SUFFIX,juejin.cn
+DOMAIN-SUFFIX,kaspersky.com
+DOMAIN-SUFFIX,kingsoft.com
+DOMAIN-SUFFIX,lhxzyyy.com
+DOMAIN-SUFFIX,live800.com
+DOMAIN-SUFFIX,lqnature.com
+DOMAIN-SUFFIX,lzcdn.com
+DOMAIN-SUFFIX,lzcdn27.com
+DOMAIN-SUFFIX,lzcdn31.com
+DOMAIN-SUFFIX,lzcdn32.com
+DOMAIN-SUFFIX,maka.im
+DOMAIN-SUFFIX,midea-mcc.com
+DOMAIN-SUFFIX,msi.com
+DOMAIN-SUFFIX,mycdn.me
+DOMAIN-SUFFIX,ntp.org
+DOMAIN-SUFFIX,nxinxz.com
+DOMAIN-SUFFIX,oasisfeng.com
+DOMAIN-SUFFIX,oiapi.net
+DOMAIN-SUFFIX,one.one.one.one
+DOMAIN-SUFFIX,ookla.com
+DOMAIN-SUFFIX,ooklaserver.net
+DOMAIN-SUFFIX,openxlab.org.cn
 DOMAIN-SUFFIX,oracle.com
 DOMAIN-SUFFIX,oraclecloud.com
-# Oracle 验卡支付 cybersource（走代理会失败，需直连）
-DOMAIN-SUFFIX,cybersource.com
-# Tunnel 边缘走代理会在 TLS 握手时断开，直连可建立连接
+DOMAIN-SUFFIX,ossp.voicecloud.cn
+DOMAIN-SUFFIX,polarnode.vip
+DOMAIN-SUFFIX,redhat.com
 DOMAIN-SUFFIX,region1.v2.argotunnel.com
 DOMAIN-SUFFIX,region2.v2.argotunnel.com
-# Tailscale 控制面/DERP 走代理会握手失败（Minis 内置 tsnet 需真实 IP + 直连才能连上）
+DOMAIN-SUFFIX,samsungapps.com
+DOMAIN-SUFFIX,sc.com
+DOMAIN-SUFFIX,sensecoreapi.cn
+DOMAIN-SUFFIX,sensenova.cn
+DOMAIN-SUFFIX,smartmidea.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,speed.cloudflare.com
+DOMAIN-SUFFIX,speedtest.cn
+DOMAIN-SUFFIX,speedtest.net
+DOMAIN-SUFFIX,speedtestcustom.com
+DOMAIN-SUFFIX,ssl-images-amazon.com
 DOMAIN-SUFFIX,tailscale.com
 DOMAIN-SUFFIX,tailscale.io
 DOMAIN-SUFFIX,ts.net
+DOMAIN-SUFFIX,tvb.com
+DOMAIN-SUFFIX,ucweb.com
+DOMAIN-SUFFIX,upcdn.com
+DOMAIN-SUFFIX,upimg.com
+DOMAIN-SUFFIX,uservod.com
+DOMAIN-SUFFIX,vfcdn.net
+DOMAIN-SUFFIX,vfimg.com
+DOMAIN-SUFFIX,vodup.ai
+DOMAIN-SUFFIX,wechatpay.cn
+DOMAIN-SUFFIX,widevine.com
+DOMAIN-SUFFIX,wo.cn
+DOMAIN-SUFFIX,wo.com.cn
+DOMAIN-SUFFIX,wostore.cn
+DOMAIN-SUFFIX,xiaobai51.top
+DOMAIN-SUFFIX,xuite.net
+DOMAIN-SUFFIX,youzu.com
+DOMAIN-SUFFIX,yuanbao.com
+DOMAIN-SUFFIX,ziffstatic.com
+DOMAIN-KEYWORD,ookla
+DOMAIN-KEYWORD,speedtest
+IP-CIDR,1.101.198.0/24,no-resolve
+IP-CIDR,1.101.199.0/24,no-resolve
+IP-CIDR,10.72.25.0/24,no-resolve
+IP-CIDR,142.54.162.26/32,no-resolve
+IP-CIDR,192.187.115.106/32,no-resolve
+IP-CIDR,204.12.241.18/32,no-resolve
+IP-CIDR,38.75.136.137/32,no-resolve
+IP-CIDR,63.141.250.98/32,no-resolve
+IP-CIDR,69.197.146.178/32,no-resolve
+IP-CIDR,69.30.226.42/32,no-resolve
