@@ -1,5 +1,5 @@
 # NAME: AI
-# 合并自 OpenAI / Claude / Gemini / AppleIntelligence / Apple_Services
+# 合并自 OpenAI / Claude / Gemini / AppleIntelligence / Apple_Services（完整，不参与跨集合去重）
 DOMAIN,a-api.anthropic.com
 DOMAIN,a-cdn.anthropic.com
 DOMAIN,accountcapabilities-pa.googleapis.com
