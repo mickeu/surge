@@ -7,9 +7,6 @@ DOMAIN-SUFFIX,21vbc.com
 DOMAIN-SUFFIX,21vbluecloud.com
 DOMAIN-SUFFIX,21vbluecloud.net
 DOMAIN-SUFFIX,a-msedge.net
-DOMAIN-SUFFIX,a1158.g.akamai.net
-DOMAIN-SUFFIX,a122.dscg3.akamai.net
-DOMAIN-SUFFIX,a767.dscg3.akamai.net
 DOMAIN-SUFFIX,aadrm.com
 DOMAIN-SUFFIX,acompli.com
 DOMAIN-SUFFIX,acompli.net
@@ -65,7 +62,6 @@ DOMAIN-SUFFIX,azureserviceprofiler.com
 DOMAIN-SUFFIX,azuresmartspaces.net
 DOMAIN-SUFFIX,azurestackvalidation.com
 DOMAIN-SUFFIX,azurewebsites.net
-DOMAIN-SUFFIX,b.akamaiedge.net
 DOMAIN-SUFFIX,bbing.com
 DOMAIN-SUFFIX,beth.games
 DOMAIN-SUFFIX,bethesda.net
@@ -147,7 +143,6 @@ DOMAIN-SUFFIX,fluidpreview.com
 DOMAIN-SUFFIX,forzamotorsport.net
 DOMAIN-SUFFIX,forzaracingchampionship.com
 DOMAIN-SUFFIX,forzarc.com
-DOMAIN-SUFFIX,g.akamaiedge.net
 DOMAIN-SUFFIX,gamepass.com
 DOMAIN-SUFFIX,gamesstack.com
 DOMAIN-SUFFIX,gameuxmasterguide.com
@@ -193,7 +188,6 @@ DOMAIN-SUFFIX,live.com.au
 DOMAIN-SUFFIX,live.eu
 DOMAIN-SUFFIX,live.net
 DOMAIN-SUFFIX,livefilestore.com
-DOMAIN-SUFFIX,livetileedge.dsx.mp.microsoft.com.edgekey.net
 DOMAIN-SUFFIX,livingyourambition.com
 DOMAIN-SUFFIX,lync.com
 DOMAIN-SUFFIX,m12.vc
@@ -330,7 +324,6 @@ DOMAIN-SUFFIX,morphcharts.com
 DOMAIN-SUFFIX,mpnevolution.com
 DOMAIN-SUFFIX,ms-studiosmedia.com
 DOMAIN-SUFFIX,ms365surfaceoffer.com
-DOMAIN-SUFFIX,msa.akadns6.net
 DOMAIN-SUFFIX,msappproxy.net
 DOMAIN-SUFFIX,msauth.net
 DOMAIN-SUFFIX,msauthimages.net
@@ -444,7 +437,6 @@ DOMAIN-SUFFIX,skype.net
 DOMAIN-SUFFIX,skypeassets.com
 DOMAIN-SUFFIX,skypeassets.net
 DOMAIN-SUFFIX,skypeforbusiness.com
-DOMAIN-SUFFIX,spoprod-a.akamaihd.net
 DOMAIN-SUFFIX,sprinklesapp.com
 DOMAIN-SUFFIX,sqlserveronlinux.com
 DOMAIN-SUFFIX,start.com

@@ -2,10 +2,7 @@
 # MAINTAINER: mickeu
 # UPDATED: 2026-11-29
 DOMAIN,apple-events.akamaized.net
-DOMAIN,e16991.b.akamaiedge.net
 DOMAIN,edge.apple
-DOMAIN,icons.axm-usercontent-apple.com
-DOMAIN,lookup-api.apple.com.edgekey.net
 DOMAIN,mtl-ssl.apple.com
 DOMAIN,p-events-delivery.akamaized.net
 DOMAIN-SUFFIX,12diasdepresentesdeitunes.com
@@ -79,7 +76,6 @@ DOMAIN-SUFFIX,apple-pay.com
 DOMAIN-SUFFIX,apple-pay.rs
 DOMAIN-SUFFIX,apple-store.net
 DOMAIN-SUFFIX,apple-usa.net
-DOMAIN-SUFFIX,apple-watch.com.ru
 DOMAIN-SUFFIX,apple.ae
 DOMAIN-SUFFIX,apple.at
 DOMAIN-SUFFIX,apple.be
@@ -315,7 +311,6 @@ DOMAIN-SUFFIX,applestore.com.ph
 DOMAIN-SUFFIX,applestore.com.pl
 DOMAIN-SUFFIX,applestore.com.pt
 DOMAIN-SUFFIX,applestore.com.ro
-DOMAIN-SUFFIX,applestore.com.ru
 DOMAIN-SUFFIX,applestore.com.sn
 DOMAIN-SUFFIX,applestore.com.tw
 DOMAIN-SUFFIX,applestore.de
@@ -502,7 +497,6 @@ DOMAIN-SUFFIX,geoport.com
 DOMAIN-SUFFIX,gmnetworks.net
 DOMAIN-SUFFIX,gobuyonlinestore.net
 DOMAIN-SUFFIX,goodsdunk.net
-DOMAIN-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net
 DOMAIN-SUFFIX,headphonepubs.com
 DOMAIN-SUFFIX,headphones-cool.com
 DOMAIN-SUFFIX,headphones-dre.com
@@ -715,7 +709,6 @@ DOMAIN-SUFFIX,itunes.ca
 DOMAIN-SUFFIX,itunes.co
 DOMAIN-SUFFIX,itunes.co.th
 DOMAIN-SUFFIX,itunes.com
-DOMAIN-SUFFIX,itunes.com.edgekey.net
 DOMAIN-SUFFIX,itunes.hk
 DOMAIN-SUFFIX,itunes.mx
 DOMAIN-SUFFIX,itunes.org
@@ -885,7 +878,6 @@ DOMAIN-SUFFIX,soso7778.com
 DOMAIN-SUFFIX,specialtyheadphones.com
 DOMAIN-SUFFIX,spektral.cc
 DOMAIN-SUFFIX,spiritclubs.com
-DOMAIN-SUFFIX,store.apple.com.edgekey.net
 DOMAIN-SUFFIX,straightouttasomewhere.com
 DOMAIN-SUFFIX,sulwerphoto.com
 DOMAIN-SUFFIX,sunglassessale2014.com
@@ -930,7 +922,6 @@ DOMAIN-SUFFIX,wpewebkit.org
 DOMAIN-SUFFIX,wuxiapple.com
 DOMAIN-SUFFIX,wwapple.net
 DOMAIN-SUFFIX,www-sms-apple.com
-DOMAIN-SUFFIX,www.apple.com.edgekey.net
 DOMAIN-SUFFIX,wwwapple.com
 DOMAIN-SUFFIX,wwwapple.net
 DOMAIN-SUFFIX,wwwapplemusic.com
@@ -939,7 +930,6 @@ DOMAIN-SUFFIX,wwwipodlounge.com
 DOMAIN-SUFFIX,wwwitunes.com
 DOMAIN-SUFFIX,wwwlapple.com
 DOMAIN-SUFFIX,wwwmacbookair.com
-DOMAIN-KEYWORD,apple.com.edgekey.net
 DOMAIN-KEYWORD,smp-device
 DOMAIN-KEYWORD,testflight
 USER-AGENT,*com.apple.Maps?

@@ -69,6 +69,7 @@ DOMAIN,rsshub.rssforever.com
 DOMAIN,rsshub.umzzz.com
 DOMAIN,rsshub.woodland.cafe
 DOMAIN,rsshub2.asailor.org
+DOMAIN,safebrowsing.googleapis.com
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 DOMAIN,tesla-cdn.thron.com
 DOMAIN,translomatic.foxfortmobile.com
@@ -1830,6 +1831,7 @@ DOMAIN-SUFFIX,api.moomoobull.com
 DOMAIN-SUFFIX,api.nebula-emby.com
 DOMAIN-SUFFIX,api.news
 DOMAIN-SUFFIX,api.shuaiapi.com
+DOMAIN-SUFFIX,api3.branch.io
 DOMAIN-SUFFIX,apiary.io
 DOMAIN-SUFFIX,apiauto.ru
 DOMAIN-SUFFIX,apibay.org
@@ -3811,6 +3813,7 @@ DOMAIN-SUFFIX,bmwworld.com
 DOMAIN-SUFFIX,bmwworld.net
 DOMAIN-SUFFIX,bmwworld.tv
 DOMAIN-SUFFIX,bmwzentrum.com
+DOMAIN-SUFFIX,bn5x.net
 DOMAIN-SUFFIX,bnappweb.black
 DOMAIN-SUFFIX,bnbchain.org
 DOMAIN-SUFFIX,bnbstatic.com
@@ -3952,6 +3955,7 @@ DOMAIN-SUFFIX,braintreepayments.tv
 DOMAIN-SUFFIX,braintreepaymentsolutions.com
 DOMAIN-SUFFIX,braintreeps.com
 DOMAIN-SUFFIX,brainyquote.com
+DOMAIN-SUFFIX,branch.io
 DOMAIN-SUFFIX,branchportal.com
 DOMAIN-SUFFIX,brand-protection-team.com
 DOMAIN-SUFFIX,brandonhutchinson.com
@@ -5135,6 +5139,7 @@ DOMAIN-SUFFIX,cloudflarebrowser.com
 DOMAIN-SUFFIX,cloudflarechallenge.com
 DOMAIN-SUFFIX,cloudflareclient.com
 DOMAIN-SUFFIX,cloudflarecp.com
+DOMAIN-SUFFIX,cloudflareinsights.com
 DOMAIN-SUFFIX,cloudflareok.com
 DOMAIN-SUFFIX,cloudflarepartners.com
 DOMAIN-SUFFIX,cloudflareportal.com
@@ -11949,6 +11954,7 @@ DOMAIN-SUFFIX,jwide.co.kr
 DOMAIN-SUFFIX,jwkcgd.xyz
 DOMAIN-SUFFIX,jwmusic.org
 DOMAIN-SUFFIX,jword.jp
+DOMAIN-SUFFIX,jwpcdn.com
 DOMAIN-SUFFIX,jwplatform.com
 DOMAIN-SUFFIX,jwpsrv.com
 DOMAIN-SUFFIX,jyxf.net
@@ -14767,6 +14773,7 @@ DOMAIN-SUFFIX,newmonst1erbeatsto1re.com
 DOMAIN-SUFFIX,newmonsterbeatsheadphones.com
 DOMAIN-SUFFIX,newnews.ca
 DOMAIN-SUFFIX,newpipe.net
+DOMAIN-SUFFIX,newrelic.com
 DOMAIN-SUFFIX,news.co.uk
 DOMAIN-SUFFIX,news.com.au
 DOMAIN-SUFFIX,news.net.au
@@ -15072,6 +15079,7 @@ DOMAIN-SUFFIX,nikkei-cnbc.co.jp
 DOMAIN-SUFFIX,nikkei4946.com
 DOMAIN-SUFFIX,nikkeibp.co.jp
 DOMAIN-SUFFIX,nikonpc.com
+DOMAIN-SUFFIX,nimiq.com
 DOMAIN-SUFFIX,nine.com.au
 DOMAIN-SUFFIX,ninecommentaries.com
 DOMAIN-SUFFIX,nineentertainment.com.au
@@ -15617,6 +15625,7 @@ DOMAIN-SUFFIX,onejapanese.com
 DOMAIN-SUFFIX,onekey-asset.com
 DOMAIN-SUFFIX,onekey.so
 DOMAIN-SUFFIX,onekeycn.com
+DOMAIN-SUFFIX,onelink.me
 DOMAIN-SUFFIX,oneme.ru
 DOMAIN-SUFFIX,onemoment.cc
 DOMAIN-SUFFIX,onemozilla.org
@@ -15950,6 +15959,7 @@ DOMAIN-SUFFIX,paltalk.com
 DOMAIN-SUFFIX,palworldgame.com
 DOMAIN-SUFFIX,panasonic.com
 DOMAIN-SUFFIX,panasonic.jp
+DOMAIN-SUFFIX,pancakeswap.finance
 DOMAIN-SUFFIX,pancolle-movie.jp
 DOMAIN-SUFFIX,panda30.shop
 DOMAIN-SUFFIX,pandafan.pub
@@ -16308,6 +16318,7 @@ DOMAIN-SUFFIX,pixiv.co.jp
 DOMAIN-SUFFIX,pixiv.help
 DOMAIN-SUFFIX,pixiv.me
 DOMAIN-SUFFIX,pixiv.net
+DOMAIN-SUFFIX,pixiv.org
 DOMAIN-SUFFIX,pixivision.net
 DOMAIN-SUFFIX,pixivsketch.net
 DOMAIN-SUFFIX,pixlr-o-matic.com
@@ -16344,6 +16355,7 @@ DOMAIN-SUFFIX,plasticlabs.com
 DOMAIN-SUFFIX,plastics-cadcam.com
 DOMAIN-SUFFIX,platinumlinks.org
 DOMAIN-SUFFIX,platov.co
+DOMAIN-SUFFIX,plausible.io
 DOMAIN-SUFFIX,play-asia.com
 DOMAIN-SUFFIX,play-bmm.shop
 DOMAIN-SUFFIX,play-bmmer.buzz
@@ -17767,6 +17779,7 @@ DOMAIN-SUFFIX,sbux.com.my
 DOMAIN-SUFFIX,sbuxcard.com
 DOMAIN-SUFFIX,sc-cdn.net
 DOMAIN-SUFFIX,sc-gw.com
+DOMAIN-SUFFIX,sc-static.net
 DOMAIN-SUFFIX,sca-tolo.info
 DOMAIN-SUFFIX,scala-lang.org
 DOMAIN-SUFFIX,scala-sbt.org
@@ -17939,6 +17952,7 @@ DOMAIN-SUFFIX,sensualmothers.com
 DOMAIN-SUFFIX,sensueel.net
 DOMAIN-SUFFIX,sentry-cdn.com
 DOMAIN-SUFFIX,sentry.dev
+DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,senzuritv.net
 DOMAIN-SUFFIX,seo-dash.net
 DOMAIN-SUFFIX,seodirector.ai
@@ -18531,6 +18545,7 @@ DOMAIN-SUFFIX,slack-imgs.com
 DOMAIN-SUFFIX,slack-msgs.com
 DOMAIN-SUFFIX,slack-redir.net
 DOMAIN-SUFFIX,slack.com
+DOMAIN-SUFFIX,slackb.com
 DOMAIN-SUFFIX,slackcertified.com
 DOMAIN-SUFFIX,slackdemo.com
 DOMAIN-SUFFIX,slacker.com
@@ -18625,6 +18640,7 @@ DOMAIN-SUFFIX,smyxy.org
 DOMAIN-SUFFIX,sn-esp.site
 DOMAIN-SUFFIX,snap-dev.net
 DOMAIN-SUFFIX,snap-telemetry.io
+DOMAIN-SUFFIX,snap.com
 DOMAIN-SUFFIX,snapchat.com
 DOMAIN-SUFFIX,snapcraft.io
 DOMAIN-SUFFIX,snapdragonbooth.com
@@ -18973,6 +18989,7 @@ DOMAIN-SUFFIX,squarecdn.com
 DOMAIN-SUFFIX,squarecloudservices.com
 DOMAIN-SUFFIX,squarefoot.com.hk
 DOMAIN-SUFFIX,squarespace.com
+DOMAIN-SUFFIX,squareup.com
 DOMAIN-SUFFIX,squidplatform.com
 DOMAIN-SUFFIX,squirly.info
 DOMAIN-SUFFIX,squirrelgroup.net
@@ -21639,6 +21656,7 @@ DOMAIN-SUFFIX,vk.me
 DOMAIN-SUFFIX,vk.ru
 DOMAIN-SUFFIX,vk.team
 DOMAIN-SUFFIX,vkcache.com
+DOMAIN-SUFFIX,vkcdnservice.com
 DOMAIN-SUFFIX,vkclips.app
 DOMAIN-SUFFIX,vkcloud-static.kz
 DOMAIN-SUFFIX,vkcloud-static.ru
@@ -22479,6 +22497,7 @@ DOMAIN-SUFFIX,wixanswers.com
 DOMAIN-SUFFIX,wixapps.net
 DOMAIN-SUFFIX,wixipedia.net
 DOMAIN-SUFFIX,wixmp.com
+DOMAIN-SUFFIX,wixsite.com
 DOMAIN-SUFFIX,wiz-s.jp
 DOMAIN-SUFFIX,wizcrafts.net
 DOMAIN-SUFFIX,wjbk.org

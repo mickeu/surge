@@ -1,31 +1,16 @@
 # NAME: GlobalMedia
 # MAINTAINER: mickeu
 # UPDATED: 2026-11-29
-DOMAIN,api.githubcopilot.com
 DOMAIN,api.okzy.tv
 DOMAIN,api.together.xyz
-DOMAIN,bcbolt446c5271-a.akamaihd.net
-DOMAIN,copilot-proxy.githubusercontent.com
-DOMAIN,cs428.wpc.edgecastcdn.net
 DOMAIN,dashasiafox.akamaized.netflix
-DOMAIN,daznfeeds.com.edgekey.net
 DOMAIN,dca-lm-livedazn.secure.footprint.net
 DOMAIN,edge.cwtv-vod-ext.top.comcast.net
-DOMAIN,hamifans.emome.net
 DOMAIN,hulu.com.c.footprint.net
-DOMAIN,hulu.map.fastly.net
-DOMAIN,images-daznservices-com.cdn.ampproject.org
-DOMAIN,itvpnpmobile-a.akamaihd.net
-DOMAIN,ktpx.amazon.com
 DOMAIN,rpg.pic-imges.com
-DOMAIN,rthklive2-lh.akamaihd.net
 DOMAIN-SUFFIX,112263.com
 DOMAIN-SUFFIX,4gtv.tv
 DOMAIN-SUFFIX,5itv.tv
-DOMAIN-SUFFIX,abema-tv.com
-DOMAIN-SUFFIX,abema.io
-DOMAIN-SUFFIX,abema.tv
-DOMAIN-SUFFIX,aboutamazon.com
 DOMAIN-SUFFIX,adx.promo
 DOMAIN-SUFFIX,afewmomentswith.com
 DOMAIN-SUFFIX,afp.com
@@ -33,16 +18,6 @@ DOMAIN-SUFFIX,afpforum.com
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,akamaized.net
-DOMAIN-SUFFIX,amazon.jobs
-DOMAIN-SUFFIX,amazonaws.co.uk
-DOMAIN-SUFFIX,amazonaws.com
-DOMAIN-SUFFIX,amazonprimevideos.com
-DOMAIN-SUFFIX,amazontools.com
-DOMAIN-SUFFIX,amazontours.com
-DOMAIN-SUFFIX,amazonuniversity.jobs
-DOMAIN-SUFFIX,amazonvideo.cc
-DOMAIN-SUFFIX,amazonvideo.com
-DOMAIN-SUFFIX,amazonvideodirect.cc
 DOMAIN-SUFFIX,ameba.jp
 DOMAIN-SUFFIX,amebame.com
 DOMAIN-SUFFIX,amebaownd.com
@@ -57,19 +32,9 @@ DOMAIN-SUFFIX,amerikiskhma.com
 DOMAIN-SUFFIX,amlg.io
 DOMAIN-SUFFIX,anidom.com
 DOMAIN-SUFFIX,api.tv.colnv.com
-DOMAIN-SUFFIX,assetshuluimcom-a.akamaihd.net
 DOMAIN-SUFFIX,att.tv
 DOMAIN-SUFFIX,atttvnow.com
 DOMAIN-SUFFIX,attwatchtv.com
-DOMAIN-SUFFIX,atv-ext-eu.amazon.com
-DOMAIN-SUFFIX,atv-ext-fe.amazon.com
-DOMAIN-SUFFIX,atv-ext.amazon.com
-DOMAIN-SUFFIX,atv-ps-eu.amazon.co.uk
-DOMAIN-SUFFIX,atv-ps-eu.amazon.com
-DOMAIN-SUFFIX,atv-ps-fe.amazon.co.jp
-DOMAIN-SUFFIX,atv-ps-fe.amazon.com
-DOMAIN-SUFFIX,atv-ps.amazon.com
-DOMAIN-SUFFIX,avodmp4s3ww-a.akamaihd.net
 DOMAIN-SUFFIX,bahamut.com.tw
 DOMAIN-SUFFIX,bam.nr-date.net
 DOMAIN-SUFFIX,bbc.co
@@ -78,14 +43,12 @@ DOMAIN-SUFFIX,bbc.com
 DOMAIN-SUFFIX,bbc.in
 DOMAIN-SUFFIX,bbc.net.uk
 DOMAIN-SUFFIX,bbcchinese.com
-DOMAIN-SUFFIX,bbcfmt.s.llnwi.net
 DOMAIN-SUFFIX,bbci.co
 DOMAIN-SUFFIX,bbci.co.uk
 DOMAIN-SUFFIX,bbcmedia.co.uk
 DOMAIN-SUFFIX,bbcpersian.com
 DOMAIN-SUFFIX,bbcverticals.com
 DOMAIN-SUFFIX,bbg.gov
-DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
 DOMAIN-SUFFIX,bentobox.tv
 DOMAIN-SUFFIX,bidi.net.uk
 DOMAIN-SUFFIX,bigbigchannel.com.hk
@@ -121,8 +84,6 @@ DOMAIN-SUFFIX,cbsstatic.com
 DOMAIN-SUFFIX,cbsstore.com
 DOMAIN-SUFFIX,cbssvideo.com
 DOMAIN-SUFFIX,cbstelevisioncity.com
-DOMAIN-SUFFIX,cf-images.ap-southeast-1.prod.boltdns.net
-DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,channel4.com
 DOMAIN-SUFFIX,channel5.com
 DOMAIN-SUFFIX,chocotv.com.tw
@@ -139,7 +100,6 @@ DOMAIN-SUFFIX,cnnmoney.ch
 DOMAIN-SUFFIX,cobeuz.fr
 DOMAIN-SUFFIX,cobuz.fr
 DOMAIN-SUFFIX,cobuzz.fr
-DOMAIN-SUFFIX,content.jwplatform.com
 DOMAIN-SUFFIX,coronavirusnow.com
 DOMAIN-SUFFIX,cstatic.net
 DOMAIN-SUFFIX,curbed.com
@@ -162,8 +122,6 @@ DOMAIN-SUFFIX,daznfeeds.com
 DOMAIN-SUFFIX,daznservices.com
 DOMAIN-SUFFIX,dc1-lm-live2dazn.secure.footprint.net
 DOMAIN-SUFFIX,dc2-vodhls-perform.secure.footprint.net
-DOMAIN-SUFFIX,dca-ll-livedazn-dznlivejp.s.llnwi.net
-DOMAIN-SUFFIX,dca-ll-voddazn-dznvodjp.s.llnwi.net
 DOMAIN-SUFFIX,deezer.com
 DOMAIN-SUFFIX,dengeamerika.com
 DOMAIN-SUFFIX,dengiamerika.com
@@ -186,7 +144,6 @@ DOMAIN-SUFFIX,dtvce.com
 DOMAIN-SUFFIX,dzcdn.net
 DOMAIN-SUFFIX,e-hentai.org
 DOMAIN-SUFFIX,eater.com
-DOMAIN-SUFFIX,edge.api.brightcove.com
 DOMAIN-SUFFIX,ehgt.org
 DOMAIN-SUFFIX,ehwiki.org
 DOMAIN-SUFFIX,eluniverso.com
@@ -244,7 +201,6 @@ DOMAIN-SUFFIX,foxacrossamerica.com
 DOMAIN-SUFFIX,foxaffiliateportal.com
 DOMAIN-SUFFIX,foxandfriends.com
 DOMAIN-SUFFIX,foxbet.com
-DOMAIN-SUFFIX,foxbroadcasting.zendesk.com
 DOMAIN-SUFFIX,foxbusiness.com
 DOMAIN-SUFFIX,foxbusiness.tv
 DOMAIN-SUFFIX,foxbusinessgo.com
@@ -300,7 +256,6 @@ DOMAIN-SUFFIX,foxnewslatino.com
 DOMAIN-SUFFIX,foxnewsmagazine.com
 DOMAIN-SUFFIX,foxnewsnetwork.com
 DOMAIN-SUFFIX,foxnewsopinion.com
-DOMAIN-SUFFIX,foxnewsplayer-a.akamaihd.net
 DOMAIN-SUFFIX,foxnewspodcasts.com
 DOMAIN-SUFFIX,foxnewspolitics.com
 DOMAIN-SUFFIX,foxnewsradio.com
@@ -352,9 +307,6 @@ DOMAIN-SUFFIX,foxsports.net.br
 DOMAIN-SUFFIX,foxsports.pe
 DOMAIN-SUFFIX,foxsports.sv
 DOMAIN-SUFFIX,foxsports.uy
-DOMAIN-SUFFIX,foxsports01-i.akamaihd.net
-DOMAIN-SUFFIX,foxsports02-i.akamaihd.net
-DOMAIN-SUFFIX,foxsports03-i.akamaihd.net
 DOMAIN-SUFFIX,foxsports2.com
 DOMAIN-SUFFIX,foxsportsflorida.com
 DOMAIN-SUFFIX,foxsportsgo.com
@@ -392,7 +344,6 @@ DOMAIN-SUFFIX,golos-ameriki.ru
 DOMAIN-SUFFIX,golosameriki.com
 DOMAIN-SUFFIX,gooddaychicago.com
 DOMAIN-SUFFIX,gorin.jp
-DOMAIN-SUFFIX,grazie.aws.intellij.net
 DOMAIN-SUFFIX,haiwaikan.com
 DOMAIN-SUFFIX,happyon.jp
 DOMAIN-SUFFIX,hath.network
@@ -401,11 +352,6 @@ DOMAIN-SUFFIX,hayabusa.io
 DOMAIN-SUFFIX,hayabusa.media
 DOMAIN-SUFFIX,hbo.com
 DOMAIN-SUFFIX,hboasia.com
-DOMAIN-SUFFIX,hboasia1-i.akamaihd.net
-DOMAIN-SUFFIX,hboasia2-i.akamaihd.net
-DOMAIN-SUFFIX,hboasia3-i.akamaihd.net
-DOMAIN-SUFFIX,hboasia4-i.akamaihd.net
-DOMAIN-SUFFIX,hboasia5-i.akamaihd.net
 DOMAIN-SUFFIX,hbogeo.cust.footprint.net
 DOMAIN-SUFFIX,hbogo.co.th
 DOMAIN-SUFFIX,hbogo.com
@@ -507,7 +453,6 @@ DOMAIN-SUFFIX,kakao.co.kr
 DOMAIN-SUFFIX,kakao.com
 DOMAIN-SUFFIX,kakaocdn.net
 DOMAIN-SUFFIX,kakaocorp.com
-DOMAIN-SUFFIX,kalhlspd-a.akamaihd.net
 DOMAIN-SUFFIX,kfs.io
 DOMAIN-SUFFIX,kicu.tv
 DOMAIN-SUFFIX,kilmeadeandfriends.com
@@ -528,15 +473,11 @@ DOMAIN-SUFFIX,litv.tv
 DOMAIN-SUFFIX,livestream.com
 DOMAIN-SUFFIX,llnwd.net
 DOMAIN-SUFFIX,londonreal.tv
-DOMAIN-SUFFIX,m-content-viki.s.llnwi.net
-DOMAIN-SUFFIX,manifest.prod.boltdns.net
 DOMAIN-SUFFIX,maskedsingerfox.com
 DOMAIN-SUFFIX,max.com
 DOMAIN-SUFFIX,maxgo.com
-DOMAIN-SUFFIX,media-amazon.com
 DOMAIN-SUFFIX,meridian.net
 DOMAIN-SUFFIX,mewatch.sg
-DOMAIN-SUFFIX,mobile-collector.newrelic.com
 DOMAIN-SUFFIX,moov.hk
 DOMAIN-SUFFIX,msnbc.com
 DOMAIN-SUFFIX,mtvnservices.com
@@ -645,11 +586,8 @@ DOMAIN-SUFFIX,peacocktv.com
 DOMAIN-SUFFIX,persagg.com
 DOMAIN-SUFFIX,phncdn.com
 DOMAIN-SUFFIX,phprcdn.com
-DOMAIN-SUFFIX,players.brightcove.net
 DOMAIN-SUFFIX,pluto.tv
 DOMAIN-SUFFIX,polygon.com
-DOMAIN-SUFFIX,pornhub.com
-DOMAIN-SUFFIX,pornhubpremium.com
 DOMAIN-SUFFIX,potplayer.tv
 DOMAIN-SUFFIX,pplusstatic.com
 DOMAIN-SUFFIX,prime-video.com
@@ -703,7 +641,6 @@ DOMAIN-SUFFIX,rprimelab.com
 DOMAIN-SUFFIX,rthk.hk
 DOMAIN-SUFFIX,rthk.org.hk
 DOMAIN-SUFFIX,s-nbcnews.com
-DOMAIN-SUFFIX,s.yimg.jp
 DOMAIN-SUFFIX,sbnation.com
 DOMAIN-SUFFIX,screens-lab.jp
 DOMAIN-SUFFIX,seattlespheres.com
@@ -717,7 +654,6 @@ DOMAIN-SUFFIX,skyking.com.tw
 DOMAIN-SUFFIX,smartmediarep.com
 DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,soccermatchpass.com
-DOMAIN-SUFFIX,soundcloud.app.goo.gl
 DOMAIN-SUFFIX,soundcloud.com
 DOMAIN-SUFFIX,soundcloudmail.com
 DOMAIN-SUFFIX,speeddreamride.com
@@ -770,8 +706,6 @@ DOMAIN-SUFFIX,viacom.com
 DOMAIN-SUFFIX,viacomcbs.com
 DOMAIN-SUFFIX,viacomcbspressexpress.com
 DOMAIN-SUFFIX,viblast.com
-DOMAIN-SUFFIX,video.a2z.com
-DOMAIN-SUFFIX,videos-f.jwpsrv.com
 DOMAIN-SUFFIX,vidol.tv
 DOMAIN-SUFFIX,viki.com
 DOMAIN-SUFFIX,viki.io
@@ -788,7 +722,6 @@ DOMAIN-SUFFIX,vimeoondemand.com
 DOMAIN-SUFFIX,vimeostatus.com
 DOMAIN-SUFFIX,viu.com
 DOMAIN-SUFFIX,viu.tv
-DOMAIN-SUFFIX,voa-11.akacast.akamaistream.net
 DOMAIN-SUFFIX,voa.gov
 DOMAIN-SUFFIX,voa.mobi
 DOMAIN-SUFFIX,voaafaanoromoo.com
