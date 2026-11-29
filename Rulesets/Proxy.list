@@ -6,6 +6,8 @@ DOMAIN,adobeereg.com
 DOMAIN,agb9r0ad.qllfkl.com
 DOMAIN,angle.com.tw
 DOMAIN,api-p.videomarket.jp
+DOMAIN,api.imem.app
+DOMAIN,api.swiftgram.app
 DOMAIN,api.waqi.info
 DOMAIN,aqi.aqicn.org
 DOMAIN,bbs.boingboing.net
@@ -96,6 +98,7 @@ DOMAIN-KEYWORD,gmail
 DOMAIN-KEYWORD,google
 DOMAIN-KEYWORD,instagram
 DOMAIN-KEYWORD,jav
+DOMAIN-KEYWORD,nicegram
 DOMAIN-KEYWORD,paypal
 DOMAIN-KEYWORD,pinterest
 DOMAIN-KEYWORD,porn
@@ -5321,6 +5324,7 @@ DOMAIN-SUFFIX,comicuniverse.org
 DOMAIN-SUFFIX,comixzilla.com
 DOMAIN-SUFFIX,comm-verse.com
 DOMAIN-SUFFIX,commandarms.com
+DOMAIN-SUFFIX,comments.app
 DOMAIN-SUFFIX,commentshk.com
 DOMAIN-SUFFIX,commerceos.com
 DOMAIN-SUFFIX,commerzbank.ru
@@ -5372,6 +5376,7 @@ DOMAIN-SUFFIX,contactossexoecuador.com
 DOMAIN-SUFFIX,containersonaws.com
 DOMAIN-SUFFIX,contechacademy.com
 DOMAIN-SUFFIX,contentful.com
+DOMAIN-SUFFIX,contest.com
 DOMAIN-SUFFIX,convio.net
 DOMAIN-SUFFIX,coobay.com
 DOMAIN-SUFFIX,cooer.su
@@ -9429,6 +9434,7 @@ DOMAIN-SUFFIX,grannylovesbbc.com
 DOMAIN-SUFFIX,grannylovesyoungcock.com
 DOMAIN-SUFFIX,grannytube.net
 DOMAIN-SUFFIX,granulate.io
+DOMAIN-SUFFIX,graph.org
 DOMAIN-SUFFIX,grapheneos.app
 DOMAIN-SUFFIX,grapheneos.ca
 DOMAIN-SUFFIX,grapheneos.com
@@ -12463,6 +12469,7 @@ DOMAIN-SUFFIX,leetcode.com
 DOMAIN-SUFFIX,lefora.com
 DOMAIN-SUFFIX,left21.hk
 DOMAIN-SUFFIX,legaltracker.com
+DOMAIN-SUFFIX,legra.ph
 DOMAIN-SUFFIX,legsex.com
 DOMAIN-SUFFIX,legsjapan.com
 DOMAIN-SUFFIX,leirentv.ca
@@ -13266,6 +13273,7 @@ DOMAIN-SUFFIX,mayijiejie.com
 DOMAIN-SUFFIX,mayimayi.com
 DOMAIN-SUFFIX,maying.co
 DOMAIN-SUFFIX,mbeats-tech.com
+DOMAIN-SUFFIX,mbrx.app
 DOMAIN-SUFFIX,mcadforums.com
 DOMAIN-SUFFIX,mcaf.ee
 DOMAIN-SUFFIX,mcafee.com
@@ -16920,6 +16928,7 @@ DOMAIN-SUFFIX,quitccp.net
 DOMAIN-SUFFIX,quitccp.org
 DOMAIN-SUFFIX,quixel.com
 DOMAIN-SUFFIX,quixel.se
+DOMAIN-SUFFIX,quiz.directory
 DOMAIN-SUFFIX,quizlink.ru
 DOMAIN-SUFFIX,qumingwz.com
 DOMAIN-SUFFIX,quora.com
@@ -19182,6 +19191,7 @@ DOMAIN-SUFFIX,steemitwallet.com
 DOMAIN-SUFFIX,steezylist.com
 DOMAIN-SUFFIX,steganos.com
 DOMAIN-SUFFIX,steganos.net
+DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,stellasora.global
 DOMAIN-SUFFIX,stellasora.jp
 DOMAIN-SUFFIX,stepchina.com
@@ -19505,6 +19515,7 @@ DOMAIN-SUFFIX,t-technologies.ru
 DOMAIN-SUFFIX,t-tolk.ru
 DOMAIN-SUFFIX,t.co
 DOMAIN-SUFFIX,t.finance
+DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,t2.ru
 DOMAIN-SUFFIX,t35.com
 DOMAIN-SUFFIX,t66y.com
@@ -19660,6 +19671,7 @@ DOMAIN-SUFFIX,tcsbank.ru
 DOMAIN-SUFFIX,tcsofbc.org
 DOMAIN-SUFFIX,tcsovi.org
 DOMAIN-SUFFIX,tctsx28d.xyz
+DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,tdev.by
 DOMAIN-SUFFIX,tdm.com.mo
 DOMAIN-SUFFIX,teacherfucksteens.com
@@ -19736,11 +19748,14 @@ DOMAIN-SUFFIX,telebay.com
 DOMAIN-SUFFIX,telecomspace.com
 DOMAIN-SUFFIX,telega.info
 DOMAIN-SUFFIX,telega.me
+DOMAIN-SUFFIX,telega.one
+DOMAIN-SUFFIX,telegra.ph
 DOMAIN-SUFFIX,telegraph.co.uk
 DOMAIN-SUFFIX,telekom.com
 DOMAIN-SUFFIX,telekom.de
 DOMAIN-SUFFIX,telephony.goog
 DOMAIN-SUFFIX,telerik.com
+DOMAIN-SUFFIX,telesco.pe
 DOMAIN-SUFFIX,telesec.de
 DOMAIN-SUFFIX,telesell.com
 DOMAIN-SUFFIX,telex.cc
@@ -19817,6 +19832,7 @@ DOMAIN-SUFFIX,tferwq.com
 DOMAIN-SUFFIX,tfhub.dev
 DOMAIN-SUFFIX,tfiflve.com
 DOMAIN-SUFFIX,tg-me.com
+DOMAIN-SUFFIX,tg.dev
 DOMAIN-SUFFIX,tgdaily.co.kr
 DOMAIN-SUFFIX,tgfcer.com
 DOMAIN-SUFFIX,tgirlcentral.com
@@ -20774,6 +20790,7 @@ DOMAIN-SUFFIX,twttr.net
 DOMAIN-SUFFIX,twurl.nl
 DOMAIN-SUFFIX,twvid.com
 DOMAIN-SUFFIX,twyac.org
+DOMAIN-SUFFIX,tx.me
 DOMAIN-SUFFIX,tx5254.com
 DOMAIN-SUFFIX,tx5ptbp7.com
 DOMAIN-SUFFIX,txcloud.net
@@ -21038,6 +21055,7 @@ DOMAIN-SUFFIX,usenix.org
 DOMAIN-SUFFIX,useplannr.com
 DOMAIN-SUFFIX,userapi.com
 DOMAIN-SUFFIX,userapi.ru
+DOMAIN-SUFFIX,usercontent.dev
 DOMAIN-SUFFIX,usercontent.goog
 DOMAIN-SUFFIX,userdrive.org
 DOMAIN-SUFFIX,usersdrive.com
@@ -23997,6 +24015,11 @@ DOMAIN-SUFFIX,zzgays.com
 DOMAIN-SUFFIX,zzitube.com
 DOMAIN-SUFFIX,zzux.com
 DOMAIN-SUFFIX,zzycdz.com
+IP-ASN,211157,no-resolve
+IP-ASN,44907,no-resolve
+IP-ASN,59930,no-resolve
+IP-ASN,62014,no-resolve
+IP-ASN,62041,no-resolve
 IP-CIDR,101.32.118.0/23
 IP-CIDR,101.32.96.0/20
 IP-CIDR,103.2.28.0/22
@@ -24022,6 +24045,7 @@ IP-CIDR,13.251.24.0/24
 IP-CIDR,13.251.41.0/24
 IP-CIDR,13.32.0.0/15
 IP-CIDR,13.35.0.0/17
+IP-CIDR,139.59.210.98/32,no-resolve
 IP-CIDR,14.102.250.18/31
 IP-CIDR,147.92.128.0/17
 IP-CIDR,149.154.160.0/20
@@ -24049,6 +24073,7 @@ IP-CIDR,180.163.151.34/32
 IP-CIDR,184.173.128.0/17
 IP-CIDR,185.60.216.0/22
 IP-CIDR,185.76.151.0/24
+IP-CIDR,196.55.216.167/32,no-resolve
 IP-CIDR,203.104.103.0/24
 IP-CIDR,203.104.128.0/19
 IP-CIDR,203.174.66.64/26
@@ -24069,6 +24094,7 @@ IP-CIDR,34.224.0.0/12
 IP-CIDR,35.157.215.84/32
 IP-CIDR,35.157.217.255/32
 IP-CIDR,45.64.40.0/22
+IP-CIDR,5.28.192.0/18,no-resolve
 IP-CIDR,50.22.198.204/30
 IP-CIDR,52.200.0.0/13
 IP-CIDR,52.58.0.0/15
@@ -24100,7 +24126,9 @@ IP-CIDR,91.108.0.0/16
 IP-CIDR6,2001:67c:4e8::/48
 IP-CIDR6,2001:b28:f23c::/47
 IP-CIDR6,2001:b28:f23f::/48
+IP-CIDR6,2a0a:f280::/29,no-resolve
 IP-CIDR6,2a0a:f280::/32
+OR,((IP-ASN,44907,no-resolve),(IP-ASN,59930,no-resolve),(IP-ASN,62014,no-resolve),(IP-ASN,62041,no-resolve),(IP-ASN,211157,no-resolve))
 USER-AGENT,battleroyale*
 USER-AGENT,Duolingo*
 USER-AGENT,hearthstone*
