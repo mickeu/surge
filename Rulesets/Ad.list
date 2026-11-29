@@ -1,7 +1,6 @@
 # NAME: Ad
 # MAINTAINER: mickeu
 # UPDATED: 2026-11-29
-# 合并自: Advertising_All.list + Advertising_Supplement.list + Hijacking.list + Privacy.list
 DOMAIN,0.code.cotsta.ru
 DOMAIN,00-gov.cn
 DOMAIN,0026645142c89aeb1.com

@@ -1,30 +1,22 @@
-# NAME: Direct
+# NAME: ChinaMax
 # MAINTAINER: mickeu
 # UPDATED: 2026-11-29
-# 合并自: Direct_Supplement.list + Lan.list + ChinaMedia.list + Video_RESOURCE.list + ChinaMax_All.list
-DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,14033.live.streamtheworld.com
 DOMAIN,156zy.suyunbo.tv
-DOMAIN,17caa75e77d31e1f5a7841e0b3374569.dlied1.cdntips.net
 DOMAIN,19183.live.streamtheworld.com
 DOMAIN,1hdru-hls-otcnet.cdnvideo.ru
 DOMAIN,22283.live.streamtheworld.com
 DOMAIN,22393.live.streamtheworld.com
 DOMAIN,2mdn-cn.net
-DOMAIN,4gsuzhou1.speedtest.jsinfo.net
-DOMAIN,4gsuzhou1.speedtest.jsinfo.net.prod.hosts.ooklaserver.net
 DOMAIN,59ec5453559f0.streamlock.net
 DOMAIN,5c3639aa99149.streamlock.net
-DOMAIN,5gzhenjiang.speedtest.jsinfo.net
-DOMAIN,5gzhenjiang.speedtest.jsinfo.net.prod.hosts.ooklaserver.net
 DOMAIN,6.mms.vlog.xuite.net
 DOMAIN,a.xttv.top
 DOMAIN,abclive2-lh.akamaihd.net
 DOMAIN,activate.activation-v2.kaspersky.com
 DOMAIN,activation-v2.kaspersky.com
 DOMAIN,admob-cn.com
-DOMAIN,afcs.dell.com
 DOMAIN,aka-amd-njpwworld-hls-enlive.akamaized.net
 DOMAIN,alibaba.cdn.steampipe.steamcontent.com
 DOMAIN,aljazeera-eng-hd-live.hls.adaptive.level3.net
@@ -34,17 +26,13 @@ DOMAIN,amdlive-ch03.ctnd.com.edgesuite.net
 DOMAIN,amdlive.ctnd.com.edgesuite.net
 DOMAIN,analytics.strava.com
 DOMAIN,antvlive.ab5c6921.cdnviet.com
-DOMAIN,apd-pcdnvodstat.teg.tencent-cloud.net
 DOMAIN,api.blipsandchitz.me
 DOMAIN,app-analytics-services.com
 DOMAIN,app-measurement-cn.com
 DOMAIN,app-measurement.com
 DOMAIN,apps5.oingo.com
-DOMAIN,aqqmusic.tc.qq.com
 DOMAIN,as-hls-ww-live.akamaized.net
-DOMAIN,aspect-upush.umeng.com
 DOMAIN,astro1.rastream.com
-DOMAIN,asusrouter.com
 DOMAIN,bbstv.clouducs.com
 DOMAIN,beacons.gcp.gvt2.com
 DOMAIN,beacons.gvt2.com
@@ -61,32 +49,25 @@ DOMAIN,cdn.ampproject.org
 DOMAIN,cdn.angruo.com
 DOMAIN,cdn.globalsigncdn.com.cdn.cloudflare.net
 DOMAIN,cdn.hkdtmb.com
-DOMAIN,cdn.jsdelivr.net
 DOMAIN,cgntv-glive.ofsdelivery.net
 DOMAIN,channellive.leshantv.net
 DOMAIN,chaoan.chaoantv.com
 DOMAIN,clickserve.cc-dt.com
 DOMAIN,client.amplifi.com
-DOMAIN,clientperipherals.dell.com
 DOMAIN,cn.download.nvidia.com
 DOMAIN,cn.widevine.com
 DOMAIN,cn.windowssearch.com
 DOMAIN,cpro.baidustatic.com
 DOMAIN,crl.pki.goog
 DOMAIN,crls.pki.goog
-DOMAIN,customization-cdn.dell.com
 DOMAIN,d9af5a60.edmonst.net
 DOMAIN,dartsearch-cn.net
-DOMAIN,dds.dell.com
 DOMAIN,developer.microsoft.com
-DOMAIN,dl.dell.com
-DOMAIN,dldir1.qq.com
 DOMAIN,doubleclick-cn.net
 DOMAIN,doubleclick.net
 DOMAIN,download.jetbrains.com
 DOMAIN,download.microsoft.com
 DOMAIN,e1.vdowowza.vip.hk1.tvb.com
-DOMAIN,ea2cn-dev-outlet.dell.com
 DOMAIN,edge.music-choice-play-chaina1.top.comcast.net
 DOMAIN,end-api.shallow.ink
 DOMAIN,end.shallow.ink
@@ -95,12 +76,10 @@ DOMAIN,fash1043.cloudycdn.services
 DOMAIN,file.hhtv.cc
 DOMAIN,file.mb.leshantv.net
 DOMAIN,firebase-settings.crashlytics.com
-DOMAIN,firmware.dell.com
 DOMAIN,fm901.cityfm.tw
 DOMAIN,fm929.cityfm.tw
 DOMAIN,fm971.cityfm.tw
 DOMAIN,fm983.cityfm.tw
-DOMAIN,ftp.dell.com
 DOMAIN,gayotv.net
 DOMAIN,gonglchuangl.net
 DOMAIN,gongyichuangyi.net
@@ -109,7 +88,6 @@ DOMAIN,gstatic-cn.com
 DOMAIN,gtm.oasisfeng.com
 DOMAIN,hb2stream1.baoxinwen.com
 DOMAIN,hindiabp-lh.akamaihd.net
-DOMAIN,hk.mymonitor.space
 DOMAIN,hls-1.wamu.org
 DOMAIN,hls-video01.cdnvideo.ru
 DOMAIN,hls.cdn.ua
@@ -118,16 +96,10 @@ DOMAIN,hls.qguiyang.com
 DOMAIN,hls.qxtv0763.com
 DOMAIN,hls.wlrn.mobi
 DOMAIN,httpdvb.slave.ttcatv.tv
-DOMAIN,i.dell.com
 DOMAIN,i.pki.goog
-DOMAIN,iacc.qq.com
 DOMAIN,icecast-ruvr.cdnvideo.ru
 DOMAIN,images-cn-8.ssl-images-amazon.com
 DOMAIN,images-cn.ssl-images-amazon.com
-DOMAIN,images.samsung.com
-DOMAIN,ins-eeww7kom.ias.tencent-cloud.net
-DOMAIN,instant.arubanetworks.com
-DOMAIN,ios.video.mpush.qq.com
 DOMAIN,ip.istatmenus.app
 DOMAIN,izattime.qcomgeo2.com
 DOMAIN,jpts.sinovision.net
@@ -149,7 +121,6 @@ DOMAIN,ksn-verdict.geoksn.kaspersky.com
 DOMAIN,kut-hls.streamguys1.com
 DOMAIN,kwmu-flash.streamguys1.com
 DOMAIN,l2.weihai.tv
-DOMAIN,landing-cdn.dell.com
 DOMAIN,lb.streaming.sk
 DOMAIN,live-350k.streamingfast.net
 DOMAIN,live-echotv.cdnvideo.ru
@@ -179,9 +150,6 @@ DOMAIN,liveanevia.mncnow.id
 DOMAIN,livecdn.fptplay.net
 DOMAIN,livecdnh2.tvanywhere.ae
 DOMAIN,lmt.scqstv.com
-DOMAIN,local.adguard.org
-DOMAIN,localhost.weixin.qq.com
-DOMAIN,localhost.work.weixin.qq.com
 DOMAIN,m.567it.com
 DOMAIN,m3u8.file.leshantv.net
 DOMAIN,m3u8channel-bx.wuxianyaan.com
@@ -196,9 +164,6 @@ DOMAIN,media.trrtv.com
 DOMAIN,mediaprima.rastream.com
 DOMAIN,mgugaklive.nowcdn.co.kr
 DOMAIN,mobile.ccdntech.com
-DOMAIN,mobile.shunicomtest.com
-DOMAIN,mobile.shunicomtest.com.prod.hosts.ooklaserver.net
-DOMAIN,moo.qq.com
 DOMAIN,movie.mcas.jp
 DOMAIN,ms3.yichuntv.com
 DOMAIN,n18.rcs.revma.com
@@ -210,9 +175,7 @@ DOMAIN,nis.stream.publicradio.org
 DOMAIN,nprnat-i.akamaihd.net
 DOMAIN,ntservicepack.microsoft.com
 DOMAIN,o.pki.goog
-DOMAIN,oasisauth.h3c.com
 DOMAIN,ocsp.pki.goog
-DOMAIN,omsftp.dell.com
 DOMAIN,origin-a.akamaihd.ne
 DOMAIN,origin-a.akamaihd.net
 DOMAIN,ott-live.olympicchannel.com
@@ -223,10 +186,7 @@ DOMAIN,player.200877926.top
 DOMAIN,prod-controlbe.floonet.goog
 DOMAIN,prod-databe.floonet.goog
 DOMAIN,prod.databe.floonet.goog
-DOMAIN,profiles.dell.com
 DOMAIN,qqlivepull.seedata.top
-DOMAIN,r3dp-webapp.dell.com
-DOMAIN,rdelivery.qq.com
 DOMAIN,recaptcha-cn.net
 DOMAIN,recaptcha.net
 DOMAIN,redirector.bdn.dev
@@ -240,14 +200,11 @@ DOMAIN,refresh-bkg.activation-v2.kaspersky.com
 DOMAIN,rfcmedia.streamguys1.com
 DOMAIN,rfimonde-lh.akamaihd.net
 DOMAIN,rmtv24hweblive-lh.akamaihd.net
-DOMAIN,router.asus.com
 DOMAIN,rthklive1-lh.akamaihd.net
 DOMAIN,rtvcdn.com.au
-DOMAIN,scripting.roayc.com
 DOMAIN,sdn-global-live-streaming-packager-cache-3qsdn.akamaized.net
 DOMAIN,seb.sason.top
 DOMAIN,service.urchin.com
-DOMAIN,setmeup.arubanetworks.com
 DOMAIN,slive.ytn.co.kr
 DOMAIN,sms.imagetasks.com
 DOMAIN,sohucao.duapp.com
@@ -276,25 +233,16 @@ DOMAIN,stream01.dqtv123.com
 DOMAIN,stream1.shopch.jp
 DOMAIN,stream2.cprnetwork.org
 DOMAIN,streamipcf.akamaized.net
-DOMAIN,support.dell.com
-DOMAIN,supportal.dell.com
 DOMAIN,time.xtracloud.net
 DOMAIN,tl.gscm.tv
 DOMAIN,trtcanlitv-lh.akamaihd.net
-DOMAIN,ts.qq.com
-DOMAIN,tsmapi.dell.com
 DOMAIN,tv.cnbeijing.xyz
 DOMAIN,tv.drs.hhtv.cc
 DOMAIN,tv.jrsncn.com
 DOMAIN,tv.nknews.org
 DOMAIN,uni6rtmp.tulix.tv
 DOMAIN,update.crashlytics.com
-DOMAIN,utility.dell.com
-DOMAIN,v.streaming.qq.com
 DOMAIN,v1.one-tv.com
-DOMAIN,video-public-1258344701.shiply-cdn.qq.com
-DOMAIN,video-search-1258344701.shiply-cdn.qq.com
-DOMAIN,video-vip-1258344701.shiply-cdn.qq.com
 DOMAIN,vip888.kuyun99.com
 DOMAIN,voa-lh.akamaihd.net
 DOMAIN,vss.cbnmtv.com
@@ -307,9 +255,7 @@ DOMAIN,wowza.montevideo.com.uy
 DOMAIN,wowza.ner.gov.tw
 DOMAIN,wpc.124ce.sigmacdn.net
 DOMAIN,wuwm.streamguys1.com
-DOMAIN,www.asusrouter.com
 DOMAIN,www.cbsnews.com
-DOMAIN,www.dell.com
 DOMAIN,www.destinationurl.com
 DOMAIN,www.filmon.com
 DOMAIN,www.pxcc.com
@@ -319,7 +265,6 @@ DOMAIN,www.recaptcha.net
 DOMAIN,www.soundvideostar.com
 DOMAIN,www.szmgiptv.com
 DOMAIN,xtratime.qcomgeo2.com
-DOMAIN,yoo.gtimg.com
 DOMAIN,youku.cdn2-youku.com
 DOMAIN,zb.dehua.tv
 DOMAIN,zb.pzhgd.com
@@ -1259,7 +1204,6 @@ DOMAIN-SUFFIX,0c9a2959d10311.beer
 DOMAIN-SUFFIX,0c9b8639d1024.beer
 DOMAIN-SUFFIX,0car0.com
 DOMAIN-SUFFIX,0cname.com
-DOMAIN-SUFFIX,0co3geye.cn
 DOMAIN-SUFFIX,0cokid18352.xin
 DOMAIN-SUFFIX,0cqpj504251.xin
 DOMAIN-SUFFIX,0d.work
@@ -1378,13 +1322,9 @@ DOMAIN-SUFFIX,1-du.net
 DOMAIN-SUFFIX,1-luxury.com
 DOMAIN-SUFFIX,1-sakuracat.com
 DOMAIN-SUFFIX,1-yuan.net
-DOMAIN-SUFFIX,1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 DOMAIN-SUFFIX,1.biz
 DOMAIN-SUFFIX,1.cc
-DOMAIN-SUFFIX,10.in-addr.arpa
 DOMAIN-SUFFIX,100-tong.com
-DOMAIN-SUFFIX,100.100.in-addr.arpa
-DOMAIN-SUFFIX,100.51.198.in-addr.arpa
 DOMAIN-SUFFIX,100.com
 DOMAIN-SUFFIX,100.me
 DOMAIN-SUFFIX,100.travel
@@ -1420,7 +1360,6 @@ DOMAIN-SUFFIX,10010.net
 DOMAIN-SUFFIX,10010.team
 DOMAIN-SUFFIX,10010400.net
 DOMAIN-SUFFIX,10010hb.net
-DOMAIN-SUFFIX,10010hyn.com
 DOMAIN-SUFFIX,10010js.com
 DOMAIN-SUFFIX,10010ll.com
 DOMAIN-SUFFIX,10010mx.com
@@ -1515,7 +1454,6 @@ DOMAIN-SUFFIX,100yingcai.com
 DOMAIN-SUFFIX,100zd.com
 DOMAIN-SUFFIX,100zhuang.com
 DOMAIN-SUFFIX,100zp.com
-DOMAIN-SUFFIX,101.100.in-addr.arpa
 DOMAIN-SUFFIX,101.com
 DOMAIN-SUFFIX,1010-0000.com
 DOMAIN-SUFFIX,10100.com
@@ -1537,7 +1475,6 @@ DOMAIN-SUFFIX,101hr.com
 DOMAIN-SUFFIX,101jiajiao.com
 DOMAIN-SUFFIX,101weiqi.com
 DOMAIN-SUFFIX,101yx.com
-DOMAIN-SUFFIX,102.100.in-addr.arpa
 DOMAIN-SUFFIX,1024fuli.com
 DOMAIN-SUFFIX,1024g.com
 DOMAIN-SUFFIX,1024ie.com
@@ -1548,21 +1485,15 @@ DOMAIN-SUFFIX,1024zx.com
 DOMAIN-SUFFIX,1026jz.com
 DOMAIN-SUFFIX,102no.com
 DOMAIN-SUFFIX,102pay.com
-DOMAIN-SUFFIX,103.100.in-addr.arpa
 DOMAIN-SUFFIX,103153.com
 DOMAIN-SUFFIX,10333.com
 DOMAIN-SUFFIX,10349.com
-DOMAIN-SUFFIX,104.100.in-addr.arpa
-DOMAIN-SUFFIX,105.100.in-addr.arpa
 DOMAIN-SUFFIX,1059.net
-DOMAIN-SUFFIX,106.100.in-addr.arpa
 DOMAIN-SUFFIX,10625fffd42119ce.com
 DOMAIN-SUFFIX,10639888.com
 DOMAIN-SUFFIX,1065m.com
 DOMAIN-SUFFIX,10666114.net
-DOMAIN-SUFFIX,107.100.in-addr.arpa
 DOMAIN-SUFFIX,1073.com
-DOMAIN-SUFFIX,108.100.in-addr.arpa
 DOMAIN-SUFFIX,1088hg41.com
 DOMAIN-SUFFIX,108addf0811012.beer
 DOMAIN-SUFFIX,108ai.com
@@ -1571,7 +1502,6 @@ DOMAIN-SUFFIX,108pk.com
 DOMAIN-SUFFIX,108qi.com
 DOMAIN-SUFFIX,108sq.com
 DOMAIN-SUFFIX,108tian.com
-DOMAIN-SUFFIX,109.100.in-addr.arpa
 DOMAIN-SUFFIX,109.com
 DOMAIN-SUFFIX,109360.com
 DOMAIN-SUFFIX,10966.net
@@ -1598,14 +1528,12 @@ DOMAIN-SUFFIX,10sea.com
 DOMAIN-SUFFIX,10soo.com
 DOMAIN-SUFFIX,10tianqi.com
 DOMAIN-SUFFIX,10yan.com
-DOMAIN-SUFFIX,110.100.in-addr.arpa
 DOMAIN-SUFFIX,110.com
 DOMAIN-SUFFIX,11000011.com
 DOMAIN-SUFFIX,110ask.com
 DOMAIN-SUFFIX,110disk.net
 DOMAIN-SUFFIX,110route.com
 DOMAIN-SUFFIX,110tm.com
-DOMAIN-SUFFIX,111.100.in-addr.arpa
 DOMAIN-SUFFIX,111.com
 DOMAIN-SUFFIX,111111111.com
 DOMAIN-SUFFIX,111237.com
@@ -1620,7 +1548,6 @@ DOMAIN-SUFFIX,1116fad176.info
 DOMAIN-SUFFIX,111867.com
 DOMAIN-SUFFIX,111com.net
 DOMAIN-SUFFIX,111yao.com
-DOMAIN-SUFFIX,112.100.in-addr.arpa
 DOMAIN-SUFFIX,112112.com
 DOMAIN-SUFFIX,112192.com
 DOMAIN-SUFFIX,1122.com
@@ -1630,14 +1557,11 @@ DOMAIN-SUFFIX,1128job.com
 DOMAIN-SUFFIX,112998.xyz
 DOMAIN-SUFFIX,112seo.com
 DOMAIN-SUFFIX,112wan.com
-DOMAIN-SUFFIX,113.0.203.in-addr.arpa
-DOMAIN-SUFFIX,113.100.in-addr.arpa
 DOMAIN-SUFFIX,11315.com
 DOMAIN-SUFFIX,11343.com
 DOMAIN-SUFFIX,113989.com
 DOMAIN-SUFFIX,113dh.com
 DOMAIN-SUFFIX,114-91.com
-DOMAIN-SUFFIX,114.100.in-addr.arpa
 DOMAIN-SUFFIX,114.tel
 DOMAIN-SUFFIX,1145858.com
 DOMAIN-SUFFIX,11467.com
@@ -1680,7 +1604,6 @@ DOMAIN-SUFFIX,114yygh.com
 DOMAIN-SUFFIX,114zhibo.com
 DOMAIN-SUFFIX,114zpw.com
 DOMAIN-SUFFIX,114zw.org
-DOMAIN-SUFFIX,115.100.in-addr.arpa
 DOMAIN-SUFFIX,115.com
 DOMAIN-SUFFIX,115155.xyz
 DOMAIN-SUFFIX,1156.com
@@ -1695,7 +1618,6 @@ DOMAIN-SUFFIX,115img.com
 DOMAIN-SUFFIX,115meta.com
 DOMAIN-SUFFIX,115vod.com
 DOMAIN-SUFFIX,115wg.com
-DOMAIN-SUFFIX,116.100.in-addr.arpa
 DOMAIN-SUFFIX,1166.com
 DOMAIN-SUFFIX,1168.tv
 DOMAIN-SUFFIX,11684.com
@@ -1705,12 +1627,10 @@ DOMAIN-SUFFIX,116cd.net
 DOMAIN-SUFFIX,116daohang.com
 DOMAIN-SUFFIX,116kj.com
 DOMAIN-SUFFIX,116yx.com
-DOMAIN-SUFFIX,117.100.in-addr.arpa
 DOMAIN-SUFFIX,117915.com
 DOMAIN-SUFFIX,117a6af992d4208e.com
 DOMAIN-SUFFIX,117trip.com
 DOMAIN-SUFFIX,117y.com
-DOMAIN-SUFFIX,118.100.in-addr.arpa
 DOMAIN-SUFFIX,118114.net
 DOMAIN-SUFFIX,118360.com
 DOMAIN-SUFFIX,1188fc.com
@@ -1719,7 +1639,6 @@ DOMAIN-SUFFIX,118inns.com
 DOMAIN-SUFFIX,118pan.com
 DOMAIN-SUFFIX,118ttc.com
 DOMAIN-SUFFIX,118wa.com
-DOMAIN-SUFFIX,119.100.in-addr.arpa
 DOMAIN-SUFFIX,1190119.com
 DOMAIN-SUFFIX,119120.org
 DOMAIN-SUFFIX,11951.com
@@ -1754,7 +1673,6 @@ DOMAIN-SUFFIX,11sun.com
 DOMAIN-SUFFIX,11wow.com
 DOMAIN-SUFFIX,11xotn7p.com
 DOMAIN-SUFFIX,11yinyuan.com
-DOMAIN-SUFFIX,120.100.in-addr.arpa
 DOMAIN-SUFFIX,120.net
 DOMAIN-SUFFIX,120918.com
 DOMAIN-SUFFIX,120ask.com
@@ -1775,7 +1693,6 @@ DOMAIN-SUFFIX,120shgc.com
 DOMAIN-SUFFIX,120spd.com
 DOMAIN-SUFFIX,120sun.com
 DOMAIN-SUFFIX,120x.net
-DOMAIN-SUFFIX,121.100.in-addr.arpa
 DOMAIN-SUFFIX,121034.com
 DOMAIN-SUFFIX,121121.net
 DOMAIN-SUFFIX,1212.com
@@ -1787,7 +1704,6 @@ DOMAIN-SUFFIX,121ghs.com
 DOMAIN-SUFFIX,121mai.com
 DOMAIN-SUFFIX,121mu.com
 DOMAIN-SUFFIX,121wty.com
-DOMAIN-SUFFIX,122.100.in-addr.arpa
 DOMAIN-SUFFIX,122521.com
 DOMAIN-SUFFIX,12272.vip
 DOMAIN-SUFFIX,122bid.com
@@ -1796,7 +1712,6 @@ DOMAIN-SUFFIX,122cn.net
 DOMAIN-SUFFIX,122law.com
 DOMAIN-SUFFIX,122w.net
 DOMAIN-SUFFIX,123-789.com
-DOMAIN-SUFFIX,123.100.in-addr.arpa
 DOMAIN-SUFFIX,123.cc
 DOMAIN-SUFFIX,12301.cc
 DOMAIN-SUFFIX,1230539.com
@@ -1901,9 +1816,7 @@ DOMAIN-SUFFIX,123xueshu.com
 DOMAIN-SUFFIX,123yiche.com
 DOMAIN-SUFFIX,123ypw.com
 DOMAIN-SUFFIX,123yx.com
-DOMAIN-SUFFIX,124.100.in-addr.arpa
 DOMAIN-SUFFIX,124866.xyz
-DOMAIN-SUFFIX,125.100.in-addr.arpa
 DOMAIN-SUFFIX,125.la
 DOMAIN-SUFFIX,125180.com
 DOMAIN-SUFFIX,12530.com
@@ -1920,7 +1833,6 @@ DOMAIN-SUFFIX,125school.com
 DOMAIN-SUFFIX,125visa.com
 DOMAIN-SUFFIX,125y.com
 DOMAIN-SUFFIX,125yan.com
-DOMAIN-SUFFIX,126.100.in-addr.arpa
 DOMAIN-SUFFIX,126.am
 DOMAIN-SUFFIX,126.com
 DOMAIN-SUFFIX,126.fm
@@ -1930,9 +1842,7 @@ DOMAIN-SUFFIX,126blog.com
 DOMAIN-SUFFIX,126disk.com
 DOMAIN-SUFFIX,126job.net
 DOMAIN-SUFFIX,126qiye.com
-DOMAIN-SUFFIX,127.100.in-addr.arpa
 DOMAIN-SUFFIX,127.com
-DOMAIN-SUFFIX,127.in-addr.arpa
 DOMAIN-SUFFIX,127.net
 DOMAIN-SUFFIX,127cdn.com
 DOMAIN-SUFFIX,127z.com
@@ -2131,7 +2041,6 @@ DOMAIN-SUFFIX,15wkd6i45lq3.com
 DOMAIN-SUFFIX,15xdd.com
 DOMAIN-SUFFIX,15yl.com
 DOMAIN-SUFFIX,15yunmall.com
-DOMAIN-SUFFIX,16.172.in-addr.arpa
 DOMAIN-SUFFIX,160.com
 DOMAIN-SUFFIX,1601sy4ge0.com
 DOMAIN-SUFFIX,1606c348011042.beer
@@ -2154,7 +2063,6 @@ DOMAIN-SUFFIX,163.link
 DOMAIN-SUFFIX,163.lu
 DOMAIN-SUFFIX,163.net
 DOMAIN-SUFFIX,163110.com
-DOMAIN-SUFFIX,163189.xyz
 DOMAIN-SUFFIX,1633.com
 DOMAIN-SUFFIX,1633.store
 DOMAIN-SUFFIX,1633d.com
@@ -2198,7 +2106,6 @@ DOMAIN-SUFFIX,163yu.com
 DOMAIN-SUFFIX,163yun.com
 DOMAIN-SUFFIX,164580.com
 DOMAIN-SUFFIX,16466.com
-DOMAIN-SUFFIX,16510010.com
 DOMAIN-SUFFIX,165123.com
 DOMAIN-SUFFIX,16537.ru
 DOMAIN-SUFFIX,16587.com
@@ -2219,8 +2126,6 @@ DOMAIN-SUFFIX,166cdn.com
 DOMAIN-SUFFIX,166dns.com
 DOMAIN-SUFFIX,16757.com
 DOMAIN-SUFFIX,16768.com
-DOMAIN-SUFFIX,1678520.xyz
-DOMAIN-SUFFIX,168.192.in-addr.arpa
 DOMAIN-SUFFIX,168.com
 DOMAIN-SUFFIX,16816.com
 DOMAIN-SUFFIX,168267xz.com
@@ -2291,7 +2196,6 @@ DOMAIN-SUFFIX,16type.com
 DOMAIN-SUFFIX,16tz.com
 DOMAIN-SUFFIX,16wl.cc
 DOMAIN-SUFFIX,16xx8.com
-DOMAIN-SUFFIX,17.172.in-addr.arpa
 DOMAIN-SUFFIX,170.com
 DOMAIN-SUFFIX,17025.org
 DOMAIN-SUFFIX,170601.xyz
@@ -2580,7 +2484,6 @@ DOMAIN-SUFFIX,17zuqiu.com
 DOMAIN-SUFFIX,17zwd.com
 DOMAIN-SUFFIX,17zyxy.com
 DOMAIN-SUFFIX,17zyxy.net
-DOMAIN-SUFFIX,18.172.in-addr.arpa
 DOMAIN-SUFFIX,18.cm
 DOMAIN-SUFFIX,18023.com
 DOMAIN-SUFFIX,18095.com
@@ -2683,7 +2586,6 @@ DOMAIN-SUFFIX,18zhongyao.com
 DOMAIN-SUFFIX,18zhuanqian.com
 DOMAIN-SUFFIX,18zp.com
 DOMAIN-SUFFIX,18zw.com
-DOMAIN-SUFFIX,19.172.in-addr.arpa
 DOMAIN-SUFFIX,19.com
 DOMAIN-SUFFIX,190.vip
 DOMAIN-SUFFIX,1900.live
@@ -2954,9 +2856,7 @@ DOMAIN-SUFFIX,1zjob.com
 DOMAIN-SUFFIX,1zu.com
 DOMAIN-SUFFIX,2-class.com
 DOMAIN-SUFFIX,2-mm.net
-DOMAIN-SUFFIX,2.0.192.in-addr.arpa
 DOMAIN-SUFFIX,2.biz
-DOMAIN-SUFFIX,20.172.in-addr.arpa
 DOMAIN-SUFFIX,20001104.com
 DOMAIN-SUFFIX,2000200.com
 DOMAIN-SUFFIX,200022.xyz
@@ -3020,7 +2920,6 @@ DOMAIN-SUFFIX,20xue.com
 DOMAIN-SUFFIX,20xy.cc
 DOMAIN-SUFFIX,20z.com
 DOMAIN-SUFFIX,21-sun.com
-DOMAIN-SUFFIX,21.172.in-addr.arpa
 DOMAIN-SUFFIX,210997.com
 DOMAIN-SUFFIX,210z.com
 DOMAIN-SUFFIX,2113.com
@@ -3147,7 +3046,6 @@ DOMAIN-SUFFIX,21yangjie.com
 DOMAIN-SUFFIX,21yq.com
 DOMAIN-SUFFIX,21ytv.com
 DOMAIN-SUFFIX,21zbs.com
-DOMAIN-SUFFIX,22.172.in-addr.arpa
 DOMAIN-SUFFIX,22.com
 DOMAIN-SUFFIX,220840.com
 DOMAIN-SUFFIX,220c.com
@@ -3207,7 +3105,6 @@ DOMAIN-SUFFIX,22tianbo.com
 DOMAIN-SUFFIX,22tj.com
 DOMAIN-SUFFIX,22vape.com
 DOMAIN-SUFFIX,22vd.com
-DOMAIN-SUFFIX,23.172.in-addr.arpa
 DOMAIN-SUFFIX,230890.com
 DOMAIN-SUFFIX,231083.com
 DOMAIN-SUFFIX,231122.com
@@ -3290,7 +3187,6 @@ DOMAIN-SUFFIX,23xsw.cc
 DOMAIN-SUFFIX,23ye.com
 DOMAIN-SUFFIX,23yy.com
 DOMAIN-SUFFIX,23zw.com
-DOMAIN-SUFFIX,24.172.in-addr.arpa
 DOMAIN-SUFFIX,24198ef3f855c8ff.com
 DOMAIN-SUFFIX,2424ph.com
 DOMAIN-SUFFIX,246546.com
@@ -3314,7 +3210,6 @@ DOMAIN-SUFFIX,24pay.sbs
 DOMAIN-SUFFIX,24th.com
 DOMAIN-SUFFIX,24timemap.com
 DOMAIN-SUFFIX,24u7tos.com
-DOMAIN-SUFFIX,25.172.in-addr.arpa
 DOMAIN-SUFFIX,250.cc
 DOMAIN-SUFFIX,2500.tv
 DOMAIN-SUFFIX,2500city.com
@@ -3328,9 +3223,7 @@ DOMAIN-SUFFIX,253.com
 DOMAIN-SUFFIX,25395.vip
 DOMAIN-SUFFIX,253952.com
 DOMAIN-SUFFIX,253u.com
-DOMAIN-SUFFIX,254.169.in-addr.arpa
 DOMAIN-SUFFIX,254game.com
-DOMAIN-SUFFIX,255.255.255.255.in-addr.arpa
 DOMAIN-SUFFIX,2551aa29811031.beer
 DOMAIN-SUFFIX,255616.com
 DOMAIN-SUFFIX,25565.net
@@ -3366,7 +3259,6 @@ DOMAIN-SUFFIX,25xm.com
 DOMAIN-SUFFIX,25xz.com
 DOMAIN-SUFFIX,25yi.com
 DOMAIN-SUFFIX,25yz.com
-DOMAIN-SUFFIX,26.172.in-addr.arpa
 DOMAIN-SUFFIX,260.net
 DOMAIN-SUFFIX,260068.com
 DOMAIN-SUFFIX,263-mail.net
@@ -3414,7 +3306,6 @@ DOMAIN-SUFFIX,26host.com
 DOMAIN-SUFFIX,26joy.com
 DOMAIN-SUFFIX,26ks.cc
 DOMAIN-SUFFIX,26s.com
-DOMAIN-SUFFIX,27.172.in-addr.arpa
 DOMAIN-SUFFIX,270326012f82.icu
 DOMAIN-SUFFIX,270top.com
 DOMAIN-SUFFIX,27195.vip
@@ -3437,7 +3328,6 @@ DOMAIN-SUFFIX,27daili.com
 DOMAIN-SUFFIX,27l.com
 DOMAIN-SUFFIX,27tj.com
 DOMAIN-SUFFIX,27ws.com
-DOMAIN-SUFFIX,28.172.in-addr.arpa
 DOMAIN-SUFFIX,28.bet
 DOMAIN-SUFFIX,281010.com
 DOMAIN-SUFFIX,28126.cc
@@ -3468,7 +3358,6 @@ DOMAIN-SUFFIX,28tui.com
 DOMAIN-SUFFIX,28yt.com
 DOMAIN-SUFFIX,28z9.com
 DOMAIN-SUFFIX,28zhe.com
-DOMAIN-SUFFIX,29.172.in-addr.arpa
 DOMAIN-SUFFIX,29029.com
 DOMAIN-SUFFIX,2903866.net
 DOMAIN-SUFFIX,291315.com
@@ -3554,7 +3443,6 @@ DOMAIN-SUFFIX,2hua.com
 DOMAIN-SUFFIX,2i1i.com
 DOMAIN-SUFFIX,2ibook.com
 DOMAIN-SUFFIX,2ic.cc
-DOMAIN-SUFFIX,2isbbess.cn
 DOMAIN-SUFFIX,2ita.com
 DOMAIN-SUFFIX,2itcn.com
 DOMAIN-SUFFIX,2j88.com
@@ -3627,7 +3515,6 @@ DOMAIN-SUFFIX,2zzt.com
 DOMAIN-SUFFIX,3-3.me
 DOMAIN-SUFFIX,3-hospital-cqmu.com
 DOMAIN-SUFFIX,3.biz
-DOMAIN-SUFFIX,30.172.in-addr.arpa
 DOMAIN-SUFFIX,30.net
 DOMAIN-SUFFIX,3000.com
 DOMAIN-SUFFIX,300033.info
@@ -3671,7 +3558,6 @@ DOMAIN-SUFFIX,30sche.com
 DOMAIN-SUFFIX,30th-feb.com
 DOMAIN-SUFFIX,30vps.com
 DOMAIN-SUFFIX,30w.co
-DOMAIN-SUFFIX,31.172.in-addr.arpa
 DOMAIN-SUFFIX,31062gs7f9.com
 DOMAIN-SUFFIX,310game.com
 DOMAIN-SUFFIX,310s-2520.com
@@ -3873,7 +3759,6 @@ DOMAIN-SUFFIX,33erwo.com
 DOMAIN-SUFFIX,33ip.com
 DOMAIN-SUFFIX,33iq.com
 DOMAIN-SUFFIX,33lc.com
-DOMAIN-SUFFIX,33lwhaoinc.cn
 DOMAIN-SUFFIX,33ly.com
 DOMAIN-SUFFIX,33map.com
 DOMAIN-SUFFIX,33map.net
@@ -4130,7 +4015,6 @@ DOMAIN-SUFFIX,360zmr.com
 DOMAIN-SUFFIX,360zqaq.com
 DOMAIN-SUFFIX,360zqf.com
 DOMAIN-SUFFIX,360zuqiu.com
-DOMAIN-SUFFIX,360zy.com
 DOMAIN-SUFFIX,36130.com
 DOMAIN-SUFFIX,361757.com
 DOMAIN-SUFFIX,3618med.com
@@ -5987,7 +5871,6 @@ DOMAIN-SUFFIX,52mip.com
 DOMAIN-SUFFIX,52ml.net
 DOMAIN-SUFFIX,52mqbiao.com
 DOMAIN-SUFFIX,52mtc.com
-DOMAIN-SUFFIX,52mtkvideo.cn
 DOMAIN-SUFFIX,52muban.com
 DOMAIN-SUFFIX,52muyou.com
 DOMAIN-SUFFIX,52mvp.com
@@ -6265,7 +6148,6 @@ DOMAIN-SUFFIX,55y.cc
 DOMAIN-SUFFIX,55y5.com
 DOMAIN-SUFFIX,55zhoucheng.com
 DOMAIN-SUFFIX,55zs.com
-DOMAIN-SUFFIX,56.com
 DOMAIN-SUFFIX,560.im
 DOMAIN-SUFFIX,56015.com
 DOMAIN-SUFFIX,5606968d01021.beer
@@ -6930,7 +6812,6 @@ DOMAIN-SUFFIX,63pe.com
 DOMAIN-SUFFIX,63u.net
 DOMAIN-SUFFIX,63yx.com
 DOMAIN-SUFFIX,63yy.com
-DOMAIN-SUFFIX,64.100.in-addr.arpa
 DOMAIN-SUFFIX,641.com
 DOMAIN-SUFFIX,642online.com
 DOMAIN-SUFFIX,64365.com
@@ -6951,7 +6832,6 @@ DOMAIN-SUFFIX,64mv.com
 DOMAIN-SUFFIX,64oak78y99.com
 DOMAIN-SUFFIX,64pay.com
 DOMAIN-SUFFIX,64ptd74095.com
-DOMAIN-SUFFIX,65.100.in-addr.arpa
 DOMAIN-SUFFIX,6501111.com
 DOMAIN-SUFFIX,65119.com
 DOMAIN-SUFFIX,651700.com
@@ -6977,7 +6857,6 @@ DOMAIN-SUFFIX,65box.com
 DOMAIN-SUFFIX,65ec0ea7f04562ad.com
 DOMAIN-SUFFIX,65liuxue.com
 DOMAIN-SUFFIX,65mhxy.com
-DOMAIN-SUFFIX,66.100.in-addr.arpa
 DOMAIN-SUFFIX,6600.org
 DOMAIN-SUFFIX,66016.com
 DOMAIN-SUFFIX,660378.com
@@ -7112,7 +6991,6 @@ DOMAIN-SUFFIX,66yyba.com
 DOMAIN-SUFFIX,66zhang.com
 DOMAIN-SUFFIX,66zhizu.com
 DOMAIN-SUFFIX,66zhuang.com
-DOMAIN-SUFFIX,67.100.in-addr.arpa
 DOMAIN-SUFFIX,67.com
 DOMAIN-SUFFIX,67017.com
 DOMAIN-SUFFIX,670e13a8f11042.beer
@@ -7148,7 +7026,6 @@ DOMAIN-SUFFIX,67tool.com
 DOMAIN-SUFFIX,67wanwan.com
 DOMAIN-SUFFIX,67wx.com
 DOMAIN-SUFFIX,67y.com
-DOMAIN-SUFFIX,68.100.in-addr.arpa
 DOMAIN-SUFFIX,68.com
 DOMAIN-SUFFIX,68.gy
 DOMAIN-SUFFIX,68.vip
@@ -7193,7 +7070,6 @@ DOMAIN-SUFFIX,68team.com
 DOMAIN-SUFFIX,68u.co
 DOMAIN-SUFFIX,68websoft.com
 DOMAIN-SUFFIX,68zhan.net
-DOMAIN-SUFFIX,69.100.in-addr.arpa
 DOMAIN-SUFFIX,69090.com
 DOMAIN-SUFFIX,6912s.com
 DOMAIN-SUFFIX,6917.com
@@ -7220,7 +7096,6 @@ DOMAIN-SUFFIX,699h5.com
 DOMAIN-SUFFIX,699pic.com
 DOMAIN-SUFFIX,69fd4a3dbd02f66c.com
 DOMAIN-SUFFIX,69g.com
-DOMAIN-SUFFIX,69mini.com
 DOMAIN-SUFFIX,69mok.com
 DOMAIN-SUFFIX,69shu.org
 DOMAIN-SUFFIX,69shuba.cc
@@ -7358,7 +7233,6 @@ DOMAIN-SUFFIX,7-che.com
 DOMAIN-SUFFIX,7-meeting.com
 DOMAIN-SUFFIX,7-mi.net
 DOMAIN-SUFFIX,7-wx.com
-DOMAIN-SUFFIX,70.100.in-addr.arpa
 DOMAIN-SUFFIX,70.cc
 DOMAIN-SUFFIX,700618.com
 DOMAIN-SUFFIX,70098.com
@@ -7385,8 +7259,6 @@ DOMAIN-SUFFIX,70pf2fj3sd.com
 DOMAIN-SUFFIX,70ppt.com
 DOMAIN-SUFFIX,70ym.com
 DOMAIN-SUFFIX,70yx.com
-DOMAIN-SUFFIX,71.100.in-addr.arpa
-DOMAIN-SUFFIX,71.am.com
 DOMAIN-SUFFIX,71.net
 DOMAIN-SUFFIX,710hf.com
 DOMAIN-SUFFIX,7114.com
@@ -7424,8 +7296,6 @@ DOMAIN-SUFFIX,71big.net
 DOMAIN-SUFFIX,71d7f1e121019.beer
 DOMAIN-SUFFIX,71dm.com
 DOMAIN-SUFFIX,71e.com
-DOMAIN-SUFFIX,71edge.com
-DOMAIN-SUFFIX,71edge.net
 DOMAIN-SUFFIX,71edge.work
 DOMAIN-SUFFIX,71elink.com
 DOMAIN-SUFFIX,71f68cc351015.beer
@@ -7441,7 +7311,6 @@ DOMAIN-SUFFIX,71wl.com
 DOMAIN-SUFFIX,71xe.com
 DOMAIN-SUFFIX,71xk.com
 DOMAIN-SUFFIX,71ywl.com
-DOMAIN-SUFFIX,72.100.in-addr.arpa
 DOMAIN-SUFFIX,72.chat
 DOMAIN-SUFFIX,72.com
 DOMAIN-SUFFIX,72017.net
@@ -7498,7 +7367,6 @@ DOMAIN-SUFFIX,72xuan.com
 DOMAIN-SUFFIX,72y.co
 DOMAIN-SUFFIX,72yun.com
 DOMAIN-SUFFIX,72zhan.com
-DOMAIN-SUFFIX,73.100.in-addr.arpa
 DOMAIN-SUFFIX,730d60bec10281.beer
 DOMAIN-SUFFIX,731.tv
 DOMAIN-SUFFIX,73110010.com
@@ -7521,7 +7389,6 @@ DOMAIN-SUFFIX,73d1708e01022.beer
 DOMAIN-SUFFIX,73ea00c7710272.beer
 DOMAIN-SUFFIX,73so.com
 DOMAIN-SUFFIX,73zw8.com
-DOMAIN-SUFFIX,74.100.in-addr.arpa
 DOMAIN-SUFFIX,74.com
 DOMAIN-SUFFIX,7415.com
 DOMAIN-SUFFIX,741b0fca410271.beer
@@ -7543,7 +7410,6 @@ DOMAIN-SUFFIX,74da6ad581020.beer
 DOMAIN-SUFFIX,74dns.com
 DOMAIN-SUFFIX,74f11ac633122c20.com
 DOMAIN-SUFFIX,74hao.com
-DOMAIN-SUFFIX,75.100.in-addr.arpa
 DOMAIN-SUFFIX,75.team
 DOMAIN-SUFFIX,75111.com
 DOMAIN-SUFFIX,75111.net
@@ -7569,7 +7435,6 @@ DOMAIN-SUFFIX,75pk.com
 DOMAIN-SUFFIX,75team.com
 DOMAIN-SUFFIX,75txt.com
 DOMAIN-SUFFIX,75ww.com
-DOMAIN-SUFFIX,76.100.in-addr.arpa
 DOMAIN-SUFFIX,7618.com
 DOMAIN-SUFFIX,7651.com
 DOMAIN-SUFFIX,766.com
@@ -7594,7 +7459,6 @@ DOMAIN-SUFFIX,76ju.com
 DOMAIN-SUFFIX,76pay.com
 DOMAIN-SUFFIX,76y.com
 DOMAIN-SUFFIX,76zu.com
-DOMAIN-SUFFIX,77.100.in-addr.arpa
 DOMAIN-SUFFIX,77005163.xyz
 DOMAIN-SUFFIX,770539.com
 DOMAIN-SUFFIX,7711.com
@@ -7696,7 +7560,6 @@ DOMAIN-SUFFIX,77yx.com
 DOMAIN-SUFFIX,77zhangh.com
 DOMAIN-SUFFIX,77zhanghao.com
 DOMAIN-SUFFIX,77zn.com
-DOMAIN-SUFFIX,78.100.in-addr.arpa
 DOMAIN-SUFFIX,78.link
 DOMAIN-SUFFIX,781203.com
 DOMAIN-SUFFIX,78126dh.com
@@ -7733,7 +7596,6 @@ DOMAIN-SUFFIX,78os.com
 DOMAIN-SUFFIX,78plat.com
 DOMAIN-SUFFIX,78v.com
 DOMAIN-SUFFIX,78yx.net
-DOMAIN-SUFFIX,79.100.in-addr.arpa
 DOMAIN-SUFFIX,79.biz
 DOMAIN-SUFFIX,790.com
 DOMAIN-SUFFIX,790a8f76c10301.beer
@@ -7919,11 +7781,8 @@ DOMAIN-SUFFIX,7zkj.com
 DOMAIN-SUFFIX,7zm.com
 DOMAIN-SUFFIX,7zz6.com
 DOMAIN-SUFFIX,7zzy.com
-DOMAIN-SUFFIX,8.b.d.0.1.0.0.2.ip6.arpa
 DOMAIN-SUFFIX,8.biz
-DOMAIN-SUFFIX,8.e.f.ip6.arpa
 DOMAIN-SUFFIX,8.xyz
-DOMAIN-SUFFIX,80.100.in-addr.arpa
 DOMAIN-SUFFIX,80000.cc
 DOMAIN-SUFFIX,8000yi.com
 DOMAIN-SUFFIX,800507.com
@@ -8013,7 +7872,6 @@ DOMAIN-SUFFIX,80x.co
 DOMAIN-SUFFIX,80xg.com
 DOMAIN-SUFFIX,80xs.la
 DOMAIN-SUFFIX,80zw.info
-DOMAIN-SUFFIX,81.100.in-addr.arpa
 DOMAIN-SUFFIX,8100ab16d11021.beer
 DOMAIN-SUFFIX,810840.com
 DOMAIN-SUFFIX,81138183c1024.beer
@@ -8068,7 +7926,6 @@ DOMAIN-SUFFIX,81xy.com
 DOMAIN-SUFFIX,81zhongwenx.com
 DOMAIN-SUFFIX,81zw.com
 DOMAIN-SUFFIX,81zw.la
-DOMAIN-SUFFIX,82.100.in-addr.arpa
 DOMAIN-SUFFIX,8203app.com
 DOMAIN-SUFFIX,8207hh.net
 DOMAIN-SUFFIX,8207uu.net
@@ -8100,7 +7957,6 @@ DOMAIN-SUFFIX,82flex.com
 DOMAIN-SUFFIX,82ip.com
 DOMAIN-SUFFIX,82ky.com
 DOMAIN-SUFFIX,82pk.com
-DOMAIN-SUFFIX,83.100.in-addr.arpa
 DOMAIN-SUFFIX,830096.com
 DOMAIN-SUFFIX,83124.com
 DOMAIN-SUFFIX,83133.com
@@ -8128,7 +7984,6 @@ DOMAIN-SUFFIX,83iiq501o2.com
 DOMAIN-SUFFIX,83kxs.com
 DOMAIN-SUFFIX,83mo7n9giq.com
 DOMAIN-SUFFIX,83x.cc
-DOMAIN-SUFFIX,84.100.in-addr.arpa
 DOMAIN-SUFFIX,84.com
 DOMAIN-SUFFIX,84.vc
 DOMAIN-SUFFIX,84008.com
@@ -8148,7 +8003,6 @@ DOMAIN-SUFFIX,84d8388721016.beer
 DOMAIN-SUFFIX,84ke.com
 DOMAIN-SUFFIX,84ktv.com
 DOMAIN-SUFFIX,84ny.com
-DOMAIN-SUFFIX,85.100.in-addr.arpa
 DOMAIN-SUFFIX,850718.xyz
 DOMAIN-SUFFIX,85229666.com
 DOMAIN-SUFFIX,85253000.com
@@ -8167,7 +8021,6 @@ DOMAIN-SUFFIX,85jk.com
 DOMAIN-SUFFIX,85sc.com
 DOMAIN-SUFFIX,85xt.com
 DOMAIN-SUFFIX,86-import.com
-DOMAIN-SUFFIX,86.100.in-addr.arpa
 DOMAIN-SUFFIX,860029.com
 DOMAIN-SUFFIX,860527.com
 DOMAIN-SUFFIX,860598.com
@@ -8232,7 +8085,6 @@ DOMAIN-SUFFIX,86wol.com
 DOMAIN-SUFFIX,86xq.com
 DOMAIN-SUFFIX,86y.org
 DOMAIN-SUFFIX,86yqy.com
-DOMAIN-SUFFIX,87.100.in-addr.arpa
 DOMAIN-SUFFIX,87.vip
 DOMAIN-SUFFIX,870.com
 DOMAIN-SUFFIX,870818.com
@@ -8270,7 +8122,6 @@ DOMAIN-SUFFIX,87pk.com
 DOMAIN-SUFFIX,87vr.com
 DOMAIN-SUFFIX,87yy.com
 DOMAIN-SUFFIX,88-z.com
-DOMAIN-SUFFIX,88.100.in-addr.arpa
 DOMAIN-SUFFIX,88.com
 DOMAIN-SUFFIX,880.net
 DOMAIN-SUFFIX,8800.org
@@ -8385,7 +8236,6 @@ DOMAIN-SUFFIX,88y5.com
 DOMAIN-SUFFIX,88ysg.com
 DOMAIN-SUFFIX,88zha.com
 DOMAIN-SUFFIX,88zjzy.com
-DOMAIN-SUFFIX,89.100.in-addr.arpa
 DOMAIN-SUFFIX,89006006.com
 DOMAIN-SUFFIX,8910.io
 DOMAIN-SUFFIX,89178.com
@@ -8536,10 +8386,8 @@ DOMAIN-SUFFIX,8zy.com
 DOMAIN-SUFFIX,9-xin.com
 DOMAIN-SUFFIX,9-zhuce.com
 DOMAIN-SUFFIX,9.biz
-DOMAIN-SUFFIX,9.e.f.ip6.arpa
 DOMAIN-SUFFIX,9.plus
 DOMAIN-SUFFIX,9.xyz
-DOMAIN-SUFFIX,90.100.in-addr.arpa
 DOMAIN-SUFFIX,90.cc
 DOMAIN-SUFFIX,900.la
 DOMAIN-SUFFIX,900.vc
@@ -8577,7 +8425,6 @@ DOMAIN-SUFFIX,90yang.com
 DOMAIN-SUFFIX,90yk.com
 DOMAIN-SUFFIX,90zm.net
 DOMAIN-SUFFIX,91-box.com
-DOMAIN-SUFFIX,91.100.in-addr.arpa
 DOMAIN-SUFFIX,91.com
 DOMAIN-SUFFIX,91.plus
 DOMAIN-SUFFIX,9100.ink
@@ -8803,7 +8650,6 @@ DOMAIN-SUFFIX,91yywan.com
 DOMAIN-SUFFIX,91zhongkao.com
 DOMAIN-SUFFIX,91zhuti.com
 DOMAIN-SUFFIX,91znyx.com
-DOMAIN-SUFFIX,92.100.in-addr.arpa
 DOMAIN-SUFFIX,92.net
 DOMAIN-SUFFIX,920uc.com
 DOMAIN-SUFFIX,921.com
@@ -8872,7 +8718,6 @@ DOMAIN-SUFFIX,92yo.com
 DOMAIN-SUFFIX,92zc.com
 DOMAIN-SUFFIX,92zhiqu.com
 DOMAIN-SUFFIX,92zuqu.com
-DOMAIN-SUFFIX,93.100.in-addr.arpa
 DOMAIN-SUFFIX,930a48879eaa652b.com
 DOMAIN-SUFFIX,930hh.com
 DOMAIN-SUFFIX,9312.net
@@ -8909,7 +8754,6 @@ DOMAIN-SUFFIX,93wgames.com
 DOMAIN-SUFFIX,93yo.com
 DOMAIN-SUFFIX,93you.com
 DOMAIN-SUFFIX,93zp.com
-DOMAIN-SUFFIX,94.100.in-addr.arpa
 DOMAIN-SUFFIX,94001.vip
 DOMAIN-SUFFIX,940177.com
 DOMAIN-SUFFIX,940304.xyz
@@ -8952,7 +8796,6 @@ DOMAIN-SUFFIX,94xy.com
 DOMAIN-SUFFIX,94you.net
 DOMAIN-SUFFIX,94ys.com
 DOMAIN-SUFFIX,95-1.vip
-DOMAIN-SUFFIX,95.100.in-addr.arpa
 DOMAIN-SUFFIX,95.com
 DOMAIN-SUFFIX,95001111.com
 DOMAIN-SUFFIX,95007.com
@@ -9032,7 +8875,6 @@ DOMAIN-SUFFIX,95shubao.info
 DOMAIN-SUFFIX,95xiu.com
 DOMAIN-SUFFIX,95ye.com
 DOMAIN-SUFFIX,95yijing.com
-DOMAIN-SUFFIX,96.100.in-addr.arpa
 DOMAIN-SUFFIX,960123.com
 DOMAIN-SUFFIX,960638.com
 DOMAIN-SUFFIX,96090090.com
@@ -9106,7 +8948,6 @@ DOMAIN-SUFFIX,96weixin.com
 DOMAIN-SUFFIX,96xz.com
 DOMAIN-SUFFIX,96yx.com
 DOMAIN-SUFFIX,96zxue.com
-DOMAIN-SUFFIX,97.100.in-addr.arpa
 DOMAIN-SUFFIX,97.biz
 DOMAIN-SUFFIX,97.cc
 DOMAIN-SUFFIX,970mhz.com
@@ -9153,7 +8994,6 @@ DOMAIN-SUFFIX,97wd.com
 DOMAIN-SUFFIX,97wyw.com
 DOMAIN-SUFFIX,97xdj.net
 DOMAIN-SUFFIX,97zm.com
-DOMAIN-SUFFIX,98.100.in-addr.arpa
 DOMAIN-SUFFIX,98.com
 DOMAIN-SUFFIX,98.ma
 DOMAIN-SUFFIX,980.ag
@@ -9213,7 +9053,6 @@ DOMAIN-SUFFIX,98xz.com
 DOMAIN-SUFFIX,98yl.com
 DOMAIN-SUFFIX,98zhibo.com
 DOMAIN-SUFFIX,98znz.com
-DOMAIN-SUFFIX,99.100.in-addr.arpa
 DOMAIN-SUFFIX,99.com
 DOMAIN-SUFFIX,99113guoji.com
 DOMAIN-SUFFIX,99114.com
@@ -9519,7 +9358,6 @@ DOMAIN-SUFFIX,9xiu.com
 DOMAIN-SUFFIX,9xiuzb.com
 DOMAIN-SUFFIX,9xo9.com
 DOMAIN-SUFFIX,9xs.org
-DOMAIN-SUFFIX,9xsecndns.cn
 DOMAIN-SUFFIX,9xun.com
 DOMAIN-SUFFIX,9ya.net
 DOMAIN-SUFFIX,9yao.com
@@ -9551,7 +9389,6 @@ DOMAIN-SUFFIX,a-map.vip
 DOMAIN-SUFFIX,a-startech.com
 DOMAIN-SUFFIX,a-sy.com
 DOMAIN-SUFFIX,a-xun.com
-DOMAIN-SUFFIX,a.e.f.ip6.arpa
 DOMAIN-SUFFIX,a049636971024.beer
 DOMAIN-SUFFIX,a04d48409e40ca3f.com
 DOMAIN-SUFFIX,a0598.com
@@ -9823,7 +9660,6 @@ DOMAIN-SUFFIX,acejoy.com
 DOMAIN-SUFFIX,acelamicro.com
 DOMAIN-SUFFIX,aceoo.com
 DOMAIN-SUFFIX,acepanel.net
-DOMAIN-SUFFIX,acer.com
 DOMAIN-SUFFIX,acetace.com
 DOMAIN-SUFFIX,acetaffy.club
 DOMAIN-SUFFIX,acetar.com
@@ -9831,10 +9667,7 @@ DOMAIN-SUFFIX,acewill.net
 DOMAIN-SUFFIX,acfechina.org
 DOMAIN-SUFFIX,acflow.com
 DOMAIN-SUFFIX,acftu.org
-DOMAIN-SUFFIX,acfun.cn
-DOMAIN-SUFFIX,acfun.com
 DOMAIN-SUFFIX,acfun.net
-DOMAIN-SUFFIX,acfun.tv
 DOMAIN-SUFFIX,acfunchina.com
 DOMAIN-SUFFIX,acfunchina.net
 DOMAIN-SUFFIX,acg.gd
@@ -9868,7 +9701,6 @@ DOMAIN-SUFFIX,acing.com
 DOMAIN-SUFFIX,acingame.com
 DOMAIN-SUFFIX,acirclea.com
 DOMAIN-SUFFIX,acirno.com
-DOMAIN-SUFFIX,acl4.ssr
 DOMAIN-SUFFIX,acloudbaas.com
 DOMAIN-SUFFIX,acloudrender.com
 DOMAIN-SUFFIX,acm.org
@@ -9976,7 +9808,6 @@ DOMAIN-SUFFIX,adesk.com
 DOMAIN-SUFFIX,adeskpro.com
 DOMAIN-SUFFIX,adexplain.com
 DOMAIN-SUFFIX,adfaith.com
-DOMAIN-SUFFIX,adfg8.vip
 DOMAIN-SUFFIX,adfortest.com
 DOMAIN-SUFFIX,adfuns.com
 DOMAIN-SUFFIX,adg-dental.com
@@ -10504,7 +10335,6 @@ DOMAIN-SUFFIX,ai-ways.com
 DOMAIN-SUFFIX,ai-yuanjing.com
 DOMAIN-SUFFIX,ai.cc
 DOMAIN-SUFFIX,ai.run
-DOMAIN-SUFFIX,ai.xiaomi.com
 DOMAIN-SUFFIX,ai012.com
 DOMAIN-SUFFIX,ai0513.com
 DOMAIN-SUFFIX,ai257.com
@@ -10520,8 +10350,6 @@ DOMAIN-SUFFIX,aiaigame.com
 DOMAIN-SUFFIX,aiaigu168.com
 DOMAIN-SUFFIX,aiaitie.com
 DOMAIN-SUFFIX,aialbb.com
-DOMAIN-SUFFIX,aianno.cn
-DOMAIN-SUFFIX,aianno.com
 DOMAIN-SUFFIX,aiaor.com
 DOMAIN-SUFFIX,aiappx.com
 DOMAIN-SUFFIX,aiba.com
@@ -10856,9 +10684,6 @@ DOMAIN-SUFFIX,aiqin.com
 DOMAIN-SUFFIX,aiqisoft.com
 DOMAIN-SUFFIX,aiqiye.cc
 DOMAIN-SUFFIX,aiqiyi.com
-DOMAIN-SUFFIX,aiqiyicloud-mgmt.com
-DOMAIN-SUFFIX,aiqiyicloud.com
-DOMAIN-SUFFIX,aiqiyicloud.net
 DOMAIN-SUFFIX,aiqle.com
 DOMAIN-SUFFIX,aiqu.com
 DOMAIN-SUFFIX,aiqu.design
@@ -11014,7 +10839,6 @@ DOMAIN-SUFFIX,aixiawx.com
 DOMAIN-SUFFIX,aixiaxs.com
 DOMAIN-SUFFIX,aixiaxsw.com
 DOMAIN-SUFFIX,aixiezuobao.com
-DOMAIN-SUFFIX,aixifan.com
 DOMAIN-SUFFIX,aixigua.com
 DOMAIN-SUFFIX,aixin-ins.com
 DOMAIN-SUFFIX,aixin-life.com
@@ -11259,7 +11083,6 @@ DOMAIN-SUFFIX,alibabastars.com
 DOMAIN-SUFFIX,alibabatech.org
 DOMAIN-SUFFIX,alibabatechqa.com
 DOMAIN-SUFFIX,alibabaued.com
-DOMAIN-SUFFIX,alibabauser.com
 DOMAIN-SUFFIX,alibabausercontent.com
 DOMAIN-SUFFIX,alibabawood.com
 DOMAIN-SUFFIX,alibench.com
@@ -11736,7 +11559,6 @@ DOMAIN-SUFFIX,amphenol-industrial.com
 DOMAIN-SUFFIX,amphenol-jet.com
 DOMAIN-SUFFIX,amphibiachina.org
 DOMAIN-SUFFIX,amplesky.com
-DOMAIN-SUFFIX,amplifi.com
 DOMAIN-SUFFIX,amplly.com
 DOMAIN-SUFFIX,ampmake.com
 DOMAIN-SUFFIX,ampxl.com
@@ -11817,7 +11639,6 @@ DOMAIN-SUFFIX,android-doc.com
 DOMAIN-SUFFIX,android-studio.org
 DOMAIN-SUFFIX,androidesk.com
 DOMAIN-SUFFIX,androidga.com
-DOMAIN-SUFFIX,androidgo.duapp.com
 DOMAIN-SUFFIX,androidinvest.com
 DOMAIN-SUFFIX,androidmi.com
 DOMAIN-SUFFIX,androidmov.com
@@ -12346,11 +12167,9 @@ DOMAIN-SUFFIX,api-m.com
 DOMAIN-SUFFIX,api-vod-qcloud.com
 DOMAIN-SUFFIX,api.anythinktech.com
 DOMAIN-SUFFIX,api.crisp.chat
-DOMAIN-SUFFIX,api.game.letvstore.com
 DOMAIN-SUFFIX,api.so
 DOMAIN-SUFFIX,apiairasia.com
 DOMAIN-SUFFIX,apiandroid.com
-DOMAIN-SUFFIX,apibdzy.com
 DOMAIN-SUFFIX,apicase.io
 DOMAIN-SUFFIX,apicgate.com
 DOMAIN-SUFFIX,apichina.com
@@ -13506,7 +13325,6 @@ DOMAIN-SUFFIX,b-fairy.com
 DOMAIN-SUFFIX,b-k-automation.com
 DOMAIN-SUFFIX,b-raymedia.com
 DOMAIN-SUFFIX,b.biz
-DOMAIN-SUFFIX,b.e.f.ip6.arpa
 DOMAIN-SUFFIX,b01.net
 DOMAIN-SUFFIX,b041e427810281.beer
 DOMAIN-SUFFIX,b07cceaf011012.beer
@@ -13575,7 +13393,6 @@ DOMAIN-SUFFIX,b76ad11181024.beer
 DOMAIN-SUFFIX,b7e314d4810241.beer
 DOMAIN-SUFFIX,b7eeeb26810241.beer
 DOMAIN-SUFFIX,b7f3192.com
-DOMAIN-SUFFIX,b82yxres.cn
 DOMAIN-SUFFIX,b83d11444463a621.com
 DOMAIN-SUFFIX,b883481331023.beer
 DOMAIN-SUFFIX,b8e4d120a10271.beer
@@ -13960,7 +13777,6 @@ DOMAIN-SUFFIX,baiwutong.com
 DOMAIN-SUFFIX,baixiangfood.com
 DOMAIN-SUFFIX,baixiaosheng.net
 DOMAIN-SUFFIX,baixihuang.com
-DOMAIN-SUFFIX,baixing.com
 DOMAIN-SUFFIX,baixing.net
 DOMAIN-SUFFIX,baixingjob.com
 DOMAIN-SUFFIX,baixingyllh.com
@@ -13972,7 +13788,6 @@ DOMAIN-SUFFIX,baiycap.net
 DOMAIN-SUFFIX,baiye5.com
 DOMAIN-SUFFIX,baiyi.shop
 DOMAIN-SUFFIX,baiyikc.com
-DOMAIN-SUFFIX,baiying.com
 DOMAIN-SUFFIX,baiyinggd.com
 DOMAIN-SUFFIX,baiyintouzi.com
 DOMAIN-SUFFIX,baiyishequ.com
@@ -14232,7 +14047,6 @@ DOMAIN-SUFFIX,baofeng.com
 DOMAIN-SUFFIX,baofeng.la
 DOMAIN-SUFFIX,baofeng.mobi
 DOMAIN-SUFFIX,baofeng.net
-DOMAIN-SUFFIX,baofeng11.com
 DOMAIN-SUFFIX,baofeng365.com
 DOMAIN-SUFFIX,baofengtv.com
 DOMAIN-SUFFIX,baofoo.com
@@ -14732,7 +14546,6 @@ DOMAIN-SUFFIX,bdxiguaimg.com
 DOMAIN-SUFFIX,bdxigualive.com
 DOMAIN-SUFFIX,bdxiguastatic.com
 DOMAIN-SUFFIX,bdxiguavod.com
-DOMAIN-SUFFIX,bdximg.com
 DOMAIN-SUFFIX,bdxpa.com
 DOMAIN-SUFFIX,bdxx.net
 DOMAIN-SUFFIX,bdxyz.com
@@ -14748,7 +14561,6 @@ DOMAIN-SUFFIX,bdysite.com
 DOMAIN-SUFFIX,bdysites.com
 DOMAIN-SUFFIX,bdzhipin.com
 DOMAIN-SUFFIX,bdzjdsagslb.com
-DOMAIN-SUFFIX,bdzyimg1.com
 DOMAIN-SUFFIX,be-xx.com
 DOMAIN-SUFFIX,be1775.com
 DOMAIN-SUFFIX,be84433f5ce02a66.com
@@ -15255,8 +15067,6 @@ DOMAIN-SUFFIX,bfsutw.com
 DOMAIN-SUFFIX,bfsxmj.com
 DOMAIN-SUFFIX,bft-robot.com
 DOMAIN-SUFFIX,bftv.com
-DOMAIN-SUFFIX,bfvp26.com
-DOMAIN-SUFFIX,bfvvs.com
 DOMAIN-SUFFIX,bfw.wiki
 DOMAIN-SUFFIX,bfxiuxianqipai.com
 DOMAIN-SUFFIX,bfxpj888.com
@@ -15264,7 +15074,6 @@ DOMAIN-SUFFIX,bfypq.com
 DOMAIN-SUFFIX,bfyx.com
 DOMAIN-SUFFIX,bfyx.net
 DOMAIN-SUFFIX,bfzhan.com
-DOMAIN-SUFFIX,bfzypic.com
 DOMAIN-SUFFIX,bfzzmj.com
 DOMAIN-SUFFIX,bg45.com
 DOMAIN-SUFFIX,bg7ywl.com
@@ -16575,7 +16384,6 @@ DOMAIN-SUFFIX,blazefire.net
 DOMAIN-SUFFIX,blazor.zone
 DOMAIN-SUFFIX,blbilibili.com
 DOMAIN-SUFFIX,blbl.online
-DOMAIN-SUFFIX,blbtgg.com
 DOMAIN-SUFFIX,blbx.com
 DOMAIN-SUFFIX,blctsy.com
 DOMAIN-SUFFIX,bld365.com
@@ -17624,7 +17432,6 @@ DOMAIN-SUFFIX,bvgtm.com
 DOMAIN-SUFFIX,bvgv.com
 DOMAIN-SUFFIX,bvmc.cc
 DOMAIN-SUFFIX,bvseo.com
-DOMAIN-SUFFIX,bvvvvvvvvv1f.com
 DOMAIN-SUFFIX,bw1006.com
 DOMAIN-SUFFIX,bw30yun.com
 DOMAIN-SUFFIX,bw8848.com
@@ -18769,7 +18576,6 @@ DOMAIN-SUFFIX,cc-honor.com
 DOMAIN-SUFFIX,cc-image.com
 DOMAIN-SUFFIX,cc-q.com
 DOMAIN-SUFFIX,cc-uavia.com
-DOMAIN-SUFFIX,cc.cd
 DOMAIN-SUFFIX,cc.co
 DOMAIN-SUFFIX,cc.ink
 DOMAIN-SUFFIX,cc0808.com
@@ -19090,8 +18896,6 @@ DOMAIN-SUFFIX,cctv-19.com
 DOMAIN-SUFFIX,cctv-caijing.com
 DOMAIN-SUFFIX,cctv-peiyin.com
 DOMAIN-SUFFIX,cctv-star.com
-DOMAIN-SUFFIX,cctv.cn
-DOMAIN-SUFFIX,cctv.com
 DOMAIN-SUFFIX,cctv13cctv13.com
 DOMAIN-SUFFIX,cctv18.com
 DOMAIN-SUFFIX,cctv4g.com
@@ -19103,15 +18907,8 @@ DOMAIN-SUFFIX,cctvdyt.com
 DOMAIN-SUFFIX,cctvfendou.com
 DOMAIN-SUFFIX,cctvfinance.com
 DOMAIN-SUFFIX,cctvjingji.com
-DOMAIN-SUFFIX,cctvlib.cn
-DOMAIN-SUFFIX,cctvlib.com.cn
-DOMAIN-SUFFIX,cctvlibrary.cn
-DOMAIN-SUFFIX,cctvlibrary.com.cn
 DOMAIN-SUFFIX,cctvmall.com
-DOMAIN-SUFFIX,cctvpic.com
 DOMAIN-SUFFIX,cctvplus.com
-DOMAIN-SUFFIX,cctvpro.cn
-DOMAIN-SUFFIX,cctvpro.com.cn
 DOMAIN-SUFFIX,cctvsdyxl.com
 DOMAIN-SUFFIX,cctvse.net
 DOMAIN-SUFFIX,cctvweishi.com
@@ -19327,7 +19124,6 @@ DOMAIN-SUFFIX,cdn.me
 DOMAIN-SUFFIX,cdn.shanghai.nyu.edu
 DOMAIN-SUFFIX,cdn.show
 DOMAIN-SUFFIX,cdn.vin
-DOMAIN-SUFFIX,cdn.zampdsp.com
 DOMAIN-SUFFIX,cdn000.com
 DOMAIN-SUFFIX,cdn08.com
 DOMAIN-SUFFIX,cdn1.vip
@@ -19470,7 +19266,6 @@ DOMAIN-SUFFIX,cdnok.com
 DOMAIN-SUFFIX,cdnoutcheck.com
 DOMAIN-SUFFIX,cdnpe.com
 DOMAIN-SUFFIX,cdnqttdispatcher01.com
-DOMAIN-SUFFIX,cdnst.net
 DOMAIN-SUFFIX,cdnsvc.com
 DOMAIN-SUFFIX,cdntip.com
 DOMAIN-SUFFIX,cdntipbak.com
@@ -21198,7 +20993,6 @@ DOMAIN-SUFFIX,chinaeinv.com
 DOMAIN-SUFFIX,chinaejiao.com
 DOMAIN-SUFFIX,chinaembassy.at
 DOMAIN-SUFFIX,chinaemd.com
-DOMAIN-SUFFIX,chinaepg.cn
 DOMAIN-SUFFIX,chinaepoxy.com
 DOMAIN-SUFFIX,chinaepu.com
 DOMAIN-SUFFIX,chinaequity.net
@@ -21432,7 +21226,6 @@ DOMAIN-SUFFIX,chinalingshan.com
 DOMAIN-SUFFIX,chinalink.tv
 DOMAIN-SUFFIX,chinalions.com
 DOMAIN-SUFFIX,chinaliriver.com
-DOMAIN-SUFFIX,chinalive.com
 DOMAIN-SUFFIX,chinaliyou.com
 DOMAIN-SUFFIX,chinalm.org
 DOMAIN-SUFFIX,chinalonghu.com
@@ -22318,7 +22111,6 @@ DOMAIN-SUFFIX,cibn.cc
 DOMAIN-SUFFIX,cibn.com
 DOMAIN-SUFFIX,cibnlive.com
 DOMAIN-SUFFIX,cibnott.net
-DOMAIN-SUFFIX,cibntv.net
 DOMAIN-SUFFIX,cibnvst.com
 DOMAIN-SUFFIX,ciboedu.org
 DOMAIN-SUFFIX,cibonet.com
@@ -22518,7 +22310,6 @@ DOMAIN-SUFFIX,citssh.com
 DOMAIN-SUFFIX,citswx.com
 DOMAIN-SUFFIX,citsxa.com
 DOMAIN-SUFFIX,citsyn.com
-DOMAIN-SUFFIX,citv.net.cn
 DOMAIN-SUFFIX,citvc.com
 DOMAIN-SUFFIX,city12580.com
 DOMAIN-SUFFIX,city199.com
@@ -23052,7 +22843,6 @@ DOMAIN-SUFFIX,cm-health.com
 DOMAIN-SUFFIX,cm-inv.com
 DOMAIN-SUFFIX,cm-iov.com
 DOMAIN-SUFFIX,cm-worklink.com
-DOMAIN-SUFFIX,cm.fancyapi.com
 DOMAIN-SUFFIX,cm.ipinyou.com
 DOMAIN-SUFFIX,cm1.hk
 DOMAIN-SUFFIX,cm2.hk
@@ -23197,7 +22987,6 @@ DOMAIN-SUFFIX,cmu1h.com
 DOMAIN-SUFFIX,cmudental.com
 DOMAIN-SUFFIX,cmugx.com
 DOMAIN-SUFFIX,cmuliang.com
-DOMAIN-SUFFIX,cmvideo.cn
 DOMAIN-SUFFIX,cmviking.com
 DOMAIN-SUFFIX,cmvtc.com
 DOMAIN-SUFFIX,cmwb.com
@@ -23810,7 +23599,6 @@ DOMAIN-SUFFIX,cnmods.org
 DOMAIN-SUFFIX,cnmoershu.com
 DOMAIN-SUFFIX,cnmooc.org
 DOMAIN-SUFFIX,cnmp3.com
-DOMAIN-SUFFIX,cnms.net.cn
 DOMAIN-SUFFIX,cnmsl.net
 DOMAIN-SUFFIX,cnmsn.com
 DOMAIN-SUFFIX,cnmsn.net
@@ -24037,11 +23825,8 @@ DOMAIN-SUFFIX,cntries.com
 DOMAIN-SUFFIX,cntronics.com
 DOMAIN-SUFFIX,cntslawfirm.com
 DOMAIN-SUFFIX,cntuw.com
-DOMAIN-SUFFIX,cntv.cn
 DOMAIN-SUFFIX,cntv.com
-DOMAIN-SUFFIX,cntv.com.cn
 DOMAIN-SUFFIX,cntvan.com
-DOMAIN-SUFFIX,cntvwb.cn
 DOMAIN-SUFFIX,cntwg.com
 DOMAIN-SUFFIX,cntyjt.com
 DOMAIN-SUFFIX,cnu.cc
@@ -25547,7 +25332,6 @@ DOMAIN-SUFFIX,crinductance.com
 DOMAIN-SUFFIX,crinihaochina.com
 DOMAIN-SUFFIX,cririo.com
 DOMAIN-SUFFIX,criseoul.com
-DOMAIN-SUFFIX,crisp.chat
 DOMAIN-SUFFIX,crisydney.com
 DOMAIN-SUFFIX,critokyo.com
 DOMAIN-SUFFIX,criwashington.com
@@ -26373,7 +26157,6 @@ DOMAIN-SUFFIX,cyanpeach.com
 DOMAIN-SUFFIX,cyb-bot.com
 DOMAIN-SUFFIX,cyb800.com
 DOMAIN-SUFFIX,cybaojian.com
-DOMAIN-SUFFIX,cybersource.com
 DOMAIN-SUFFIX,cyberspace.com
 DOMAIN-SUFFIX,cybertogether.net
 DOMAIN-SUFFIX,cyberway-china.net
@@ -26645,7 +26428,6 @@ DOMAIN-SUFFIX,d-techs.com
 DOMAIN-SUFFIX,d-wolves.com
 DOMAIN-SUFFIX,d.cg
 DOMAIN-SUFFIX,d.design
-DOMAIN-SUFFIX,d.f.ip6.arpa
 DOMAIN-SUFFIX,d00.net
 DOMAIN-SUFFIX,d03jd.com
 DOMAIN-SUFFIX,d05512bf210292.beer
@@ -28553,7 +28335,6 @@ DOMAIN-SUFFIX,dichedai.com
 DOMAIN-SUFFIX,dicila-china.com
 DOMAIN-SUFFIX,dicom365.com
 DOMAIN-SUFFIX,dictall.com
-DOMAIN-SUFFIX,did-cloud.com
 DOMAIN-SUFFIX,dida110.com
 DOMAIN-SUFFIX,dida365.com
 DOMAIN-SUFFIX,didabds.com
@@ -28569,7 +28350,6 @@ DOMAIN-SUFFIX,didctf.com
 DOMAIN-SUFFIX,dideu.com
 DOMAIN-SUFFIX,didi-food.com
 DOMAIN-SUFFIX,didi-trip.com
-DOMAIN-SUFFIX,didi.com
 DOMAIN-SUFFIX,didi.xin
 DOMAIN-SUFFIX,didialift.com
 DOMAIN-SUFFIX,didiapp.com
@@ -29113,7 +28893,6 @@ DOMAIN-SUFFIX,dmguo.com
 DOMAIN-SUFFIX,dmgyta.com
 DOMAIN-SUFFIX,dmgytb.com
 DOMAIN-SUFFIX,dmhlj.com
-DOMAIN-SUFFIX,dmhmusic.com
 DOMAIN-SUFFIX,dmhy.com
 DOMAIN-SUFFIX,dmicrobe.com
 DOMAIN-SUFFIX,dmiug.com
@@ -29436,17 +29215,6 @@ DOMAIN-SUFFIX,dom-3d.net
 DOMAIN-SUFFIX,domabio.com
 DOMAIN-SUFFIX,domain.email
 DOMAIN-SUFFIX,domaingz.com
-DOMAIN-SUFFIX,domesticmedia.cc
-DOMAIN-SUFFIX,domesticmedia.cn
-DOMAIN-SUFFIX,domesticmedia.co
-DOMAIN-SUFFIX,domesticmedia.com
-DOMAIN-SUFFIX,domesticmedia.net
-DOMAIN-SUFFIX,domesticmedia.tv
-DOMAIN-SUFFIX,domesticmediagame.cn
-DOMAIN-SUFFIX,domesticmediagame.co
-DOMAIN-SUFFIX,domesticmediagame.net
-DOMAIN-SUFFIX,domesticmediapay.cn
-DOMAIN-SUFFIX,domesticmediapay.com
 DOMAIN-SUFFIX,domigewear.com
 DOMAIN-SUFFIX,domilight.com
 DOMAIN-SUFFIX,domob-inc.com
@@ -30637,19 +30405,11 @@ DOMAIN-SUFFIX,dyspcdntip.com
 DOMAIN-SUFFIX,dyswl.com
 DOMAIN-SUFFIX,dytmgm.com
 DOMAIN-SUFFIX,dytss.com
-DOMAIN-SUFFIX,dytt-cine.com
-DOMAIN-SUFFIX,dytt-network.com
-DOMAIN-SUFFIX,dytt-ok.com
-DOMAIN-SUFFIX,dytt-see.com
-DOMAIN-SUFFIX,dytt-tupian.com
-DOMAIN-SUFFIX,dytt-tvs.com
 DOMAIN-SUFFIX,dytt789.com
 DOMAIN-SUFFIX,dytt7899.com
 DOMAIN-SUFFIX,dytt8.com
 DOMAIN-SUFFIX,dytt8.net
 DOMAIN-SUFFIX,dytt89.com
-DOMAIN-SUFFIX,dyttimage.com
-DOMAIN-SUFFIX,dyttnetwork.com
 DOMAIN-SUFFIX,dyvideotape.com
 DOMAIN-SUFFIX,dywcc.com
 DOMAIN-SUFFIX,dywuyuan.com
@@ -30913,7 +30673,6 @@ DOMAIN-SUFFIX,e84p8174c7.com
 DOMAIN-SUFFIX,e88u.com
 DOMAIN-SUFFIX,e890.com
 DOMAIN-SUFFIX,e8cfdb0ee10272.beer
-DOMAIN-SUFFIX,e8h2ty.tdum.alibaba.com
 DOMAIN-SUFFIX,e9527ad346cb0157.com
 DOMAIN-SUFFIX,e9898.com
 DOMAIN-SUFFIX,e99999.com
@@ -32245,7 +32004,6 @@ DOMAIN-SUFFIX,epoos.com
 DOMAIN-SUFFIX,eportyun.com
 DOMAIN-SUFFIX,eprcw.com
 DOMAIN-SUFFIX,eprezi.com
-DOMAIN-SUFFIX,eprintsw.com
 DOMAIN-SUFFIX,eps-tigermed.com
 DOMAIN-SUFFIX,epsea.com
 DOMAIN-SUFFIX,epstsoft.com
@@ -32305,7 +32063,6 @@ DOMAIN-SUFFIX,erdianzhang.com
 DOMAIN-SUFFIX,erdong.site
 DOMAIN-SUFFIX,erdosedu.com
 DOMAIN-SUFFIX,erdossysw.com
-DOMAIN-SUFFIX,erebor.douban.com
 DOMAIN-SUFFIX,erelcn.com
 DOMAIN-SUFFIX,erentalcarpro.com
 DOMAIN-SUFFIX,ereter.com
@@ -32396,7 +32153,6 @@ DOMAIN-SUFFIX,esdhm.net
 DOMAIN-SUFFIX,esemseo.com
 DOMAIN-SUFFIX,esenagro.com
 DOMAIN-SUFFIX,esensoft.com
-DOMAIN-SUFFIX,eset.com
 DOMAIN-SUFFIX,esfimg.com
 DOMAIN-SUFFIX,esgforum.com
 DOMAIN-SUFFIX,esgz.com
@@ -33397,7 +33153,6 @@ DOMAIN-SUFFIX,fantong.com
 DOMAIN-SUFFIX,fantsida.com
 DOMAIN-SUFFIX,fanttec.com
 DOMAIN-SUFFIX,fantuan.hk
-DOMAIN-SUFFIX,fantv.hk
 DOMAIN-SUFFIX,fanuc666.com
 DOMAIN-SUFFIX,fanuchdf.com
 DOMAIN-SUFFIX,fanw8.com
@@ -33755,9 +33510,7 @@ DOMAIN-SUFFIX,feifanmi.com
 DOMAIN-SUFFIX,feifantxt.com
 DOMAIN-SUFFIX,feifantxt.net
 DOMAIN-SUFFIX,feifdx.com
-DOMAIN-SUFFIX,feifei-kan.com
 DOMAIN-SUFFIX,feifei.com
-DOMAIN-SUFFIX,feifeiimg.vip
 DOMAIN-SUFFIX,feifeishijie.com
 DOMAIN-SUFFIX,feifeixitong.com
 DOMAIN-SUFFIX,feifeiziyuan.com
@@ -33920,7 +33673,6 @@ DOMAIN-SUFFIX,fengba888.com
 DOMAIN-SUFFIX,fengbaikeji.com
 DOMAIN-SUFFIX,fengbangleasing.com
 DOMAIN-SUFFIX,fengbao.com
-DOMAIN-SUFFIX,fengbao11.com
 DOMAIN-SUFFIX,fengbohan.com
 DOMAIN-SUFFIX,fengbolive.com
 DOMAIN-SUFFIX,fengcaijiaju.com
@@ -34106,7 +33858,6 @@ DOMAIN-SUFFIX,ffe0be9f91019.beer
 DOMAIN-SUFFIX,ffeeii.com
 DOMAIN-SUFFIX,ffepower.com
 DOMAIN-SUFFIX,fffff.games
-DOMAIN-SUFFIX,fffgood.com
 DOMAIN-SUFFIX,fffont.com
 DOMAIN-SUFFIX,ffhome.com
 DOMAIN-SUFFIX,ffis.me
@@ -36056,7 +35807,6 @@ DOMAIN-SUFFIX,gamemale.com
 DOMAIN-SUFFIX,gamemcu.com
 DOMAIN-SUFFIX,gamemei.com
 DOMAIN-SUFFIX,gamemili.com
-DOMAIN-SUFFIX,gamenow.club
 DOMAIN-SUFFIX,gameol.com
 DOMAIN-SUFFIX,gamepingce.com
 DOMAIN-SUFFIX,gamepp.com
@@ -37908,8 +37658,6 @@ DOMAIN-SUFFIX,gitnoteapp.com
 DOMAIN-SUFFIX,gitom.com
 DOMAIN-SUFFIX,gitpp.com
 DOMAIN-SUFFIX,gitsea.com
-DOMAIN-SUFFIX,gitv.cn
-DOMAIN-SUFFIX,gitv.tv
 DOMAIN-SUFFIX,gityuan.com
 DOMAIN-SUFFIX,gityx.com
 DOMAIN-SUFFIX,giveda.com
@@ -37926,9 +37674,6 @@ DOMAIN-SUFFIX,gjcxgs.com
 DOMAIN-SUFFIX,gjdk100.com
 DOMAIN-SUFFIX,gjdwzp.com
 DOMAIN-SUFFIX,gjfmxd.com
-DOMAIN-SUFFIX,gjgbdszt.cn
-DOMAIN-SUFFIX,gjgbdszt.com.cn
-DOMAIN-SUFFIX,gjgbdszt.net.cn
 DOMAIN-SUFFIX,gjgzpw.com
 DOMAIN-SUFFIX,gjhgroup.com
 DOMAIN-SUFFIX,gjhl.com
@@ -38798,7 +38543,6 @@ DOMAIN-SUFFIX,gouwuke.com
 DOMAIN-SUFFIX,gouwuyu.com
 DOMAIN-SUFFIX,gouyoukeji.com
 DOMAIN-SUFFIX,gov-static.tech
-DOMAIN-SUFFIX,gov.cn
 DOMAIN-SUFFIX,govagroup.com
 DOMAIN-SUFFIX,govfz.com
 DOMAIN-SUFFIX,govisionox.net
@@ -39135,7 +38879,6 @@ DOMAIN-SUFFIX,gst.prod.dl.playstation.net
 DOMAIN-SUFFIX,gstarcad.com
 DOMAIN-SUFFIX,gstonegames.com
 DOMAIN-SUFFIX,gstzyyy.com
-DOMAIN-SUFFIX,gsuus.com
 DOMAIN-SUFFIX,gswjxjzx.com
 DOMAIN-SUFFIX,gswljt.com
 DOMAIN-SUFFIX,gswz.com
@@ -39381,7 +39124,6 @@ DOMAIN-SUFFIX,guangsai.cc
 DOMAIN-SUFFIX,guangshaxy.com
 DOMAIN-SUFFIX,guangshenghang.com
 DOMAIN-SUFFIX,guangsuan.com
-DOMAIN-SUFFIX,guangsuapi.com
 DOMAIN-SUFFIX,guangsuss.com
 DOMAIN-SUFFIX,guangte-ne.com
 DOMAIN-SUFFIX,guangtuikeji.com
@@ -44985,7 +44727,6 @@ DOMAIN-SUFFIX,hifly.tv
 DOMAIN-SUFFIX,hifortune.net
 DOMAIN-SUFFIX,hifpga.com
 DOMAIN-SUFFIX,hifreud.com
-DOMAIN-SUFFIX,hifuntv.com
 DOMAIN-SUFFIX,hifuture.com
 DOMAIN-SUFFIX,higer.com
 DOMAIN-SUFFIX,higeshi.com
@@ -45177,7 +44918,6 @@ DOMAIN-SUFFIX,hitpound.com
 DOMAIN-SUFFIX,hitrip.info
 DOMAIN-SUFFIX,hitsame.com
 DOMAIN-SUFFIX,hitui.com
-DOMAIN-SUFFIX,hitv.com
 DOMAIN-SUFFIX,hiusers.com
 DOMAIN-SUFFIX,hiveshared.com
 DOMAIN-SUFFIX,hivi.com
@@ -45189,7 +44929,6 @@ DOMAIN-SUFFIX,hiwbb.com
 DOMAIN-SUFFIX,hiwechats.com
 DOMAIN-SUFFIX,hiweixiu.com
 DOMAIN-SUFFIX,hiwelcom.com
-DOMAIN-SUFFIX,hiwifi.com
 DOMAIN-SUFFIX,hiwiyi.com
 DOMAIN-SUFFIX,hiwms.com
 DOMAIN-SUFFIX,hiworld.com
@@ -46014,7 +45753,6 @@ DOMAIN-SUFFIX,holteksupport.com
 DOMAIN-SUFFIX,holy58.com
 DOMAIN-SUFFIX,holymalls.com
 DOMAIN-SUFFIX,holyxiongan.com
-DOMAIN-SUFFIX,home.arpa
 DOMAIN-SUFFIX,home0311.com
 DOMAIN-SUFFIX,home0538.com
 DOMAIN-SUFFIX,home0668.com
@@ -46142,7 +45880,6 @@ DOMAIN-SUFFIX,hongmingbus.com
 DOMAIN-SUFFIX,hongmoka.com
 DOMAIN-SUFFIX,hongmu.com
 DOMAIN-SUFFIX,hongniang.com
-DOMAIN-SUFFIX,hongniuzy2.com
 DOMAIN-SUFFIX,hongniuzyimage.com
 DOMAIN-SUFFIX,hongpai.com
 DOMAIN-SUFFIX,hongpig.com
@@ -47916,10 +47653,8 @@ DOMAIN-SUFFIX,hunangaozhi.com
 DOMAIN-SUFFIX,hunangy.com
 DOMAIN-SUFFIX,hunanhaihong.com
 DOMAIN-SUFFIX,hunanhongmen.com
-DOMAIN-SUFFIX,hunaniptv.com
 DOMAIN-SUFFIX,hunanjz.com
 DOMAIN-SUFFIX,hunanpea.com
-DOMAIN-SUFFIX,hunantv.com
 DOMAIN-SUFFIX,hunanxingxin.com
 DOMAIN-SUFFIX,hunanyuneng.com
 DOMAIN-SUFFIX,hunanzp.com
@@ -48131,7 +47866,6 @@ DOMAIN-SUFFIX,huxiu.com
 DOMAIN-SUFFIX,huxiu.link
 DOMAIN-SUFFIX,huxiucdn.com
 DOMAIN-SUFFIX,huya.com
-DOMAIN-SUFFIX,huyaapi.com
 DOMAIN-SUFFIX,huyajs.com
 DOMAIN-SUFFIX,huyall.com
 DOMAIN-SUFFIX,huyanapp.com
@@ -49106,7 +48840,6 @@ DOMAIN-SUFFIX,i-xiaohaibao.com
 DOMAIN-SUFFIX,i-xinnuo.com
 DOMAIN-SUFFIX,i-xoron.com
 DOMAIN-SUFFIX,i.ipinyou.com
-DOMAIN-SUFFIX,i.qq.com
 DOMAIN-SUFFIX,i0.pub
 DOMAIN-SUFFIX,i007.vip
 DOMAIN-SUFFIX,i027.com
@@ -49172,7 +48905,6 @@ DOMAIN-SUFFIX,i8i8i8.com
 DOMAIN-SUFFIX,i8toys.com
 DOMAIN-SUFFIX,i8tq.com
 DOMAIN-SUFFIX,i91pv.com
-DOMAIN-SUFFIX,i95.me
 DOMAIN-SUFFIX,i965300.com
 DOMAIN-SUFFIX,i987.com
 DOMAIN-SUFFIX,i9978.net
@@ -49302,7 +49034,6 @@ DOMAIN-SUFFIX,ibireme.com
 DOMAIN-SUFFIX,ibituo.com
 DOMAIN-SUFFIX,ibixiaxs.com
 DOMAIN-SUFFIX,ibkcn.com
-DOMAIN-SUFFIX,ibkstore.com
 DOMAIN-SUFFIX,ibl520.com
 DOMAIN-SUFFIX,iblimg.com
 DOMAIN-SUFFIX,iblog.ren
@@ -50215,7 +49946,6 @@ DOMAIN-SUFFIX,ijiela.com
 DOMAIN-SUFFIX,ijindun.com
 DOMAIN-SUFFIX,ijingdi.com
 DOMAIN-SUFFIX,ijingyi.com
-DOMAIN-SUFFIX,ijinshan.com
 DOMAIN-SUFFIX,ijinzhuan.com
 DOMAIN-SUFFIX,ijishu.cc
 DOMAIN-SUFFIX,ijiwei.com
@@ -50394,7 +50124,6 @@ DOMAIN-SUFFIX,imanke.com
 DOMAIN-SUFFIX,imao2.com
 DOMAIN-SUFFIX,imaojiang.com
 DOMAIN-SUFFIX,imarketchina.com
-DOMAIN-SUFFIX,imarkr.com
 DOMAIN-SUFFIX,imatlas.com
 DOMAIN-SUFFIX,imayitxt.com
 DOMAIN-SUFFIX,imbeiyu.com
@@ -50459,7 +50188,6 @@ DOMAIN-SUFFIX,img898.com
 DOMAIN-SUFFIX,img9g2026.com
 DOMAIN-SUFFIX,imgbed.link
 DOMAIN-SUFFIX,imgcdc.com
-DOMAIN-SUFFIX,imgcdn.cn
 DOMAIN-SUFFIX,imgchr.com
 DOMAIN-SUFFIX,imgcook.com
 DOMAIN-SUFFIX,imgdianying.com
@@ -50474,7 +50202,6 @@ DOMAIN-SUFFIX,imglefeng.com
 DOMAIN-SUFFIX,imglink.win
 DOMAIN-SUFFIX,imgmarket.net
 DOMAIN-SUFFIX,imgmg.com
-DOMAIN-SUFFIX,imgo.tv
 DOMAIN-SUFFIX,imgs.ovh
 DOMAIN-SUFFIX,imgse.com
 DOMAIN-SUFFIX,imgsha.com
@@ -50483,7 +50210,6 @@ DOMAIN-SUFFIX,imgsohu.com
 DOMAIN-SUFFIX,imgtex.com
 DOMAIN-SUFFIX,imgtg.com
 DOMAIN-SUFFIX,imgurl.org
-DOMAIN-SUFFIX,imgzy360.com
 DOMAIN-SUFFIX,imhan.com
 DOMAIN-SUFFIX,imhdr.com
 DOMAIN-SUFFIX,imhuchao.com
@@ -50904,7 +50630,6 @@ DOMAIN-SUFFIX,interactivebrokers.hk
 DOMAIN-SUFFIX,interchinawater.com
 DOMAIN-SUFFIX,interface003.com
 DOMAIN-SUFFIX,interiorous.com
-DOMAIN-SUFFIX,intern-ai.org.cn
 DOMAIN-SUFFIX,internationalbrand.net
 DOMAIN-SUFFIX,internbird.com
 DOMAIN-SUFFIX,internetke.com
@@ -51067,10 +50792,6 @@ DOMAIN-SUFFIX,ipail.com
 DOMAIN-SUFFIX,ipalfish.com
 DOMAIN-SUFFIX,ipalmap.com
 DOMAIN-SUFFIX,ipampas.com
-DOMAIN-SUFFIX,ipanda.cn
-DOMAIN-SUFFIX,ipanda.com
-DOMAIN-SUFFIX,ipanda.com.cn
-DOMAIN-SUFFIX,ipanda.net
 DOMAIN-SUFFIX,ipandao.com
 DOMAIN-SUFFIX,ipandata.com
 DOMAIN-SUFFIX,ipangcai.com
@@ -51181,7 +50902,6 @@ DOMAIN-SUFFIX,ipv6radar.com
 DOMAIN-SUFFIX,ipv6testingcenter.com
 DOMAIN-SUFFIX,ipwuji.com
 DOMAIN-SUFFIX,ipyy.com
-DOMAIN-SUFFIX,iq.com
 DOMAIN-SUFFIX,iq33.com
 DOMAIN-SUFFIX,iqalliance.org
 DOMAIN-SUFFIX,iqbxq.com
@@ -51208,12 +50928,7 @@ DOMAIN-SUFFIX,iqingyi.com
 DOMAIN-SUFFIX,iqinshuo.com
 DOMAIN-SUFFIX,iqinzhou.com
 DOMAIN-SUFFIX,iqishu.la
-DOMAIN-SUFFIX,iqiyi.com
-DOMAIN-SUFFIX,iqiyi.demo.uwp
-DOMAIN-SUFFIX,iqiyiedge.com
-DOMAIN-SUFFIX,iqiyiedge.net
 DOMAIN-SUFFIX,iqiyih5.com
-DOMAIN-SUFFIX,iqiyipic.com
 DOMAIN-SUFFIX,iqmie.com
 DOMAIN-SUFFIX,iqnew.com
 DOMAIN-SUFFIX,iqoo.com
@@ -51517,7 +51232,6 @@ DOMAIN-SUFFIX,itbulo.com
 DOMAIN-SUFFIX,itbulu.com
 DOMAIN-SUFFIX,itbuy.com
 DOMAIN-SUFFIX,itbyte.net
-DOMAIN-SUFFIX,itc.cn
 DOMAIN-SUFFIX,itc.vip
 DOMAIN-SUFFIX,itcdlf.com
 DOMAIN-SUFFIX,itceo.com
@@ -51839,7 +51553,6 @@ DOMAIN-SUFFIX,ixiaochengxu.cc
 DOMAIN-SUFFIX,ixiaoma.com
 DOMAIN-SUFFIX,ixiatxt.com
 DOMAIN-SUFFIX,ixiede.com
-DOMAIN-SUFFIX,ixigua.com
 DOMAIN-SUFFIX,ixiguavideo.com
 DOMAIN-SUFFIX,ixilou.com
 DOMAIN-SUFFIX,iximo.com
@@ -52027,7 +51740,6 @@ DOMAIN-SUFFIX,jabpark.com
 DOMAIN-SUFFIX,jabrehoo.com
 DOMAIN-SUFFIX,jacheng.com
 DOMAIN-SUFFIX,jackeylea.com
-DOMAIN-SUFFIX,jackgao.top
 DOMAIN-SUFFIX,jackon.me
 DOMAIN-SUFFIX,jackxiang.com
 DOMAIN-SUFFIX,jackyang.me
@@ -52434,7 +52146,6 @@ DOMAIN-SUFFIX,jdreader.net
 DOMAIN-SUFFIX,jdrq.net
 DOMAIN-SUFFIX,jdsafe.com
 DOMAIN-SUFFIX,jdsha.com
-DOMAIN-SUFFIX,jdshipin.com
 DOMAIN-SUFFIX,jdsjy.com
 DOMAIN-SUFFIX,jdsmartkf.com
 DOMAIN-SUFFIX,jdsry.com
@@ -52879,7 +52590,6 @@ DOMAIN-SUFFIX,jiangbeimach.com
 DOMAIN-SUFFIX,jiangbeishuicheng.com
 DOMAIN-SUFFIX,jiangbeiyiyuan.com
 DOMAIN-SUFFIX,jiangbeiyiyuan.net
-DOMAIN-SUFFIX,jiangbing.cn
 DOMAIN-SUFFIX,jiangchaochina.com
 DOMAIN-SUFFIX,jiangcp.com
 DOMAIN-SUFFIX,jiangduoduo.com
@@ -53427,7 +53137,6 @@ DOMAIN-SUFFIX,jimuc.com
 DOMAIN-SUFFIX,jimucake.com
 DOMAIN-SUFFIX,jimujiazx.com
 DOMAIN-SUFFIX,jimuyk.com
-DOMAIN-SUFFIX,jimxtc.com
 DOMAIN-SUFFIX,jin-huang.net
 DOMAIN-SUFFIX,jin-wang.net
 DOMAIN-SUFFIX,jin-xiang.com
@@ -53954,8 +53663,6 @@ DOMAIN-SUFFIX,jisuanzt.com
 DOMAIN-SUFFIX,jisuapi.com
 DOMAIN-SUFFIX,jisuchou.com
 DOMAIN-SUFFIX,jisuim.com
-DOMAIN-SUFFIX,jisuimage.com
-DOMAIN-SUFFIX,jisuimg.com
 DOMAIN-SUFFIX,jisujie.com
 DOMAIN-SUFFIX,jisukandian.com
 DOMAIN-SUFFIX,jisunton.com
@@ -53968,13 +53675,11 @@ DOMAIN-SUFFIX,jisuqiang.com
 DOMAIN-SUFFIX,jisuqiang.net
 DOMAIN-SUFFIX,jisutodo.com
 DOMAIN-SUFFIX,jisutp.com
-DOMAIN-SUFFIX,jisuts.com
 DOMAIN-SUFFIX,jisutui.vip
 DOMAIN-SUFFIX,jisuwebapp.com
 DOMAIN-SUFFIX,jisuxia.com
 DOMAIN-SUFFIX,jisuyilaixingpiyan.com
 DOMAIN-SUFFIX,jisuziyuanbf.com
-DOMAIN-SUFFIX,jisuzyv.com
 DOMAIN-SUFFIX,jita.fun
 DOMAIN-SUFFIX,jita.im
 DOMAIN-SUFFIX,jita5.com
@@ -55461,7 +55166,6 @@ DOMAIN-SUFFIX,jstore.site
 DOMAIN-SUFFIX,jstoys.net
 DOMAIN-SUFFIX,jstsks.com
 DOMAIN-SUFFIX,jstti.com
-DOMAIN-SUFFIX,jstucdn.com
 DOMAIN-SUFFIX,jstv.com
 DOMAIN-SUFFIX,jstve.org
 DOMAIN-SUFFIX,jstxb.com
@@ -55613,7 +55317,6 @@ DOMAIN-SUFFIX,jszs.com
 DOMAIN-SUFFIX,jszsgroup.cc
 DOMAIN-SUFFIX,jszwpx.com
 DOMAIN-SUFFIX,jszxsw.com
-DOMAIN-SUFFIX,jszyapi.com
 DOMAIN-SUFFIX,jszygp.com
 DOMAIN-SUFFIX,jszygs.com
 DOMAIN-SUFFIX,jszzks.com
@@ -55718,7 +55421,6 @@ DOMAIN-SUFFIX,juedui100.com
 DOMAIN-SUFFIX,jueduilingyu.com
 DOMAIN-SUFFIX,juefeng.com
 DOMAIN-SUFFIX,juehuo.com
-DOMAIN-SUFFIX,juejin.cn
 DOMAIN-SUFFIX,juejinchain.com
 DOMAIN-SUFFIX,juejinqifu.com
 DOMAIN-SUFFIX,juemei.com
@@ -56998,7 +56700,6 @@ DOMAIN-SUFFIX,kashengauto.com
 DOMAIN-SUFFIX,kasitesoft.com
 DOMAIN-SUFFIX,kaslyju.com
 DOMAIN-SUFFIX,kaspersky-labs.com
-DOMAIN-SUFFIX,kaspersky.com
 DOMAIN-SUFFIX,kasscloud.com
 DOMAIN-SUFFIX,kate-kanebo.net
 DOMAIN-SUFFIX,katvr.com
@@ -57572,7 +57273,6 @@ DOMAIN-SUFFIX,kingsley-cq.com
 DOMAIN-SUFFIX,kingslicer.com
 DOMAIN-SUFFIX,kingsmen-gc.com
 DOMAIN-SUFFIX,kingsoft-office-service.com
-DOMAIN-SUFFIX,kingsoft.com
 DOMAIN-SUFFIX,kingsoft.net
 DOMAIN-SUFFIX,kingsoftstore.com
 DOMAIN-SUFFIX,kingsrich.com
@@ -57618,7 +57318,6 @@ DOMAIN-SUFFIX,kirgen.com
 DOMAIN-SUFFIX,kirin-tech.com
 DOMAIN-SUFFIX,kirinmach.com
 DOMAIN-SUFFIX,kirkcloud.com
-DOMAIN-SUFFIX,kis.v2.scr.kaspersky-labs.com
 DOMAIN-SUFFIX,kiscoca.com
 DOMAIN-SUFFIX,kisdee.com
 DOMAIN-SUFFIX,kisence.com
@@ -58498,7 +58197,6 @@ DOMAIN-SUFFIX,kufangwuyou.com
 DOMAIN-SUFFIX,kufaxian.com
 DOMAIN-SUFFIX,kufei.com
 DOMAIN-SUFFIX,kugoo.com
-DOMAIN-SUFFIX,kugou.com
 DOMAIN-SUFFIX,kugou.net
 DOMAIN-SUFFIX,kugouaudio.com
 DOMAIN-SUFFIX,kugouipv6.com
@@ -58562,8 +58260,6 @@ DOMAIN-SUFFIX,kumaoyun.com
 DOMAIN-SUFFIX,kumeiwp.com
 DOMAIN-SUFFIX,kumhosunny.com
 DOMAIN-SUFFIX,kumi.com
-DOMAIN-SUFFIX,kumiao.com
-DOMAIN-SUFFIX,kumiao.tv
 DOMAIN-SUFFIX,kumiao.vip
 DOMAIN-SUFFIX,kumifeng.com
 DOMAIN-SUFFIX,kun-pharm.com
@@ -58664,15 +58360,10 @@ DOMAIN-SUFFIX,kuwanapp.com
 DOMAIN-SUFFIX,kuwanbang.com
 DOMAIN-SUFFIX,kuwanjitar.com
 DOMAIN-SUFFIX,kuwen.net
-DOMAIN-SUFFIX,kuwo.cn
 DOMAIN-SUFFIX,kuwuu.com
 DOMAIN-SUFFIX,kuwwz.com
 DOMAIN-SUFFIX,kuxi100.com
 DOMAIN-SUFFIX,kuxiaoji.com
-DOMAIN-SUFFIX,kuxiaomiao.cn
-DOMAIN-SUFFIX,kuxiaomiao.com
-DOMAIN-SUFFIX,kuxiaomiao.com.cn
-DOMAIN-SUFFIX,kuxiaomiao.net
 DOMAIN-SUFFIX,kuxiaozhu.com
 DOMAIN-SUFFIX,kuxiuktv.com
 DOMAIN-SUFFIX,kuxsw.com
@@ -59646,7 +59337,6 @@ DOMAIN-SUFFIX,ldzcgs.com
 DOMAIN-SUFFIX,ldzxyy.com
 DOMAIN-SUFFIX,le-feng.com
 DOMAIN-SUFFIX,le-wan.com
-DOMAIN-SUFFIX,le.com
 DOMAIN-SUFFIX,le365.cc
 DOMAIN-SUFFIX,le4.com
 DOMAIN-SUFFIX,le5le.com
@@ -59834,7 +59524,6 @@ DOMAIN-SUFFIX,leihetg.com
 DOMAIN-SUFFIX,leihuo.net
 DOMAIN-SUFFIX,leijue.net
 DOMAIN-SUFFIX,leijun.com
-DOMAIN-SUFFIX,leike.cc
 DOMAIN-SUFFIX,leikeji.com
 DOMAIN-SUFFIX,leileiluoluo.com
 DOMAIN-SUFFIX,leilong158.com
@@ -60057,7 +59746,6 @@ DOMAIN-SUFFIX,lettercloud.net
 DOMAIN-SUFFIX,letuinet.com
 DOMAIN-SUFFIX,leturich.org
 DOMAIN-SUFFIX,letushu.com
-DOMAIN-SUFFIX,letv.com
 DOMAIN-SUFFIX,letv8.com
 DOMAIN-SUFFIX,letvapp.net
 DOMAIN-SUFFIX,letvcdn.com
@@ -60176,7 +59864,6 @@ DOMAIN-SUFFIX,lfqysm.com
 DOMAIN-SUFFIX,lfrczp.com
 DOMAIN-SUFFIX,lfszk.com
 DOMAIN-SUFFIX,lftdzd.com
-DOMAIN-SUFFIX,lfthirtytwo.com
 DOMAIN-SUFFIX,lfungame.com
 DOMAIN-SUFFIX,lfwin.com
 DOMAIN-SUFFIX,lfx20.com
@@ -60270,7 +59957,6 @@ DOMAIN-SUFFIX,lhszyxx.com
 DOMAIN-SUFFIX,lhwill.com
 DOMAIN-SUFFIX,lhwytj.com
 DOMAIN-SUFFIX,lhxhwl.com
-DOMAIN-SUFFIX,lhxzyyy.com
 DOMAIN-SUFFIX,lhyc3888.com
 DOMAIN-SUFFIX,lhyiliao.com
 DOMAIN-SUFFIX,lhytgroup.com
@@ -61210,11 +60896,8 @@ DOMAIN-SUFFIX,livanauto.com
 DOMAIN-SUFFIX,live-helps.com
 DOMAIN-SUFFIX,live-voip.com
 DOMAIN-SUFFIX,live123.cc
-DOMAIN-SUFFIX,live800.com
 DOMAIN-SUFFIX,liveapp.ink
 DOMAIN-SUFFIX,livecdnstatic.com
-DOMAIN-SUFFIX,livechina.cn
-DOMAIN-SUFFIX,livechina.com
 DOMAIN-SUFFIX,livecourse.com
 DOMAIN-SUFFIX,livehwc4.com
 DOMAIN-SUFFIX,liveinau.com
@@ -61568,8 +61251,6 @@ DOMAIN-SUFFIX,loadingbay.com
 DOMAIN-SUFFIX,loansliml.com
 DOMAIN-SUFFIX,local-ip.online
 DOMAIN-SUFFIX,local.hk
-DOMAIN-SUFFIX,localhost.ptlogin2.qq.com
-DOMAIN-SUFFIX,localhost.sec.qq.com
 DOMAIN-SUFFIX,localizecdn.com
 DOMAIN-SUFFIX,localxcafe.com
 DOMAIN-SUFFIX,locatran.com
@@ -61970,7 +61651,6 @@ DOMAIN-SUFFIX,lqgy.com
 DOMAIN-SUFFIX,lqjob88.com
 DOMAIN-SUFFIX,lqjt.com
 DOMAIN-SUFFIX,lqlst.com
-DOMAIN-SUFFIX,lqnature.com
 DOMAIN-SUFFIX,lqpos.vip
 DOMAIN-SUFFIX,lqqm.com
 DOMAIN-SUFFIX,lqrcb.com
@@ -62857,8 +62537,6 @@ DOMAIN-SUFFIX,lyzb.com
 DOMAIN-SUFFIX,lyzfgjj.com
 DOMAIN-SUFFIX,lyzp100.com
 DOMAIN-SUFFIX,lyzyxy.com
-DOMAIN-SUFFIX,lz-cdn.com
-DOMAIN-SUFFIX,lz-cdn3.com
 DOMAIN-SUFFIX,lz-qs.com
 DOMAIN-SUFFIX,lz-redeem.com
 DOMAIN-SUFFIX,lz-risun.com
@@ -62881,10 +62559,6 @@ DOMAIN-SUFFIX,lzbhmy.com
 DOMAIN-SUFFIX,lzc369.com
 DOMAIN-SUFFIX,lzcasting.com
 DOMAIN-SUFFIX,lzccb.com
-DOMAIN-SUFFIX,lzcdn.com
-DOMAIN-SUFFIX,lzcdn27.com
-DOMAIN-SUFFIX,lzcdn31.com
-DOMAIN-SUFFIX,lzcdn32.com
 DOMAIN-SUFFIX,lzcf.net
 DOMAIN-SUFFIX,lzchcnc.com
 DOMAIN-SUFFIX,lzchenhui.com
@@ -62940,11 +62614,9 @@ DOMAIN-SUFFIX,lzhuinong.com
 DOMAIN-SUFFIX,lzhygame.com
 DOMAIN-SUFFIX,lzhyjd.com
 DOMAIN-SUFFIX,lzhylkj.com
-DOMAIN-SUFFIX,lziapi.com
 DOMAIN-SUFFIX,lzihospital.com
 DOMAIN-SUFFIX,lziig.com
 DOMAIN-SUFFIX,lzimc.com
-DOMAIN-SUFFIX,lzipic.com
 DOMAIN-SUFFIX,lzjchina.com
 DOMAIN-SUFFIX,lzjcm.com
 DOMAIN-SUFFIX,lzjd.com
@@ -63390,7 +63062,6 @@ DOMAIN-SUFFIX,majilive.com
 DOMAIN-SUFFIX,majorbio.com
 DOMAIN-SUFFIX,majorsec.com
 DOMAIN-SUFFIX,majsoul.com
-DOMAIN-SUFFIX,maka.im
 DOMAIN-SUFFIX,maka.mobi
 DOMAIN-SUFFIX,makaevent.com
 DOMAIN-SUFFIX,makaiqian.com
@@ -63601,12 +63272,10 @@ DOMAIN-SUFFIX,maopaoya.com
 DOMAIN-SUFFIX,maopuyouxi.com
 DOMAIN-SUFFIX,maoqitian.com
 DOMAIN-SUFFIX,maoshanger.com
-DOMAIN-SUFFIX,maotaizy.cc
 DOMAIN-SUFFIX,maotiangroup.com
 DOMAIN-SUFFIX,maotuan.net
 DOMAIN-SUFFIX,maotuying.com
 DOMAIN-SUFFIX,maowotao.com
-DOMAIN-SUFFIX,maowushi.com
 DOMAIN-SUFFIX,maoxia007.com
 DOMAIN-SUFFIX,maoxiangai.com
 DOMAIN-SUFFIX,maoxinhang.com
@@ -63614,7 +63283,6 @@ DOMAIN-SUFFIX,maoxinquan.net
 DOMAIN-SUFFIX,maoxiongtv.com
 DOMAIN-SUFFIX,maoyachen.com
 DOMAIN-SUFFIX,maoyan.com
-DOMAIN-SUFFIX,maoyanapi.top
 DOMAIN-SUFFIX,maoyanqing.com
 DOMAIN-SUFFIX,maoye-smd.com
 DOMAIN-SUFFIX,maoyi.biz
@@ -64061,7 +63729,6 @@ DOMAIN-SUFFIX,mdymedical.com
 DOMAIN-SUFFIX,mdyseducation.org
 DOMAIN-SUFFIX,mdyuepai.com
 DOMAIN-SUFFIX,mdzx.net
-DOMAIN-SUFFIX,mdzyapi.com
 DOMAIN-SUFFIX,me-city.com
 DOMAIN-SUFFIX,me-game.com
 DOMAIN-SUFFIX,me-tencent.com
@@ -64715,7 +64382,6 @@ DOMAIN-SUFFIX,mgslb.com
 DOMAIN-SUFFIX,mgslb.net
 DOMAIN-SUFFIX,mgslb.org
 DOMAIN-SUFFIX,mgsp.fun
-DOMAIN-SUFFIX,mgtv.com
 DOMAIN-SUFFIX,mgtv2025.com
 DOMAIN-SUFFIX,mgw999.com
 DOMAIN-SUFFIX,mgwxw.com
@@ -64932,7 +64598,6 @@ DOMAIN-SUFFIX,midaspayment.com
 DOMAIN-SUFFIX,midea-buy.com
 DOMAIN-SUFFIX,midea-group.com
 DOMAIN-SUFFIX,midea-hotwater.com
-DOMAIN-SUFFIX,midea-mcc.com
 DOMAIN-SUFFIX,midea.com
 DOMAIN-SUFFIX,midea.com.tr
 DOMAIN-SUFFIX,mideabiomedical.com
@@ -64992,7 +64657,6 @@ DOMAIN-SUFFIX,migelab.com
 DOMAIN-SUFFIX,mightsquare.com
 DOMAIN-SUFFIX,miglioriorologi.com
 DOMAIN-SUFFIX,migood.net
-DOMAIN-SUFFIX,migu.cn
 DOMAIN-SUFFIX,migu.store
 DOMAIN-SUFFIX,migucloud.com
 DOMAIN-SUFFIX,migufm.com
@@ -65002,7 +64666,6 @@ DOMAIN-SUFFIX,migugu.com
 DOMAIN-SUFFIX,miguku.com
 DOMAIN-SUFFIX,migumaotrip.com
 DOMAIN-SUFFIX,migutv.com
-DOMAIN-SUFFIX,miguvideo.com
 DOMAIN-SUFFIX,miguyu.com
 DOMAIN-SUFFIX,mihayo.com
 DOMAIN-SUFFIX,mihayou.com
@@ -65760,7 +65423,6 @@ DOMAIN-SUFFIX,modujx13.com
 DOMAIN-SUFFIX,modujx14.com
 DOMAIN-SUFFIX,modujx15.com
 DOMAIN-SUFFIX,modujx16.com
-DOMAIN-SUFFIX,modujx17.com
 DOMAIN-SUFFIX,moduyun.com
 DOMAIN-SUFFIX,modxz.com
 DOMAIN-SUFFIX,moe.im
@@ -66265,7 +65927,6 @@ DOMAIN-SUFFIX,mshot.com
 DOMAIN-SUFFIX,mshouyou.com
 DOMAIN-SUFFIX,mshw.net
 DOMAIN-SUFFIX,mshxw.com
-DOMAIN-SUFFIX,msi.com
 DOMAIN-SUFFIX,msits.com
 DOMAIN-SUFFIX,msjingmi.com
 DOMAIN-SUFFIX,msjpay.com
@@ -66468,11 +66129,6 @@ DOMAIN-SUFFIX,musestudio.net
 DOMAIN-SUFFIX,musetransfer.com
 DOMAIN-SUFFIX,mushafa.net
 DOMAIN-SUFFIX,mushroommarket.net
-DOMAIN-SUFFIX,music.126.net
-DOMAIN-SUFFIX,music.163.com
-DOMAIN-SUFFIX,music.qq.com
-DOMAIN-SUFFIX,music.tc.qq.com
-DOMAIN-SUFFIX,music.xiaomi.com
 DOMAIN-SUFFIX,music4x.com
 DOMAIN-SUFFIX,musicchina-expo.com
 DOMAIN-SUFFIX,musiccia.com
@@ -66627,7 +66283,6 @@ DOMAIN-SUFFIX,my-le.com
 DOMAIN-SUFFIX,my-ndns.com
 DOMAIN-SUFFIX,my-qcloud.com
 DOMAIN-SUFFIX,my-tcloud.com
-DOMAIN-SUFFIX,my.router
 DOMAIN-SUFFIX,my.st.com
 DOMAIN-SUFFIX,my0511.com
 DOMAIN-SUFFIX,my0511.net
@@ -66699,7 +66354,6 @@ DOMAIN-SUFFIX,mycar58.com
 DOMAIN-SUFFIX,mycaraok.com
 DOMAIN-SUFFIX,mycarbar.com
 DOMAIN-SUFFIX,mycardgame.net
-DOMAIN-SUFFIX,mycdn.me
 DOMAIN-SUFFIX,mycdnadmin.com
 DOMAIN-SUFFIX,mychery.com
 DOMAIN-SUFFIX,mychery.net
@@ -69358,7 +69012,6 @@ DOMAIN-SUFFIX,nowre.com
 DOMAIN-SUFFIX,nowscore.com
 DOMAIN-SUFFIX,nowtop.net
 DOMAIN-SUFFIX,nowxz.com
-DOMAIN-SUFFIX,noxagile.duapp.com
 DOMAIN-SUFFIX,noxgroup.com
 DOMAIN-SUFFIX,noxnny.com
 DOMAIN-SUFFIX,noxpadelsale.com
@@ -69420,7 +69073,6 @@ DOMAIN-SUFFIX,ns168.net
 DOMAIN-SUFFIX,ns222s.com
 DOMAIN-SUFFIX,ns365.net
 DOMAIN-SUFFIX,ns5n.com
-DOMAIN-SUFFIX,ns6mitkxo.cn
 DOMAIN-SUFFIX,ns6s6.com
 DOMAIN-SUFFIX,ns8d.com
 DOMAIN-SUFFIX,nsbdjssy.com
@@ -69530,7 +69182,6 @@ DOMAIN-SUFFIX,ntlnrtx.com
 DOMAIN-SUFFIX,ntmlxm.com
 DOMAIN-SUFFIX,ntmyexp.com
 DOMAIN-SUFFIX,ntp.felixc.at
-DOMAIN-SUFFIX,ntp.org
 DOMAIN-SUFFIX,ntp123.com
 DOMAIN-SUFFIX,ntpcb.com
 DOMAIN-SUFFIX,ntpcn.com
@@ -69684,7 +69335,6 @@ DOMAIN-SUFFIX,nxgtjt.com
 DOMAIN-SUFFIX,nxgyzb.com
 DOMAIN-SUFFIX,nxhongshanhe.com
 DOMAIN-SUFFIX,nxin.com
-DOMAIN-SUFFIX,nxinxz.com
 DOMAIN-SUFFIX,nxist.com
 DOMAIN-SUFFIX,nxit.us
 DOMAIN-SUFFIX,nxjwl.com
@@ -69822,7 +69472,6 @@ DOMAIN-SUFFIX,oameibang.com
 DOMAIN-SUFFIX,oaooa.com
 DOMAIN-SUFFIX,oaqi.com
 DOMAIN-SUFFIX,oasesalliance.com
-DOMAIN-SUFFIX,oasisfeng.com
 DOMAIN-SUFFIX,oasistry.com
 DOMAIN-SUFFIX,oatenglish.com
 DOMAIN-SUFFIX,oatos.com
@@ -70004,7 +69653,6 @@ DOMAIN-SUFFIX,ohyee.cc
 DOMAIN-SUFFIX,oi-wiki.com
 DOMAIN-SUFFIX,oi-wiki.org
 DOMAIN-SUFFIX,oi3g.com
-DOMAIN-SUFFIX,oiapi.net
 DOMAIN-SUFFIX,oiaqye7985.com
 DOMAIN-SUFFIX,oicat.com
 DOMAIN-SUFFIX,oicp.io
@@ -70144,7 +69792,6 @@ DOMAIN-SUFFIX,olo4.com
 DOMAIN-SUFFIX,olokitchen.com
 DOMAIN-SUFFIX,oltfm.com
 DOMAIN-SUFFIX,olxd.com
-DOMAIN-SUFFIX,olympicchannelchina.cn
 DOMAIN-SUFFIX,olympicmuseum-nj.org
 DOMAIN-SUFFIX,olympuschina.com
 DOMAIN-SUFFIX,olymtech.com
@@ -70205,7 +69852,6 @@ DOMAIN-SUFFIX,one-cdn.com
 DOMAIN-SUFFIX,one-netbook.com
 DOMAIN-SUFFIX,one-punch.win
 DOMAIN-SUFFIX,one.edu.kg
-DOMAIN-SUFFIX,one.one.one.one
 DOMAIN-SUFFIX,one918.com
 DOMAIN-SUFFIX,onealert.com
 DOMAIN-SUFFIX,oneasp.com
@@ -70339,8 +69985,6 @@ DOMAIN-SUFFIX,oogsy.com
 DOMAIN-SUFFIX,oohdear.com
 DOMAIN-SUFFIX,ooiii.com
 DOMAIN-SUFFIX,oojsq.com
-DOMAIN-SUFFIX,ookla.com
-DOMAIN-SUFFIX,ooklaserver.net
 DOMAIN-SUFFIX,oolap.com
 DOMAIN-SUFFIX,oomake.com
 DOMAIN-SUFFIX,oonne.com
@@ -70452,7 +70096,6 @@ DOMAIN-SUFFIX,openwbs.com
 DOMAIN-SUFFIX,openwrt.ai
 DOMAIN-SUFFIX,openwrt.pro
 DOMAIN-SUFFIX,openxiaoniu.com
-DOMAIN-SUFFIX,openxlab.org.cn
 DOMAIN-SUFFIX,openxsea.com
 DOMAIN-SUFFIX,operachina.com
 DOMAIN-SUFFIX,opfed.com
@@ -70511,8 +70154,6 @@ DOMAIN-SUFFIX,or-sun.com
 DOMAIN-SUFFIX,oracle-tencent.com
 DOMAIN-SUFFIX,oracle-tencent.net
 DOMAIN-SUFFIX,oracle-tencent.org
-DOMAIN-SUFFIX,oracle.com
-DOMAIN-SUFFIX,oraclecloud.com
 DOMAIN-SUFFIX,oraev.com
 DOMAIN-SUFFIX,orafl.com
 DOMAIN-SUFFIX,oralpractice.com
@@ -70671,7 +70312,6 @@ DOMAIN-SUFFIX,osrelease.download.prss.microsoft.com
 DOMAIN-SUFFIX,oss-cn-beijing-aliyuncs.com
 DOMAIN-SUFFIX,oss.link
 DOMAIN-SUFFIX,osslan.com
-DOMAIN-SUFFIX,ossp.voicecloud.cn
 DOMAIN-SUFFIX,osuxrq.com
 DOMAIN-SUFFIX,osvlabs.com
 DOMAIN-SUFFIX,osw3c.com
@@ -70935,7 +70575,6 @@ DOMAIN-SUFFIX,ozoninfo.com
 DOMAIN-SUFFIX,ozouckzr.com
 DOMAIN-SUFFIX,ozzyad.com
 DOMAIN-SUFFIX,p-an.com
-DOMAIN-SUFFIX,p-bstarstatic.akamaized.net
 DOMAIN-SUFFIX,p-dragon.com
 DOMAIN-SUFFIX,p-e-china.com
 DOMAIN-SUFFIX,p-er.com
@@ -70943,8 +70582,6 @@ DOMAIN-SUFFIX,p-pass.com
 DOMAIN-SUFFIX,p-sig-dom.com
 DOMAIN-SUFFIX,p-sig-dom.net
 DOMAIN-SUFFIX,p.biz
-DOMAIN-SUFFIX,p.bstarstatic.com
-DOMAIN-SUFFIX,p.to
 DOMAIN-SUFFIX,p023.com
 DOMAIN-SUFFIX,p0371.com
 DOMAIN-SUFFIX,p0431.com
@@ -71544,7 +71181,6 @@ DOMAIN-SUFFIX,peijian.com
 DOMAIN-SUFFIX,peijian8.net
 DOMAIN-SUFFIX,peilian.com
 DOMAIN-SUFFIX,peiluming.com
-DOMAIN-SUFFIX,peiluyou.com
 DOMAIN-SUFFIX,peipusci.com
 DOMAIN-SUFFIX,peise.net
 DOMAIN-SUFFIX,peisebiao.com
@@ -71753,11 +71389,9 @@ DOMAIN-SUFFIX,phet.fan
 DOMAIN-SUFFIX,phezzan.com
 DOMAIN-SUFFIX,phhongyu.com
 DOMAIN-SUFFIX,phicomm.com
-DOMAIN-SUFFIX,phicomm.me
 DOMAIN-SUFFIX,philanthropy.xin
 DOMAIN-SUFFIX,philipswechat.com
 DOMAIN-SUFFIX,philisense.com
-DOMAIN-SUFFIX,phimgood.com
 DOMAIN-SUFFIX,phirda.com
 DOMAIN-SUFFIX,phirs.com
 DOMAIN-SUFFIX,phjqs.com
@@ -72250,7 +71884,6 @@ DOMAIN-SUFFIX,plcloud.com
 DOMAIN-SUFFIX,plctlab.com
 DOMAIN-SUFFIX,plentypolymer.com
 DOMAIN-SUFFIX,plesk-cn.com
-DOMAIN-SUFFIX,plex.direct
 DOMAIN-SUFFIX,plex2.com
 DOMAIN-SUFFIX,plexpt.com
 DOMAIN-SUFFIX,plfrog.com
@@ -72379,7 +72012,6 @@ DOMAIN-SUFFIX,poketb.com
 DOMAIN-SUFFIX,polamus.com
 DOMAIN-SUFFIX,polariton.life
 DOMAIN-SUFFIX,polarloco.com
-DOMAIN-SUFFIX,polarnode.vip
 DOMAIN-SUFFIX,polars.cc
 DOMAIN-SUFFIX,polarxiong.com
 DOMAIN-SUFFIX,polaxiong.com
@@ -72594,7 +72226,6 @@ DOMAIN-SUFFIX,ppkankan01.com
 DOMAIN-SUFFIX,ppkjinc.com
 DOMAIN-SUFFIX,ppkoo.com
 DOMAIN-SUFFIX,pplib.net
-DOMAIN-SUFFIX,pplive.cn
 DOMAIN-SUFFIX,pplive.com
 DOMAIN-SUFFIX,pplive.net
 DOMAIN-SUFFIX,pplm1996.com
@@ -72614,22 +72245,13 @@ DOMAIN-SUFFIX,pppiii.com
 DOMAIN-SUFFIX,pppoevps.com
 DOMAIN-SUFFIX,ppppic.com
 DOMAIN-SUFFIX,ppppoints.com
-DOMAIN-SUFFIX,ppqrrs.com
 DOMAIN-SUFFIX,pprxcdn.com
-DOMAIN-SUFFIX,pps.tv
 DOMAIN-SUFFIX,ppsao.com
-DOMAIN-SUFFIX,ppsimg.com
 DOMAIN-SUFFIX,ppsoftw.com
 DOMAIN-SUFFIX,ppspain.com
 DOMAIN-SUFFIX,ppsport.com
-DOMAIN-SUFFIX,ppstream.cn
-DOMAIN-SUFFIX,ppstream.com
-DOMAIN-SUFFIX,ppstream.com.cn
-DOMAIN-SUFFIX,ppstream.net
-DOMAIN-SUFFIX,ppstream.net.cn
 DOMAIN-SUFFIX,ppstv.com
 DOMAIN-SUFFIX,ppstv.net
-DOMAIN-SUFFIX,ppsurl.com
 DOMAIN-SUFFIX,ppsz.net
 DOMAIN-SUFFIX,ppt118.com
 DOMAIN-SUFFIX,ppt20.com
@@ -72650,7 +72272,6 @@ DOMAIN-SUFFIX,pptstore.net
 DOMAIN-SUFFIX,pptsupermarket.com
 DOMAIN-SUFFIX,pptui.com
 DOMAIN-SUFFIX,pptutor.com
-DOMAIN-SUFFIX,pptv.com
 DOMAIN-SUFFIX,pptv5.com
 DOMAIN-SUFFIX,pptvdata.com
 DOMAIN-SUFFIX,pptvimg.com
@@ -73339,7 +72960,6 @@ DOMAIN-SUFFIX,qd-metro.com
 DOMAIN-SUFFIX,qd-mls.com
 DOMAIN-SUFFIX,qd-weimob.com
 DOMAIN-SUFFIX,qd.ink
-DOMAIN-SUFFIX,qd.je
 DOMAIN-SUFFIX,qd0513.com
 DOMAIN-SUFFIX,qd256.com
 DOMAIN-SUFFIX,qd5itt.com
@@ -73773,7 +73393,6 @@ DOMAIN-SUFFIX,qianpen.com
 DOMAIN-SUFFIX,qianpin.com
 DOMAIN-SUFFIX,qianping.work
 DOMAIN-SUFFIX,qianqi.net
-DOMAIN-SUFFIX,qianqian.com
 DOMAIN-SUFFIX,qianqiankeji.xyz
 DOMAIN-SUFFIX,qianqiantao.com
 DOMAIN-SUFFIX,qianrengang.com
@@ -74452,12 +74071,9 @@ DOMAIN-SUFFIX,qiyeweixin.com
 DOMAIN-SUFFIX,qiyewenhua.net
 DOMAIN-SUFFIX,qiyeyougou.com
 DOMAIN-SUFFIX,qiyeyouxiang.net
-DOMAIN-SUFFIX,qiyi.cn
-DOMAIN-SUFFIX,qiyi.com
 DOMAIN-SUFFIX,qiyi.video
 DOMAIN-SUFFIX,qiyikeji.com
 DOMAIN-SUFFIX,qiyimusic.com
-DOMAIN-SUFFIX,qiyipic.com
 DOMAIN-SUFFIX,qiyiw.com
 DOMAIN-SUFFIX,qiyoubangbang.com
 DOMAIN-SUFFIX,qiyouji.com
@@ -74805,7 +74421,6 @@ DOMAIN-SUFFIX,qqmda.com
 DOMAIN-SUFFIX,qqmra.com
 DOMAIN-SUFFIX,qqmtc.com
 DOMAIN-SUFFIX,qqmusic.com
-DOMAIN-SUFFIX,qqmusic.qq.com
 DOMAIN-SUFFIX,qqmusic.store
 DOMAIN-SUFFIX,qqnaozhong.com
 DOMAIN-SUFFIX,qqopenapp.com
@@ -74852,7 +74467,6 @@ DOMAIN-SUFFIX,qquanquan.com
 DOMAIN-SUFFIX,qqumall.com
 DOMAIN-SUFFIX,qqun.com
 DOMAIN-SUFFIX,qqurl.com
-DOMAIN-SUFFIX,qqvideo.gtimg.com
 DOMAIN-SUFFIX,qqwebapp.com
 DOMAIN-SUFFIX,qqwewew.com
 DOMAIN-SUFFIX,qqwiki.com
@@ -75650,8 +75264,6 @@ DOMAIN-SUFFIX,qy-tencentclb.cloud
 DOMAIN-SUFFIX,qy-tencentclb.com
 DOMAIN-SUFFIX,qy-tencentclb.net
 DOMAIN-SUFFIX,qy-tencentclb.work
-DOMAIN-SUFFIX,qy.com
-DOMAIN-SUFFIX,qy.net
 DOMAIN-SUFFIX,qy1.net
 DOMAIN-SUFFIX,qy266.com
 DOMAIN-SUFFIX,qy57.com
@@ -76248,7 +75860,6 @@ DOMAIN-SUFFIX,redenmc.com
 DOMAIN-SUFFIX,redfcv.com
 DOMAIN-SUFFIX,redflag-linux.com
 DOMAIN-SUFFIX,redflagseed.com
-DOMAIN-SUFFIX,redhat.com
 DOMAIN-SUFFIX,redhome.cc
 DOMAIN-SUFFIX,redhongan.com
 DOMAIN-SUFFIX,redhtc.com
@@ -76310,8 +75921,6 @@ DOMAIN-SUFFIX,regal-raptor.com
 DOMAIN-SUFFIX,regenchem.com
 DOMAIN-SUFFIX,regexlab.com
 DOMAIN-SUFFIX,regexr-cn.com
-DOMAIN-SUFFIX,region1.v2.argotunnel.com
-DOMAIN-SUFFIX,region2.v2.argotunnel.com
 DOMAIN-SUFFIX,reglogo.net
 DOMAIN-SUFFIX,regltd.com
 DOMAIN-SUFFIX,regtm.com
@@ -77007,10 +76616,8 @@ DOMAIN-SUFFIX,rouruan.com
 DOMAIN-SUFFIX,roushidongwu.com
 DOMAIN-SUFFIX,rousin.com
 DOMAIN-SUFFIX,route78asia.com
-DOMAIN-SUFFIX,router.ctc
 DOMAIN-SUFFIX,router.tw
 DOMAIN-SUFFIX,routerclub.com
-DOMAIN-SUFFIX,routerlogin.com
 DOMAIN-SUFFIX,routeryun.com
 DOMAIN-SUFFIX,routewize.com
 DOMAIN-SUFFIX,routuan.com
@@ -77488,7 +77095,6 @@ DOMAIN-SUFFIX,ryansu.tech
 DOMAIN-SUFFIX,rybbaby.com
 DOMAIN-SUFFIX,rybridge.com
 DOMAIN-SUFFIX,rycc.net
-DOMAIN-SUFFIX,rycjapi.com
 DOMAIN-SUFFIX,ryd-group.com
 DOMAIN-SUFFIX,rydbatt.com
 DOMAIN-SUFFIX,rydermedical.com
@@ -77514,7 +77120,6 @@ DOMAIN-SUFFIX,ryxiut.com
 DOMAIN-SUFFIX,ryxiut.net
 DOMAIN-SUFFIX,ryxkf.com
 DOMAIN-SUFFIX,ryyqh.com
-DOMAIN-SUFFIX,ryzypics.com
 DOMAIN-SUFFIX,rz.com
 DOMAIN-SUFFIX,rz.sb
 DOMAIN-SUFFIX,rz0375.com
@@ -77563,7 +77168,6 @@ DOMAIN-SUFFIX,s-xsenyuan.com
 DOMAIN-SUFFIX,s-yue.com
 DOMAIN-SUFFIX,s-zone.com
 DOMAIN-SUFFIX,s.xyz
-DOMAIN-SUFFIX,s.zampdsp.com
 DOMAIN-SUFFIX,s0599.com
 DOMAIN-SUFFIX,s0nnet.com
 DOMAIN-SUFFIX,s10000.com
@@ -77749,7 +77353,6 @@ DOMAIN-SUFFIX,samsph.com
 DOMAIN-SUFFIX,samsrchina.com
 DOMAIN-SUFFIX,samsuncn.net
 DOMAIN-SUFFIX,samsunganycar.com
-DOMAIN-SUFFIX,samsungapps.com
 DOMAIN-SUFFIX,samsungcloudcn.com
 DOMAIN-SUFFIX,samsungconnectivity.com
 DOMAIN-SUFFIX,samsunghealthcn.com
@@ -78049,7 +77652,6 @@ DOMAIN-SUFFIX,sc-tianyu.com
 DOMAIN-SUFFIX,sc-troy.com
 DOMAIN-SUFFIX,sc-wx.com
 DOMAIN-SUFFIX,sc-york.com
-DOMAIN-SUFFIX,sc.com
 DOMAIN-SUFFIX,sc.gg
 DOMAIN-SUFFIX,sc119.cc
 DOMAIN-SUFFIX,sc157.com
@@ -79268,10 +78870,8 @@ DOMAIN-SUFFIX,senpian.com
 DOMAIN-SUFFIX,senra.me
 DOMAIN-SUFFIX,sense-hk.com
 DOMAIN-SUFFIX,senseagro.com
-DOMAIN-SUFFIX,sensecoreapi.cn
 DOMAIN-SUFFIX,senselock.com
 DOMAIN-SUFFIX,senseluxury.com
-DOMAIN-SUFFIX,sensenova.cn
 DOMAIN-SUFFIX,senser.group
 DOMAIN-SUFFIX,sensertek.com
 DOMAIN-SUFFIX,sensesw.com
@@ -82426,7 +82026,6 @@ DOMAIN-SUFFIX,sjzzyy.com
 DOMAIN-SUFFIX,sk163.com
 DOMAIN-SUFFIX,sk1999.com
 DOMAIN-SUFFIX,sk1z.com
-DOMAIN-SUFFIX,sk2cdsnw.cn
 DOMAIN-SUFFIX,sk2w.net
 DOMAIN-SUFFIX,skatehere.com
 DOMAIN-SUFFIX,skcto.com
@@ -82676,7 +82275,6 @@ DOMAIN-SUFFIX,smartlifein.com
 DOMAIN-SUFFIX,smartlinkio.com
 DOMAIN-SUFFIX,smartlinku.com
 DOMAIN-SUFFIX,smartmapx.com
-DOMAIN-SUFFIX,smartmidea.com
 DOMAIN-SUFFIX,smartmidea.net
 DOMAIN-SUFFIX,smartmore.com
 DOMAIN-SUFFIX,smartoct.com
@@ -82927,7 +82525,6 @@ DOMAIN-SUFFIX,snsfun.com
 DOMAIN-SUFFIX,snsii.com
 DOMAIN-SUFFIX,snsnb.com
 DOMAIN-SUFFIX,snsqw.com
-DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,snsyhg.com
 DOMAIN-SUFFIX,snsyx.com
 DOMAIN-SUFFIX,sntba.com
@@ -83045,7 +82642,6 @@ DOMAIN-SUFFIX,sogeche.com
 DOMAIN-SUFFIX,sogo.com
 DOMAIN-SUFFIX,sogoke.com
 DOMAIN-SUFFIX,sogood360.com
-DOMAIN-SUFFIX,sogoodtech1.cn
 DOMAIN-SUFFIX,sogou-compress.com
 DOMAIN-SUFFIX,sogou-diskmgr.com
 DOMAIN-SUFFIX,sogou-inc.com
@@ -83073,8 +82669,6 @@ DOMAIN-SUFFIX,sohonow.com
 DOMAIN-SUFFIX,sohotask.com
 DOMAIN-SUFFIX,sohu
 DOMAIN-SUFFIX,sohu-inc.com
-DOMAIN-SUFFIX,sohu.com
-DOMAIN-SUFFIX,sohu.com.cn
 DOMAIN-SUFFIX,sohu.net
 DOMAIN-SUFFIX,sohuapps.com
 DOMAIN-SUFFIX,sohucs.com
@@ -83102,7 +82696,6 @@ DOMAIN-SUFFIX,soke17.com
 DOMAIN-SUFFIX,soken-sz.com
 DOMAIN-SUFFIX,sokoban.ws
 DOMAIN-SUFFIX,sokon.com
-DOMAIN-SUFFIX,soku.com
 DOMAIN-SUFFIX,sokuba.com
 DOMAIN-SUFFIX,sokutu.com
 DOMAIN-SUFFIX,sokyotw.com
@@ -83488,7 +83081,6 @@ DOMAIN-SUFFIX,specialcdnstatus.com
 DOMAIN-SUFFIX,spectorfilm.com
 DOMAIN-SUFFIX,speechless.pw
 DOMAIN-SUFFIX,speed-hz.com
-DOMAIN-SUFFIX,speed.cloudflare.com
 DOMAIN-SUFFIX,speedaf.com
 DOMAIN-SUFFIX,speedcdns.com
 DOMAIN-SUFFIX,speedcdns.info
@@ -83500,9 +83092,6 @@ DOMAIN-SUFFIX,speedin.shop
 DOMAIN-SUFFIX,speedmanager.net
 DOMAIN-SUFFIX,speednt.com
 DOMAIN-SUFFIX,speedpdf.com
-DOMAIN-SUFFIX,speedtest.cn
-DOMAIN-SUFFIX,speedtest.net
-DOMAIN-SUFFIX,speedtestcustom.com
 DOMAIN-SUFFIX,speedws.com
 DOMAIN-SUFFIX,speedws.info
 DOMAIN-SUFFIX,speedws.org
@@ -83761,7 +83350,6 @@ DOMAIN-SUFFIX,sskc360.com
 DOMAIN-SUFFIX,sskgame.com
 DOMAIN-SUFFIX,sskoo.com
 DOMAIN-SUFFIX,ssky123.com
-DOMAIN-SUFFIX,ssl-images-amazon.com
 DOMAIN-SUFFIX,ssl-zs.cc
 DOMAIN-SUFFIX,sslaaa.com
 DOMAIN-SUFFIX,sslad.com
@@ -84253,7 +83841,6 @@ DOMAIN-SUFFIX,suifengy.com
 DOMAIN-SUFFIX,suiji123.com
 DOMAIN-SUFFIX,suijinetworks.com
 DOMAIN-SUFFIX,suijunlaowu.com
-DOMAIN-SUFFIX,suike.cn
 DOMAIN-SUFFIX,suilengea.com
 DOMAIN-SUFFIX,suileyoo.com
 DOMAIN-SUFFIX,suimeng.la
@@ -86288,7 +85875,6 @@ DOMAIN-SUFFIX,taigaoxiao.com
 DOMAIN-SUFFIX,taihaikj.com
 DOMAIN-SUFFIX,taihainet.com
 DOMAIN-SUFFIX,taihe-hr.com
-DOMAIN-SUFFIX,taihe.com
 DOMAIN-SUFFIX,taihealthcare.com
 DOMAIN-SUFFIX,taihecap.com
 DOMAIN-SUFFIX,taihechengjian.com
@@ -86332,8 +85918,6 @@ DOMAIN-SUFFIX,tailgdd.com
 DOMAIN-SUFFIX,tailingood.com
 DOMAIN-SUFFIX,taillkang.com
 DOMAIN-SUFFIX,tailong.com
-DOMAIN-SUFFIX,tailscale.com
-DOMAIN-SUFFIX,tailscale.io
 DOMAIN-SUFFIX,taimei.com
 DOMAIN-SUFFIX,taimi100.com
 DOMAIN-SUFFIX,taimls.com
@@ -86746,7 +86330,6 @@ DOMAIN-SUFFIX,taxspirit.com
 DOMAIN-SUFFIX,taxuspharm.com
 DOMAIN-SUFFIX,taxwen.com
 DOMAIN-SUFFIX,tayohya.com
-DOMAIN-SUFFIX,tazai.com
 DOMAIN-SUFFIX,tazhe.com
 DOMAIN-SUFFIX,tazts.com
 DOMAIN-SUFFIX,tb-whatsapp.com
@@ -87385,7 +86968,6 @@ DOMAIN-SUFFIX,tencentmdb.com
 DOMAIN-SUFFIX,tencentmeeting.com
 DOMAIN-SUFFIX,tencentmfa.com
 DOMAIN-SUFFIX,tencentmovie.com
-DOMAIN-SUFFIX,tencentmusic.com
 DOMAIN-SUFFIX,tencentoa.com
 DOMAIN-SUFFIX,tencentoceanus.com
 DOMAIN-SUFFIX,tencentpay.com
@@ -87432,7 +87014,6 @@ DOMAIN-SUFFIX,tencentzhzf.com
 DOMAIN-SUFFIX,tenchii.com
 DOMAIN-SUFFIX,tencity.com
 DOMAIN-SUFFIX,tendacn.com
-DOMAIN-SUFFIX,tendawifi.com
 DOMAIN-SUFFIX,tendbcluster.com
 DOMAIN-SUFFIX,tendbcluster.net
 DOMAIN-SUFFIX,tendcode.com
@@ -89315,8 +88896,6 @@ DOMAIN-SUFFIX,tpjwww.com
 DOMAIN-SUFFIX,tpkey.com
 DOMAIN-SUFFIX,tplcd100.com
 DOMAIN-SUFFIX,tplife.com
-DOMAIN-SUFFIX,tplinkwifi.net
-DOMAIN-SUFFIX,tplogin.cn
 DOMAIN-SUFFIX,tplogincn.com
 DOMAIN-SUFFIX,tpooo.com
 DOMAIN-SUFFIX,tpoxiaozhan.com
@@ -89609,7 +89188,6 @@ DOMAIN-SUFFIX,ts-juheng.com
 DOMAIN-SUFFIX,ts-marathon.com
 DOMAIN-SUFFIX,ts-precision.com
 DOMAIN-SUFFIX,ts.cc
-DOMAIN-SUFFIX,ts.net
 DOMAIN-SUFFIX,ts0775.com
 DOMAIN-SUFFIX,ts100.com
 DOMAIN-SUFFIX,ts16949px.com
@@ -89911,7 +89489,6 @@ DOMAIN-SUFFIX,tudai.cc
 DOMAIN-SUFFIX,tudai.com
 DOMAIN-SUFFIX,tudan.cc
 DOMAIN-SUFFIX,tudan.vip
-DOMAIN-SUFFIX,tudou.com
 DOMAIN-SUFFIX,tudoupe.com
 DOMAIN-SUFFIX,tudouui.com
 DOMAIN-SUFFIX,tudouxy01.com
@@ -90173,12 +89750,9 @@ DOMAIN-SUFFIX,tv373.com
 DOMAIN-SUFFIX,tvandnet.com
 DOMAIN-SUFFIX,tvapk.com
 DOMAIN-SUFFIX,tvapk.net
-DOMAIN-SUFFIX,tvb.com
 DOMAIN-SUFFIX,tvblack.com
 DOMAIN-SUFFIX,tvcbj.com
 DOMAIN-SUFFIX,tvcbook.com
-DOMAIN-SUFFIX,tvcc.cn
-DOMAIN-SUFFIX,tvcc.com.cn
 DOMAIN-SUFFIX,tventry.com
 DOMAIN-SUFFIX,tvfanqie.com
 DOMAIN-SUFFIX,tvfuwu.com
@@ -90718,7 +90292,6 @@ DOMAIN-SUFFIX,ucun.tech
 DOMAIN-SUFFIX,ucuntech.com
 DOMAIN-SUFFIX,ucuuc.com
 DOMAIN-SUFFIX,ucw.pub
-DOMAIN-SUFFIX,ucweb.com
 DOMAIN-SUFFIX,ucxsw.com
 DOMAIN-SUFFIX,udache.com
 DOMAIN-SUFFIX,udacity.com
@@ -90899,7 +90472,6 @@ DOMAIN-SUFFIX,ukingtech.com
 DOMAIN-SUFFIX,ukluhu.com
 DOMAIN-SUFFIX,ukongm.com
 DOMAIN-SUFFIX,ukonline2000.com
-DOMAIN-SUFFIX,ukoo.com.cn
 DOMAIN-SUFFIX,ukoo.net
 DOMAIN-SUFFIX,ukosgolfcart.com
 DOMAIN-SUFFIX,ukpass.org
@@ -91192,7 +90764,6 @@ DOMAIN-SUFFIX,upbiao.com
 DOMAIN-SUFFIX,upbz.net
 DOMAIN-SUFFIX,upcave.com
 DOMAIN-SUFFIX,upcd.org
-DOMAIN-SUFFIX,upcdn.com
 DOMAIN-SUFFIX,upcdn.net
 DOMAIN-SUFFIX,upchina.com
 DOMAIN-SUFFIX,upchinapro.com
@@ -91216,7 +90787,6 @@ DOMAIN-SUFFIX,upfos.com
 DOMAIN-SUFFIX,uphicoo.com
 DOMAIN-SUFFIX,upho2015.com
 DOMAIN-SUFFIX,uphong.com
-DOMAIN-SUFFIX,upimg.com
 DOMAIN-SUFFIX,upimgku.com
 DOMAIN-SUFFIX,upimgt.com
 DOMAIN-SUFFIX,upin.com
@@ -91228,8 +90798,6 @@ DOMAIN-SUFFIX,uplooking.com
 DOMAIN-SUFFIX,upluck.cc
 DOMAIN-SUFFIX,upma.site
 DOMAIN-SUFFIX,upnono.com
-DOMAIN-SUFFIX,upos-bstar-mirrorakam.akamaized.net
-DOMAIN-SUFFIX,upos-bstar1-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,upowerchain.com
 DOMAIN-SUFFIX,uppershop.hk
 DOMAIN-SUFFIX,upppt.com
@@ -91343,7 +90911,6 @@ DOMAIN-SUFFIX,uselesses.com
 DOMAIN-SUFFIX,usensejn.com
 DOMAIN-SUFFIX,userhostting.com
 DOMAIN-SUFFIX,userresearch.net
-DOMAIN-SUFFIX,uservod.com
 DOMAIN-SUFFIX,useryun.net
 DOMAIN-SUFFIX,useso.com
 DOMAIN-SUFFIX,ushendu.com
@@ -91546,7 +91113,6 @@ DOMAIN-SUFFIX,uzkqymgs.com
 DOMAIN-SUFFIX,uzosibzk.com
 DOMAIN-SUFFIX,uzshare.com
 DOMAIN-SUFFIX,uzzf.com
-DOMAIN-SUFFIX,v-56.com
 DOMAIN-SUFFIX,v-jitp-dom.com
 DOMAIN-SUFFIX,v-jitp-dom.net
 DOMAIN-SUFFIX,v-jitp-glo.com
@@ -91554,8 +91120,6 @@ DOMAIN-SUFFIX,v-jitp-glo.net
 DOMAIN-SUFFIX,v-mate.mobi
 DOMAIN-SUFFIX,v-simtone.com
 DOMAIN-SUFFIX,v-suan.com
-DOMAIN-SUFFIX,v.qq.com
-DOMAIN-SUFFIX,v.smtcdns.com
 DOMAIN-SUFFIX,v.to
 DOMAIN-SUFFIX,v007.net
 DOMAIN-SUFFIX,v0668tm614.com
@@ -91899,11 +91463,9 @@ DOMAIN-SUFFIX,vetscloud.com
 DOMAIN-SUFFIX,vevor.net
 DOMAIN-SUFFIX,vevsmize.com
 DOMAIN-SUFFIX,vf5c.com
-DOMAIN-SUFFIX,vfcdn.net
 DOMAIN-SUFFIX,vfcdnrd.com
 DOMAIN-SUFFIX,vfcsz.com
 DOMAIN-SUFFIX,vfe.cc
-DOMAIN-SUFFIX,vfimg.com
 DOMAIN-SUFFIX,vfinemusic.com
 DOMAIN-SUFFIX,vfocus.net
 DOMAIN-SUFFIX,vftfishing.com
@@ -91981,7 +91543,6 @@ DOMAIN-SUFFIX,videaba.com
 DOMAIN-SUFFIX,videasoft.com
 DOMAIN-SUFFIX,video-study.com
 DOMAIN-SUFFIX,video-voip.com
-DOMAIN-SUFFIX,video.qq.com
 DOMAIN-SUFFIX,video2b.com
 DOMAIN-SUFFIX,videocc.net
 DOMAIN-SUFFIX,videofty.com
@@ -92361,7 +91922,6 @@ DOMAIN-SUFFIX,vodpro-upload1.com
 DOMAIN-SUFFIX,vodpro-upload2.com
 DOMAIN-SUFFIX,vodpro-uploadbk.com
 DOMAIN-SUFFIX,vodtcbk.com
-DOMAIN-SUFFIX,vodup.ai
 DOMAIN-SUFFIX,vodxl-qcloud.com
 DOMAIN-SUFFIX,voguecafebeijing.com
 DOMAIN-SUFFIX,voguechinese.com
@@ -93678,7 +93238,6 @@ DOMAIN-SUFFIX,wechatmessenger.com
 DOMAIN-SUFFIX,wechatmessenger.us
 DOMAIN-SUFFIX,wechatos.net
 DOMAIN-SUFFIX,wechatpay-global.com
-DOMAIN-SUFFIX,wechatpay.cn
 DOMAIN-SUFFIX,wechatpay.com
 DOMAIN-SUFFIX,wechatpay.com.hk
 DOMAIN-SUFFIX,wechatpay.com.my
@@ -94286,7 +93845,6 @@ DOMAIN-SUFFIX,wenytao.com
 DOMAIN-SUFFIX,wenyu6.com
 DOMAIN-SUFFIX,wenyuanenviron.com
 DOMAIN-SUFFIX,wenyucdn.com
-DOMAIN-SUFFIX,wenyupages.com
 DOMAIN-SUFFIX,wenzaizhibo.com
 DOMAIN-SUFFIX,wenzhangba.com
 DOMAIN-SUFFIX,wenzheng.club
@@ -94928,12 +94486,10 @@ DOMAIN-SUFFIX,wicep.com
 DOMAIN-SUFFIX,wicp.net
 DOMAIN-SUFFIX,wicp.vip
 DOMAIN-SUFFIX,wicresoft.com
-DOMAIN-SUFFIX,widevine.com
 DOMAIN-SUFFIX,widgetable.net
 DOMAIN-SUFFIX,widuu.com
 DOMAIN-SUFFIX,wietone.com
 DOMAIN-SUFFIX,wifenxiao.com
-DOMAIN-SUFFIX,wifi.cmcc
 DOMAIN-SUFFIX,wifi188.com
 DOMAIN-SUFFIX,wifi6667.com
 DOMAIN-SUFFIX,wifi8.com
@@ -95080,7 +94636,6 @@ DOMAIN-SUFFIX,winglinetrans.com
 DOMAIN-SUFFIX,winglungbank.com
 DOMAIN-SUFFIX,wingmob.com
 DOMAIN-SUFFIX,wingon-travel.com
-DOMAIN-SUFFIX,wingsmobiletek.cn
 DOMAIN-SUFFIX,wingtecher.com
 DOMAIN-SUFFIX,winheadhunter.com
 DOMAIN-SUFFIX,winhealth.hk
@@ -95515,8 +95070,6 @@ DOMAIN-SUFFIX,wnzy.net
 DOMAIN-SUFFIX,wo-link.tech
 DOMAIN-SUFFIX,wo-smart.com
 DOMAIN-SUFFIX,wo.cc
-DOMAIN-SUFFIX,wo.cn
-DOMAIN-SUFFIX,wo.com.cn
 DOMAIN-SUFFIX,wo116114.com
 DOMAIN-SUFFIX,wo186.tv
 DOMAIN-SUFFIX,wo1wan.com
@@ -95767,7 +95320,6 @@ DOMAIN-SUFFIX,woshiqian.com
 DOMAIN-SUFFIX,wosign.com
 DOMAIN-SUFFIX,wosigndoc.com
 DOMAIN-SUFFIX,woskj2.com
-DOMAIN-SUFFIX,wostore.cn
 DOMAIN-SUFFIX,wotangka.com
 DOMAIN-SUFFIX,wotaoka.com
 DOMAIN-SUFFIX,wotingpingshu.com
@@ -96440,7 +95992,6 @@ DOMAIN-SUFFIX,ww-77660.com
 DOMAIN-SUFFIX,ww2bbs.net
 DOMAIN-SUFFIX,ww8899.com
 DOMAIN-SUFFIX,wware.org
-DOMAIN-SUFFIX,wwc.alicdn.com
 DOMAIN-SUFFIX,wwchicun.com
 DOMAIN-SUFFIX,wwejds.com
 DOMAIN-SUFFIX,wwenglish.com
@@ -96745,7 +96296,6 @@ DOMAIN-SUFFIX,wytx.net
 DOMAIN-SUFFIX,wytype.com
 DOMAIN-SUFFIX,wytzgl.com
 DOMAIN-SUFFIX,wyuetec.com
-DOMAIN-SUFFIX,wyvod.com
 DOMAIN-SUFFIX,wywy.ltd
 DOMAIN-SUFFIX,wywy6.com
 DOMAIN-SUFFIX,wywyx.com
@@ -97496,7 +97046,6 @@ DOMAIN-SUFFIX,xgo.cc
 DOMAIN-SUFFIX,xgost.com
 DOMAIN-SUFFIX,xgp365.com
 DOMAIN-SUFFIX,xgpharma.com
-DOMAIN-SUFFIX,xgplay20.com
 DOMAIN-SUFFIX,xgqq.com
 DOMAIN-SUFFIX,xgqyy.com
 DOMAIN-SUFFIX,xgsdk.com
@@ -97511,7 +97060,6 @@ DOMAIN-SUFFIX,xgz.cc
 DOMAIN-SUFFIX,xgzbwdj.com
 DOMAIN-SUFFIX,xgzdhj.com
 DOMAIN-SUFFIX,xgzrs.com
-DOMAIN-SUFFIX,xgzyapi.com
 DOMAIN-SUFFIX,xh-arch.com
 DOMAIN-SUFFIX,xh-health.com
 DOMAIN-SUFFIX,xh-silicone.com
@@ -97621,7 +97169,6 @@ DOMAIN-SUFFIX,xhyun.vip
 DOMAIN-SUFFIX,xhzysg.com
 DOMAIN-SUFFIX,xi-9.com
 DOMAIN-SUFFIX,xi-soft.com
-DOMAIN-SUFFIX,xi-xu.me
 DOMAIN-SUFFIX,xi.biz
 DOMAIN-SUFFIX,xi5jie.com
 DOMAIN-SUFFIX,xia1ge.com
@@ -97657,9 +97204,7 @@ DOMAIN-SUFFIX,xiamenhuandongmarathon.com
 DOMAIN-SUFFIX,xiamenjiyang.com
 DOMAIN-SUFFIX,xiamentianqi114.com
 DOMAIN-SUFFIX,xiamenwater.com
-DOMAIN-SUFFIX,xiami.com
 DOMAIN-SUFFIX,xiami.fm
-DOMAIN-SUFFIX,xiami.net
 DOMAIN-SUFFIX,xiamiapi.xyz
 DOMAIN-SUFFIX,xiamo.fun
 DOMAIN-SUFFIX,xiamoyun.com
@@ -97857,7 +97402,6 @@ DOMAIN-SUFFIX,xiaoao.com
 DOMAIN-SUFFIX,xiaoapp.io
 DOMAIN-SUFFIX,xiaoba001.com
 DOMAIN-SUFFIX,xiaobai.com
-DOMAIN-SUFFIX,xiaobai51.top
 DOMAIN-SUFFIX,xiaobaibar.net
 DOMAIN-SUFFIX,xiaobaipan.com
 DOMAIN-SUFFIX,xiaobaishiji.com
@@ -98441,7 +97985,6 @@ DOMAIN-SUFFIX,xiguaji.com
 DOMAIN-SUFFIX,xiguaplayer.com
 DOMAIN-SUFFIX,xiguashipin.net
 DOMAIN-SUFFIX,xiguavideo.net
-DOMAIN-SUFFIX,xiguazyimg.com
 DOMAIN-SUFFIX,xigushan.com
 DOMAIN-SUFFIX,xigushan.net
 DOMAIN-SUFFIX,xigushi.com
@@ -99765,9 +99308,6 @@ DOMAIN-SUFFIX,xn--fhq79jyym9nh74hfm8a.com
 DOMAIN-SUFFIX,xn--fiq03fftg7m2c.com
 DOMAIN-SUFFIX,xn--fiq06jqoz14s.com
 DOMAIN-SUFFIX,xn--fiq228c5hs
-DOMAIN-SUFFIX,xn--fiq53l6wcx3kp9bc7joo6apn8a.cn
-DOMAIN-SUFFIX,xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
-DOMAIN-SUFFIX,xn--fiq53l90et9fpncc7joo6apn8a.cn
 DOMAIN-SUFFIX,xn--fiq60luzcp97a7oxivr99k.org
 DOMAIN-SUFFIX,xn--fiq64b
 DOMAIN-SUFFIX,xn--fiq6q20pz51d.com
@@ -99803,8 +99343,6 @@ DOMAIN-SUFFIX,xn--jpr47zq87axwjc0d.com
 DOMAIN-SUFFIX,xn--jxqz98c.com
 DOMAIN-SUFFIX,xn--jxuv1s.net
 DOMAIN-SUFFIX,xn--kivq8be3whsi.com
-DOMAIN-SUFFIX,xn--kprv4ewxfr9cpxcc7joo6apn8a.cn
-DOMAIN-SUFFIX,xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s
 DOMAIN-SUFFIX,xn--kput3i
 DOMAIN-SUFFIX,xn--l9qya49g86gm9ghpbzy1dwl0fppo.com
 DOMAIN-SUFFIX,xn--lt0at3k.com
@@ -100478,7 +100016,6 @@ DOMAIN-SUFFIX,xuhe56.com
 DOMAIN-SUFFIX,xuheen.com
 DOMAIN-SUFFIX,xuhongjx.com
 DOMAIN-SUFFIX,xuhuihs.com
-DOMAIN-SUFFIX,xuite.net
 DOMAIN-SUFFIX,xujc.com
 DOMAIN-SUFFIX,xuji.co
 DOMAIN-SUFFIX,xujianhua.com
@@ -101126,7 +100663,6 @@ DOMAIN-SUFFIX,y-feng.com
 DOMAIN-SUFFIX,y-i-y.com
 DOMAIN-SUFFIX,y-lotus.com
 DOMAIN-SUFFIX,y-os.net
-DOMAIN-SUFFIX,y.qq.com
 DOMAIN-SUFFIX,y.to
 DOMAIN-SUFFIX,y007.com
 DOMAIN-SUFFIX,y1995.com
@@ -103312,7 +102848,6 @@ DOMAIN-SUFFIX,ykdgd.com
 DOMAIN-SUFFIX,ykelai.com
 DOMAIN-SUFFIX,ykfc.net
 DOMAIN-SUFFIX,ykhongye.com
-DOMAIN-SUFFIX,ykimg.com
 DOMAIN-SUFFIX,ykinvestment.com
 DOMAIN-SUFFIX,ykjljdcss.com
 DOMAIN-SUFFIX,ykjtb.com
@@ -103518,7 +103053,6 @@ DOMAIN-SUFFIX,ymt360.com
 DOMAIN-SUFFIX,ymtc.com
 DOMAIN-SUFFIX,ymtie.com
 DOMAIN-SUFFIX,ymtnet.com
-DOMAIN-SUFFIX,ymuuy.com
 DOMAIN-SUFFIX,ymvkt.com
 DOMAIN-SUFFIX,ymwcds.org
 DOMAIN-SUFFIX,ymwl.net
@@ -103672,7 +103206,6 @@ DOMAIN-SUFFIX,yodao.net
 DOMAIN-SUFFIX,yodao.org
 DOMAIN-SUFFIX,yodiya.com
 DOMAIN-SUFFIX,yodo1api.com
-DOMAIN-SUFFIX,yodou.com
 DOMAIN-SUFFIX,yoduzw.com
 DOMAIN-SUFFIX,yoe365.com
 DOMAIN-SUFFIX,yofc.com
@@ -103707,7 +103240,6 @@ DOMAIN-SUFFIX,yokechina.com
 DOMAIN-SUFFIX,yokemart.com
 DOMAIN-SUFFIX,yokmob.com
 DOMAIN-SUFFIX,yokong.com
-DOMAIN-SUFFIX,yoku.net.cn
 DOMAIN-SUFFIX,yolanda.hk
 DOMAIN-SUFFIX,yolcdn.com
 DOMAIN-SUFFIX,yolcool.com
@@ -103834,10 +103366,6 @@ DOMAIN-SUFFIX,yoptech.com
 DOMAIN-SUFFIX,yopu.co
 DOMAIN-SUFFIX,yopwork.com
 DOMAIN-SUFFIX,yopye.com
-DOMAIN-SUFFIX,yoqoo.com
-DOMAIN-SUFFIX,yoqoo.net
-DOMAIN-SUFFIX,yoqoo.net.cn
-DOMAIN-SUFFIX,yoqoo.tv
 DOMAIN-SUFFIX,yoqu.net
 DOMAIN-SUFFIX,yorentown.com
 DOMAIN-SUFFIX,york-tech.com
@@ -103970,10 +103498,7 @@ DOMAIN-SUFFIX,youkia.net
 DOMAIN-SUFFIX,youking.com
 DOMAIN-SUFFIX,youkongkan.com
 DOMAIN-SUFFIX,youkongwan.com
-DOMAIN-SUFFIX,youku.com
-DOMAIN-SUFFIX,youku.com.cn
 DOMAIN-SUFFIX,youku.icu
-DOMAIN-SUFFIX,youku.org
 DOMAIN-SUFFIX,youkua.net
 DOMAIN-SUFFIX,youkud.com
 DOMAIN-SUFFIX,youkupic.com
@@ -104056,7 +103581,6 @@ DOMAIN-SUFFIX,youqiong.net
 DOMAIN-SUFFIX,youqiwu.com
 DOMAIN-SUFFIX,youqizhan.com
 DOMAIN-SUFFIX,youqo.com
-DOMAIN-SUFFIX,youqoo.net
 DOMAIN-SUFFIX,youqu.in
 DOMAIN-SUFFIX,youquhui.com
 DOMAIN-SUFFIX,your360loans.com
@@ -104256,7 +103780,6 @@ DOMAIN-SUFFIX,youzijie.com
 DOMAIN-SUFFIX,youzijimu.com
 DOMAIN-SUFFIX,youziku.com
 DOMAIN-SUFFIX,youzikuaibao.com
-DOMAIN-SUFFIX,youzu.com
 DOMAIN-SUFFIX,youzuanmy.vip
 DOMAIN-SUFFIX,yovisun.com
 DOMAIN-SUFFIX,yovocloud.com
@@ -104627,7 +104150,6 @@ DOMAIN-SUFFIX,yu7l.com
 DOMAIN-SUFFIX,yuaigongwu.com
 DOMAIN-SUFFIX,yuaiweiwu.com
 DOMAIN-SUFFIX,yuanabsorber.com
-DOMAIN-SUFFIX,yuanbao.com
 DOMAIN-SUFFIX,yuanbaobaoxian.com
 DOMAIN-SUFFIX,yuanbaokc.com
 DOMAIN-SUFFIX,yuanbaotaoche.com
@@ -106724,9 +106246,6 @@ DOMAIN-SUFFIX,zgfznj.com
 DOMAIN-SUFFIX,zgg.com
 DOMAIN-SUFFIX,zggas.com
 DOMAIN-SUFFIX,zggbdsw.net
-DOMAIN-SUFFIX,zggbdszt.cn
-DOMAIN-SUFFIX,zggbdszt.com.cn
-DOMAIN-SUFFIX,zggbdszt.net.cn
 DOMAIN-SUFFIX,zggcks.com
 DOMAIN-SUFFIX,zggd.city
 DOMAIN-SUFFIX,zgggws.com
@@ -108498,7 +108017,6 @@ DOMAIN-SUFFIX,zidianzaixian.com
 DOMAIN-SUFFIX,zidoo.tv
 DOMAIN-SUFFIX,zidootv.com
 DOMAIN-SUFFIX,zifandiaosu.com
-DOMAIN-SUFFIX,ziffstatic.com
 DOMAIN-SUFFIX,zifumao.com
 DOMAIN-SUFFIX,zigaokj.com
 DOMAIN-SUFFIX,zigeer.com
@@ -108565,8 +108083,6 @@ DOMAIN-SUFFIX,zimug.com
 DOMAIN-SUFFIX,zimuism.com
 DOMAIN-SUFFIX,zimujiang.com
 DOMAIN-SUFFIX,zimuzu.com
-DOMAIN-SUFFIX,zimuzu.io
-DOMAIN-SUFFIX,zimuzu.tv
 DOMAIN-SUFFIX,zindall.com
 DOMAIN-SUFFIX,zine.la
 DOMAIN-SUFFIX,zing-api.com
@@ -109532,9 +109048,6 @@ DOMAIN-SUFFIX,zmz001.com
 DOMAIN-SUFFIX,zmz002.com
 DOMAIN-SUFFIX,zmz003.com
 DOMAIN-SUFFIX,zmz004.com
-DOMAIN-SUFFIX,zmz2019.com
-DOMAIN-SUFFIX,zmzapi.com
-DOMAIN-SUFFIX,zmzapi.net
 DOMAIN-SUFFIX,zmzb.com
 DOMAIN-SUFFIX,zmzjt.com
 DOMAIN-SUFFIX,zn99.com
@@ -109990,7 +109503,6 @@ DOMAIN-SUFFIX,ztcnwy.com
 DOMAIN-SUFFIX,ztcpa.com
 DOMAIN-SUFFIX,ztdgroup.com
 DOMAIN-SUFFIX,ztdli.com
-DOMAIN-SUFFIX,zte.home
 DOMAIN-SUFFIX,zte.net
 DOMAIN-SUFFIX,ztedevice.com
 DOMAIN-SUFFIX,ztedevices.com
@@ -110479,7 +109991,6 @@ DOMAIN-SUFFIX,zyfchina.com
 DOMAIN-SUFFIX,zyfj.com
 DOMAIN-SUFFIX,zyfsz.net
 DOMAIN-SUFFIX,zygames.com
-DOMAIN-SUFFIX,zygbdszt.net.cn
 DOMAIN-SUFFIX,zygj.net
 DOMAIN-SUFFIX,zygjtzjt.com
 DOMAIN-SUFFIX,zygs.com
@@ -110790,91 +110301,40 @@ DOMAIN-SUFFIX,zzzyyy.com
 DOMAIN-SUFFIX,zzzzaaaa.com
 DOMAIN-SUFFIX,zzzzzz.me
 DOMAIN-KEYWORD,.tmall.com
-DOMAIN-KEYWORD,69mini
 DOMAIN-KEYWORD,alicdn
 DOMAIN-KEYWORD,alipay
 DOMAIN-KEYWORD,aliyun
 DOMAIN-KEYWORD,baidu
-DOMAIN-KEYWORD,baofeng
-DOMAIN-KEYWORD,bdzy
 DOMAIN-KEYWORD,beplay
-DOMAIN-KEYWORD,bfvvs
-DOMAIN-KEYWORD,bilibili
-DOMAIN-KEYWORD,caiji
-DOMAIN-KEYWORD,dytt
-DOMAIN-KEYWORD,fengbao
-DOMAIN-KEYWORD,ffzy
-DOMAIN-KEYWORD,guangsu
-DOMAIN-KEYWORD,havzy
 DOMAIN-KEYWORD,hnagroup
-DOMAIN-KEYWORD,hongniu
-DOMAIN-KEYWORD,jiexi
-DOMAIN-KEYWORD,jisuimage
-DOMAIN-KEYWORD,jisuzy
 DOMAIN-KEYWORD,officecdn
-DOMAIN-KEYWORD,ookla
-DOMAIN-KEYWORD,qiyi
-DOMAIN-KEYWORD,speedtest
 DOMAIN-KEYWORD,taobao
 DOMAIN-KEYWORD,weibo
-DOMAIN-KEYWORD,ymuuy
-DOMAIN-KEYWORD,zuida
-DOMAIN-KEYWORD,zyapi
-DOMAIN-KEYWORD,zym3u8
-DOMAIN-KEYWORD,zypic
 USER-AGENT,%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%95%86%E9%93%B6%E8%A1%8C*
 USER-AGENT,%E4%BA%AC%E4%B8%9C%E5%88%B0%E5%AE%B6*
 USER-AGENT,%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1*
-USER-AGENT,%E4%BC%98%E9%85%B7*
 USER-AGENT,%E5%8D%B3%E5%88%BB*
-USER-AGENT,%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91
-USER-AGENT,%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90
-USER-AGENT,%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90*
-USER-AGENT,%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90*
-USER-AGENT,*QIYI*
 USER-AGENT,*Vainglory*
-USER-AGENT,AcFun*
 USER-AGENT,AdBlock*
 USER-AGENT,arrowio*
-USER-AGENT,baiduyinyue
 USER-AGENT,balls*
 USER-AGENT,Best%20Trace*
 USER-AGENT,cmb*
 USER-AGENT,cmblife*
-USER-AGENT,DomesticMedia*
 USER-AGENT,eusoft_ting_en_iphone
 USER-AGENT,hide*
-USER-AGENT,iQiYi*
-USER-AGENT,live4iphone*
 USER-AGENT,MegaWerewolf*
-USER-AGENT,MGTV*
 USER-AGENT,MicroMessenger%20Client
 USER-AGENT,MicroMessenger*
 USER-AGENT,MicroMessengerClient*
-USER-AGENT,MiguVideo*
 USER-AGENT,Moke*
-USER-AGENT,MOO%E9%9F%B3%E4%B9%90*
-USER-AGENT,MOO*
-USER-AGENT,NeteaseMusic*
-USER-AGENT,PPStream*
-USER-AGENT,QIYI*
-USER-AGENT,QQ%E9%9F%B3%E4%B9%90
-USER-AGENT,QQ%e9%9f%b3%e4%b9%90*
 USER-AGENT,QQ*
-USER-AGENT,qqlive4iphone*
-USER-AGENT,QQMusic*
-USER-AGENT,QYPlayer*
 USER-AGENT,RemotePlay*
 USER-AGENT,TeamViewer*
-USER-AGENT,TencentMidasConnect*
 USER-AGENT,TIM*
 USER-AGENT,ting_en
-USER-AGENT,walkman*
 USER-AGENT,WebTorrent*
 USER-AGENT,WeChat*
-USER-AGENT,xiami*
-USER-AGENT,Youku*
-USER-AGENT,YYeTs*
 PROCESS-NAME,com.jjwxc.reader
 PROCESS-NAME,com.qiyi.video
 PROCESS-NAME,com.taobao.taobao
@@ -110882,7 +110342,6 @@ PROCESS-NAME,com.xiaomi.mibrain.speech
 PROCESS-NAME,Thunder
 IP-ASN,132203
 IP-CIDR,0.0.0.0/32
-IP-CIDR,0.0.0.0/8,no-resolve
 IP-CIDR,1.0.1.0/24
 IP-CIDR,1.0.2.0/23
 IP-CIDR,1.0.32.0/19
@@ -110900,8 +110359,6 @@ IP-CIDR,1.10.16.0/20
 IP-CIDR,1.10.32.0/19
 IP-CIDR,1.10.64.0/18
 IP-CIDR,1.10.8.0/23
-IP-CIDR,1.101.198.0/24,no-resolve
-IP-CIDR,1.101.199.0/24,no-resolve
 IP-CIDR,1.116.0.0/14
 IP-CIDR,1.12.0.0/14
 IP-CIDR,1.18.128.0/24
@@ -110937,10 +110394,7 @@ IP-CIDR,1.56.0.0/13
 IP-CIDR,1.68.0.0/14
 IP-CIDR,1.8.0.0/16
 IP-CIDR,1.80.0.0/12
-IP-CIDR,10.0.0.0/8,no-resolve
 IP-CIDR,10.255.128.136/32
-IP-CIDR,10.72.25.0/24,no-resolve
-IP-CIDR,100.64.0.0/10,no-resolve
 IP-CIDR,101.0.0.0/22
 IP-CIDR,101.1.0.0/22
 IP-CIDR,101.101.100.0/24
@@ -110979,7 +110433,6 @@ IP-CIDR,101.203.172.0/22
 IP-CIDR,101.203.176.0/20
 IP-CIDR,101.204.0.0/14
 IP-CIDR,101.224.0.0/13
-IP-CIDR,101.224.0.0/13,no-resolve
 IP-CIDR,101.232.0.0/15
 IP-CIDR,101.234.64.0/21
 IP-CIDR,101.234.76.0/22
@@ -111023,7 +110476,6 @@ IP-CIDR,101.53.100.0/22
 IP-CIDR,101.54.0.0/16
 IP-CIDR,101.55.224.0/21
 IP-CIDR,101.64.0.0/13
-IP-CIDR,101.71.154.241/32,no-resolve
 IP-CIDR,101.72.0.0/14
 IP-CIDR,101.76.0.0/15
 IP-CIDR,101.78.0.0/22
@@ -111295,7 +110747,6 @@ IP-CIDR,103.126.16.0/22
 IP-CIDR,103.126.208.0/22
 IP-CIDR,103.126.44.0/22
 IP-CIDR,103.126.92.132/31
-IP-CIDR,103.126.92.132/31,no-resolve
 IP-CIDR,103.129.148.0/22
 IP-CIDR,103.129.52.0/22
 IP-CIDR,103.13.12.0/22
@@ -112576,7 +112027,6 @@ IP-CIDR,103.44.224.0/22
 IP-CIDR,103.44.236.0/22
 IP-CIDR,103.44.240.0/20
 IP-CIDR,103.44.56.0/22
-IP-CIDR,103.44.56.0/22,no-resolve
 IP-CIDR,103.44.69.0/24
 IP-CIDR,103.44.71.0/24
 IP-CIDR,103.44.8.0/22
@@ -112640,7 +112090,6 @@ IP-CIDR,103.5.152.0/22
 IP-CIDR,103.5.168.0/22
 IP-CIDR,103.5.192.0/22
 IP-CIDR,103.5.252.0/22
-IP-CIDR,103.5.34.153/32,no-resolve
 IP-CIDR,103.5.35.0/27
 IP-CIDR,103.5.36.0/22
 IP-CIDR,103.5.52.0/22
@@ -113180,7 +112629,6 @@ IP-CIDR,103.99.40.0/23
 IP-CIDR,103.99.52.0/22
 IP-CIDR,103.99.56.0/21
 IP-CIDR,103.99.76.0/22
-IP-CIDR,104.109.129.153/32,no-resolve
 IP-CIDR,104.166.103.0/24
 IP-CIDR,104.167.18.0/23
 IP-CIDR,104.167.20.0/22
@@ -113511,7 +112959,6 @@ IP-CIDR,106.0.64.0/18
 IP-CIDR,106.0.8.0/21
 IP-CIDR,106.108.0.0/14
 IP-CIDR,106.11.0.0/16
-IP-CIDR,106.11.0.0/16,no-resolve
 IP-CIDR,106.112.0.0/12
 IP-CIDR,106.12.0.0/14
 IP-CIDR,106.16.0.0/12
@@ -113559,7 +113006,6 @@ IP-CIDR,110.192.0.0/11
 IP-CIDR,110.228.0.0/14
 IP-CIDR,110.232.32.0/19
 IP-CIDR,110.236.0.0/15
-IP-CIDR,110.238.107.47/32,no-resolve
 IP-CIDR,110.240.0.0/12
 IP-CIDR,110.34.40.0/21
 IP-CIDR,110.40.0.0/14
@@ -113632,8 +113078,6 @@ IP-CIDR,112.120.125.155/32
 IP-CIDR,112.122.0.0/15
 IP-CIDR,112.124.0.0/14
 IP-CIDR,112.128.0.0/14
-IP-CIDR,112.13.119.17/32,no-resolve
-IP-CIDR,112.13.122.1/32,no-resolve
 IP-CIDR,112.132.0.0/16
 IP-CIDR,112.137.48.0/21
 IP-CIDR,112.192.0.0/14
@@ -113735,8 +113179,6 @@ IP-CIDR,115.187.0.0/20
 IP-CIDR,115.190.0.0/15
 IP-CIDR,115.192.0.0/11
 IP-CIDR,115.224.0.0/12
-IP-CIDR,115.236.118.33/32,no-resolve
-IP-CIDR,115.236.121.1/32,no-resolve
 IP-CIDR,115.24.0.0/14
 IP-CIDR,115.28.0.0/15
 IP-CIDR,115.31.64.0/20
@@ -113905,20 +113347,17 @@ IP-CIDR,118.228.0.0/15
 IP-CIDR,118.230.0.0/16
 IP-CIDR,118.239.0.0/16
 IP-CIDR,118.24.0.0/15
-IP-CIDR,118.24.63.156/32,no-resolve
 IP-CIDR,118.242.0.0/16
 IP-CIDR,118.244.0.0/14
 IP-CIDR,118.248.0.0/13
 IP-CIDR,118.26.0.0/19
 IP-CIDR,118.26.112.0/20
-IP-CIDR,118.26.120.0/24,no-resolve
 IP-CIDR,118.26.128.0/20
 IP-CIDR,118.26.144.0/21
 IP-CIDR,118.26.156.0/22
 IP-CIDR,118.26.160.0/19
 IP-CIDR,118.26.192.0/18
 IP-CIDR,118.26.32.0/22
-IP-CIDR,118.26.32.0/23,no-resolve
 IP-CIDR,118.26.40.0/21
 IP-CIDR,118.26.48.0/20
 IP-CIDR,118.26.64.0/19
@@ -113951,7 +113390,6 @@ IP-CIDR,119.161.128.0/17
 IP-CIDR,119.162.0.0/15
 IP-CIDR,119.164.0.0/14
 IP-CIDR,119.176.0.0/12
-IP-CIDR,119.176.0.0/12,no-resolve
 IP-CIDR,119.18.192.0/20
 IP-CIDR,119.18.208.0/21
 IP-CIDR,119.18.224.0/19
@@ -113970,7 +113408,6 @@ IP-CIDR,119.254.0.0/15
 IP-CIDR,119.27.128.0/17
 IP-CIDR,119.27.64.0/18
 IP-CIDR,119.28.0.0/15
-IP-CIDR,119.29.29.29/32,no-resolve
 IP-CIDR,119.3.0.0/16
 IP-CIDR,119.30.48.0/20
 IP-CIDR,119.31.160.0/24
@@ -114261,9 +113698,7 @@ IP-CIDR,125.62.0.0/18
 IP-CIDR,125.64.0.0/11
 IP-CIDR,125.96.0.0/15
 IP-CIDR,125.98.0.0/16
-IP-CIDR,127.0.0.0/8,no-resolve
 IP-CIDR,128.1.62.200/31
-IP-CIDR,128.1.62.200/31,no-resolve
 IP-CIDR,128.107.24.0/23
 IP-CIDR,128.108.0.0/16
 IP-CIDR,128.177.173.46/32
@@ -114408,7 +113843,6 @@ IP-CIDR,140.249.0.0/16
 IP-CIDR,140.250.0.0/16
 IP-CIDR,140.255.0.0/16
 IP-CIDR,140.75.0.0/16
-IP-CIDR,142.54.162.26/32,no-resolve
 IP-CIDR,142.70.0.0/16
 IP-CIDR,142.86.0.0/16
 IP-CIDR,143.191.188.0/22
@@ -114519,7 +113953,6 @@ IP-CIDR,15.89.164.0/22
 IP-CIDR,150.0.0.0/16
 IP-CIDR,150.115.0.0/16
 IP-CIDR,150.116.92.250/32
-IP-CIDR,150.116.92.250/32,no-resolve
 IP-CIDR,150.121.0.0/16
 IP-CIDR,150.122.0.0/16
 IP-CIDR,150.129.136.0/22
@@ -114899,7 +114332,6 @@ IP-CIDR,163.61.202.0/23
 IP-CIDR,163.61.214.0/23
 IP-CIDR,163.61.63.0/24
 IP-CIDR,164.52.0.0/17
-IP-CIDR,164.52.76.18/32,no-resolve
 IP-CIDR,165.101.144.0/23
 IP-CIDR,165.101.170.0/23
 IP-CIDR,165.101.208.0/23
@@ -114927,7 +114359,6 @@ IP-CIDR,168.159.156.0/23
 IP-CIDR,168.159.158.0/24
 IP-CIDR,168.160.0.0/16
 IP-CIDR,168.230.0.0/24
-IP-CIDR,169.254.0.0/16,no-resolve
 IP-CIDR,17.127.128.0/23
 IP-CIDR,17.127.130.0/24
 IP-CIDR,17.188.209.0/24
@@ -115086,7 +114517,6 @@ IP-CIDR,171.36.0.0/14
 IP-CIDR,171.40.0.0/13
 IP-CIDR,171.8.0.0/13
 IP-CIDR,171.80.0.0/12
-IP-CIDR,172.16.0.0/12,no-resolve
 IP-CIDR,172.16.1.254/32
 IP-CIDR,172.225.126.0/26
 IP-CIDR,172.225.181.192/26
@@ -115299,8 +114729,6 @@ IP-CIDR,188.241.80.0/24
 IP-CIDR,188.65.16.0/22
 IP-CIDR,189.24.118.0/23
 IP-CIDR,189.24.121.0/24
-IP-CIDR,192.0.0.0/24,no-resolve
-IP-CIDR,192.0.2.0/24,no-resolve
 IP-CIDR,192.102.204.0/22
 IP-CIDR,192.11.23.0/24
 IP-CIDR,192.11.236.0/24
@@ -115317,11 +114745,9 @@ IP-CIDR,192.140.208.0/21
 IP-CIDR,192.140.244.0/23
 IP-CIDR,192.144.128.0/17
 IP-CIDR,192.163.11.0/24
-IP-CIDR,192.168.0.0/16,no-resolve
 IP-CIDR,192.168.10.1/32
 IP-CIDR,192.168.119.253/32
 IP-CIDR,192.171.224.0/21
-IP-CIDR,192.187.115.106/32,no-resolve
 IP-CIDR,192.197.113.0/24
 IP-CIDR,192.23.191.0/24
 IP-CIDR,192.232.34.0/23
@@ -115335,9 +114761,7 @@ IP-CIDR,192.55.40.0/24
 IP-CIDR,192.55.46.0/23
 IP-CIDR,192.55.68.0/22
 IP-CIDR,192.56.99.0/24
-IP-CIDR,192.88.99.0/24,no-resolve
 IP-CIDR,193.112.0.0/16
-IP-CIDR,193.112.159.225/32,no-resolve
 IP-CIDR,193.119.0.0/19
 IP-CIDR,193.17.120.0/22
 IP-CIDR,193.20.64.0/22
@@ -115374,7 +114798,6 @@ IP-CIDR,196.58.67.0/24
 IP-CIDR,198.11.128.0/18
 IP-CIDR,198.145.146.0/24
 IP-CIDR,198.175.100.0/22
-IP-CIDR,198.18.0.0/15,no-resolve
 IP-CIDR,198.20.172.16/28
 IP-CIDR,198.200.33.240/28
 IP-CIDR,198.208.112.0/23
@@ -115384,7 +114807,6 @@ IP-CIDR,198.208.30.0/24
 IP-CIDR,198.208.61.0/24
 IP-CIDR,198.208.63.0/24
 IP-CIDR,198.208.67.0/24
-IP-CIDR,198.51.100.0/24,no-resolve
 IP-CIDR,199.182.239.0/24
 IP-CIDR,199.212.57.0/24
 IP-CIDR,199.244.144.0/24
@@ -115879,7 +115301,6 @@ IP-CIDR,202.95.252.0/22
 IP-CIDR,202.96.0.0/12
 IP-CIDR,203.0.10.0/23
 IP-CIDR,203.0.104.0/21
-IP-CIDR,203.0.113.0/24,no-resolve
 IP-CIDR,203.0.114.0/23
 IP-CIDR,203.0.122.0/24
 IP-CIDR,203.0.128.0/24
@@ -116268,8 +115689,6 @@ IP-CIDR,203.21.96.0/22
 IP-CIDR,203.210.73.0/24
 IP-CIDR,203.210.75.0/24
 IP-CIDR,203.211.1.0/25
-IP-CIDR,203.211.4.169/32,no-resolve
-IP-CIDR,203.211.4.193/32,no-resolve
 IP-CIDR,203.212.0.0/20
 IP-CIDR,203.212.80.0/20
 IP-CIDR,203.215.232.0/21
@@ -116778,9 +116197,6 @@ IP-CIDR,203.7.150.0/23
 IP-CIDR,203.7.158.0/24
 IP-CIDR,203.7.192.0/23
 IP-CIDR,203.7.200.0/24
-IP-CIDR,203.74.95.131/32,no-resolve
-IP-CIDR,203.74.95.139/32,no-resolve
-IP-CIDR,203.74.95.153/32,no-resolve
 IP-CIDR,203.76.160.0/22
 IP-CIDR,203.76.168.0/22
 IP-CIDR,203.76.208.0/21
@@ -116886,7 +116302,6 @@ IP-CIDR,203.99.8.0/21
 IP-CIDR,203.99.80.0/20
 IP-CIDR,204.11.235.251/32
 IP-CIDR,204.114.176.0/23
-IP-CIDR,204.12.241.18/32,no-resolve
 IP-CIDR,204.217.160.0/23
 IP-CIDR,204.217.163.0/24
 IP-CIDR,204.44.111.103/32
@@ -116931,8 +116346,6 @@ IP-CIDR,210.177.188.84/32
 IP-CIDR,210.185.192.0/18
 IP-CIDR,210.192.96.0/19
 IP-CIDR,210.2.0.0/19
-IP-CIDR,210.201.32.11/32,no-resolve
-IP-CIDR,210.201.32.8/32,no-resolve
 IP-CIDR,210.21.0.0/16
 IP-CIDR,210.210.155.35/32
 IP-CIDR,210.22.0.0/16
@@ -116953,8 +116366,6 @@ IP-CIDR,210.65.162.0/24
 IP-CIDR,210.65.177.0/24
 IP-CIDR,210.7.56.0/21
 IP-CIDR,210.71.196.0/24
-IP-CIDR,210.71.227.200/32,no-resolve
-IP-CIDR,210.71.227.202/32,no-resolve
 IP-CIDR,210.72.0.0/14
 IP-CIDR,210.76.0.0/15
 IP-CIDR,210.78.0.0/16
@@ -117083,7 +116494,6 @@ IP-CIDR,223.223.192.0/20
 IP-CIDR,223.240.0.0/13
 IP-CIDR,223.248.0.0/14
 IP-CIDR,223.252.128.0/17
-IP-CIDR,223.252.199.66/31,no-resolve
 IP-CIDR,223.254.0.0/16
 IP-CIDR,223.255.0.0/17
 IP-CIDR,223.255.236.0/22
@@ -117093,7 +116503,6 @@ IP-CIDR,223.27.184.0/22
 IP-CIDR,223.29.208.0/22
 IP-CIDR,223.29.252.0/22
 IP-CIDR,223.64.0.0/10
-IP-CIDR,224.0.0.0/3,no-resolve
 IP-CIDR,225.1.1.102/32
 IP-CIDR,225.1.1.108/32
 IP-CIDR,225.1.1.110/31
@@ -117227,7 +116636,6 @@ IP-CIDR,23.158.104.244/31
 IP-CIDR,23.158.104.246/32
 IP-CIDR,23.158.104.248/29
 IP-CIDR,23.211.15.99/32
-IP-CIDR,23.211.15.99/32,no-resolve
 IP-CIDR,23.229.47.0/27
 IP-CIDR,23.229.47.208/28
 IP-CIDR,23.229.47.48/28
@@ -117236,9 +116644,6 @@ IP-CIDR,23.247.128.0/24
 IP-CIDR,23.247.130.0/24
 IP-CIDR,23.254.87.144/28
 IP-CIDR,23.40.241.251/32
-IP-CIDR,23.40.241.251/32,no-resolve
-IP-CIDR,23.40.242.10/32,no-resolve
-IP-CIDR,23.53.32.88/32,no-resolve
 IP-CIDR,233.18.204.160/32
 IP-CIDR,233.18.204.209/32
 IP-CIDR,233.18.204.218/31
@@ -118179,7 +117584,6 @@ IP-CIDR,38.54.10.0/32
 IP-CIDR,38.60.143.0/24
 IP-CIDR,38.60.144.0/23
 IP-CIDR,38.60.214.0/32
-IP-CIDR,38.75.136.137/32,no-resolve
 IP-CIDR,38.94.110.99/32
 IP-CIDR,38.95.112.0/22
 IP-CIDR,38.95.117.0/24
@@ -118195,7 +117599,6 @@ IP-CIDR,39.0.4.0/22
 IP-CIDR,39.0.64.0/18
 IP-CIDR,39.0.8.0/21
 IP-CIDR,39.104.0.0/14
-IP-CIDR,39.105.63.80/32,no-resolve
 IP-CIDR,39.108.0.0/16
 IP-CIDR,39.109.120.0/23
 IP-CIDR,39.128.0.0/10
@@ -118863,7 +118266,6 @@ IP-CIDR,45.254.240.0/22
 IP-CIDR,45.254.248.0/22
 IP-CIDR,45.254.40.0/22
 IP-CIDR,45.254.48.0/20
-IP-CIDR,45.254.48.1/32,no-resolve
 IP-CIDR,45.254.64.0/18
 IP-CIDR,45.255.0.0/17
 IP-CIDR,45.255.132.0/22
@@ -118877,7 +118279,6 @@ IP-CIDR,45.255.248.0/22
 IP-CIDR,45.3.32.0/19
 IP-CIDR,45.40.192.0/18
 IP-CIDR,45.43.32.234/32
-IP-CIDR,45.43.32.234/32,no-resolve
 IP-CIDR,45.57.138.144/28
 IP-CIDR,45.61.200.0/23
 IP-CIDR,45.61.226.0/24
@@ -118893,7 +118294,6 @@ IP-CIDR,46.151.180.0/23
 IP-CIDR,46.151.182.0/24
 IP-CIDR,46.229.255.0/24
 IP-CIDR,46.248.24.0/23
-IP-CIDR,47.100.127.239/32,no-resolve
 IP-CIDR,47.235.0.0/16
 IP-CIDR,47.236.0.0/14
 IP-CIDR,47.240.0.0/14
@@ -118984,9 +118384,6 @@ IP-CIDR,58.24.0.0/15
 IP-CIDR,58.240.0.0/12
 IP-CIDR,58.30.0.0/15
 IP-CIDR,58.32.0.0/11
-IP-CIDR,58.49.111.117/32,no-resolve
-IP-CIDR,58.49.111.79/32,no-resolve
-IP-CIDR,58.49.111.95/32,no-resolve
 IP-CIDR,58.65.232.0/21
 IP-CIDR,58.66.0.0/15
 IP-CIDR,58.68.128.0/17
@@ -118997,11 +118394,6 @@ IP-CIDR,58.99.128.0/17
 IP-CIDR,58.99.33.16/32
 IP-CIDR,59.107.0.0/16
 IP-CIDR,59.108.0.0/14
-IP-CIDR,59.111.160.195/32,no-resolve
-IP-CIDR,59.111.160.197/32,no-resolve
-IP-CIDR,59.111.181.35/32,no-resolve
-IP-CIDR,59.111.181.38/32,no-resolve
-IP-CIDR,59.111.181.60/32,no-resolve
 IP-CIDR,59.120.88.155/32
 IP-CIDR,59.148.182.32/27
 IP-CIDR,59.151.0.0/17
@@ -119080,7 +118472,6 @@ IP-CIDR,62.234.0.0/16
 IP-CIDR,62.3.6.0/24
 IP-CIDR,63.140.0.0/24
 IP-CIDR,63.140.3.0/24
-IP-CIDR,63.141.250.98/32,no-resolve
 IP-CIDR,63.160.16.128/26
 IP-CIDR,63.162.157.36/32
 IP-CIDR,63.217.81.0/24
@@ -119115,12 +118506,10 @@ IP-CIDR,69.163.106.0/24
 IP-CIDR,69.163.123.0/24
 IP-CIDR,69.174.123.136/29
 IP-CIDR,69.194.166.0/24
-IP-CIDR,69.197.146.178/32,no-resolve
 IP-CIDR,69.230.192.0/18
 IP-CIDR,69.231.128.0/18
 IP-CIDR,69.234.192.0/18
 IP-CIDR,69.235.128.0/18
-IP-CIDR,69.30.226.42/32,no-resolve
 IP-CIDR,69.85.93.0/24
 IP-CIDR,71.131.192.0/18
 IP-CIDR,71.132.0.0/18
@@ -123464,65 +122853,32 @@ IP-CIDR6,2c0f:f7a8:8150::/48
 IP-CIDR6,2c0f:f7a8:815f::/48
 IP-CIDR6,2c0f:f7a8:8211::/48
 IP-CIDR6,2c0f:f7a8:9041::/48
-IP-CIDR6,::/127,no-resolve
 IP-CIDR6,::ffff:113.248.172.245/128
-IP-CIDR6,::ffff:113.248.172.245/128,no-resolve
 IP-CIDR6,::ffff:114.235.96.186/128
-IP-CIDR6,::ffff:114.235.96.186/128,no-resolve
 IP-CIDR6,::ffff:115.236.128.112/128
-IP-CIDR6,::ffff:115.236.128.112/128,no-resolve
 IP-CIDR6,::ffff:115.236.128.120/128
-IP-CIDR6,::ffff:115.236.128.120/128,no-resolve
 IP-CIDR6,::ffff:115.236.128.24/128
-IP-CIDR6,::ffff:115.236.128.24/128,no-resolve
 IP-CIDR6,::ffff:115.236.128.80/128
-IP-CIDR6,::ffff:115.236.128.80/128,no-resolve
 IP-CIDR6,::ffff:117.64.75.196/128
-IP-CIDR6,::ffff:117.64.75.196/128,no-resolve
 IP-CIDR6,::ffff:117.68.200.210/128
-IP-CIDR6,::ffff:117.68.200.210/128,no-resolve
 IP-CIDR6,::ffff:117.87.144.24/128
-IP-CIDR6,::ffff:117.87.144.24/128,no-resolve
 IP-CIDR6,::ffff:121.56.126.255/128
-IP-CIDR6,::ffff:121.56.126.255/128,no-resolve
 IP-CIDR6,::ffff:124.73.198.81/128
-IP-CIDR6,::ffff:124.73.198.81/128,no-resolve
 IP-CIDR6,::ffff:124.73.200.142/128
-IP-CIDR6,::ffff:124.73.200.142/128,no-resolve
 IP-CIDR6,::ffff:175.6.84.30/128
-IP-CIDR6,::ffff:175.6.84.30/128,no-resolve
 IP-CIDR6,::ffff:175.6.84.96/128
-IP-CIDR6,::ffff:175.6.84.96/128,no-resolve
 IP-CIDR6,::ffff:183.161.144.133/128
-IP-CIDR6,::ffff:183.161.144.133/128,no-resolve
 IP-CIDR6,::ffff:183.161.144.230/128
-IP-CIDR6,::ffff:183.161.144.230/128,no-resolve
 IP-CIDR6,::ffff:183.161.149.105/128
-IP-CIDR6,::ffff:183.161.149.105/128,no-resolve
 IP-CIDR6,::ffff:198.18.5.138/128
-IP-CIDR6,::ffff:198.18.5.138/128,no-resolve
 IP-CIDR6,::ffff:198.18.6.81/128
-IP-CIDR6,::ffff:198.18.6.81/128,no-resolve
 IP-CIDR6,::ffff:198.18.6.83/128
-IP-CIDR6,::ffff:198.18.6.83/128,no-resolve
 IP-CIDR6,::ffff:223.240.191.238/128
-IP-CIDR6,::ffff:223.240.191.238/128,no-resolve
 IP-CIDR6,::ffff:27.157.209.46/128
-IP-CIDR6,::ffff:27.157.209.46/128,no-resolve
 IP-CIDR6,::ffff:58.217.232.117/128
-IP-CIDR6,::ffff:58.217.232.117/128,no-resolve
 IP-CIDR6,::ffff:58.217.232.68/128
-IP-CIDR6,::ffff:58.217.232.68/128,no-resolve
 IP-CIDR6,::ffff:58.217.232.79/128
-IP-CIDR6,::ffff:58.217.232.79/128,no-resolve
 IP-CIDR6,::ffff:58.58.0.90/128
-IP-CIDR6,::ffff:58.58.0.90/128,no-resolve
 IP-CIDR6,::ffff:60.171.183.161/128
-IP-CIDR6,::ffff:60.171.183.161/128,no-resolve
 IP-CIDR6,::ffff:60.171.183.186/128
-IP-CIDR6,::ffff:60.171.183.186/128,no-resolve
 IP-CIDR6,::ffff:60.171.183.98/128
-IP-CIDR6,::ffff:60.171.183.98/128,no-resolve
-IP-CIDR6,fc00::/7,no-resolve
-IP-CIDR6,fe80::/10,no-resolve
-IP-CIDR6,ff00::/8,no-resolve

@@ -1,7 +1,6 @@
 # NAME: AI
 # MAINTAINER: mickeu
 # UPDATED: 2026-11-29
-# 合并自 OpenAI / Claude / Gemini / AppleIntelligence / Apple_Services，统一走 AIGC
 DOMAIN,a-api.anthropic.com
 DOMAIN,a-cdn.anthropic.com
 DOMAIN,accountcapabilities-pa.googleapis.com
@@ -74,7 +73,6 @@ DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,dify.ai
 DOMAIN-SUFFIX,elevenlabs.io
 DOMAIN-SUFFIX,events.statsigapi.net
-DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,fireworks.ai
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,generativeai.google
@@ -124,11 +122,8 @@ DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,push.apple.com
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,runwayml.com
-DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN-SUFFIX,sora.com
-DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,together.ai
