@@ -1,6 +1,7 @@
 # NAME: Game
 # MAINTAINER: mickeu
 # UPDATED: 2026-11-29
+# 合并自: Game.list + Blizzard.list
 DOMAIN,eaasserts-a.akamaihd.net
 DOMAIN,gog.salesmanago.com
 DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net
@@ -36,10 +37,6 @@ DOMAIN-SUFFIX,battlenet.com
 DOMAIN-SUFFIX,battlenet.com.cn
 DOMAIN-SUFFIX,bejeweledstars.com
 DOMAIN-SUFFIX,bejewled-stars.com
-DOMAIN-SUFFIX,beth.games
-DOMAIN-SUFFIX,bethesda.net
-DOMAIN-SUFFIX,bethesdagamestudios.com
-DOMAIN-SUFFIX,bethsoft.com
 DOMAIN-SUFFIX,bioware.com
 DOMAIN-SUFFIX,biowarestore.com
 DOMAIN-SUFFIX,blackboxgames.com
@@ -63,13 +60,11 @@ DOMAIN-SUFFIX,bnetshopus.akamaized.net
 DOMAIN-SUFFIX,bowsersinsidestory.com
 DOMAIN-SUFFIX,brawlstars.com
 DOMAIN-SUFFIX,brawlstarsgame.com
-DOMAIN-SUFFIX,callersbane.com
 DOMAIN-SUFFIX,camelot-europe.com
 DOMAIN-SUFFIX,camelotherald.com
 DOMAIN-SUFFIX,camelotherald.net
 DOMAIN-SUFFIX,capitalgames.com
 DOMAIN-SUFFIX,cdngarenanow-a.akamaihd.net
-DOMAIN-SUFFIX,cdp.cloud.unity3d.com
 DOMAIN-SUFFIX,championshipseriesleague.com
 DOMAIN-SUFFIX,chillingo.com
 DOMAIN-SUFFIX,cloudsync-prod.s3.amazonaws.com
@@ -151,15 +146,11 @@ DOMAIN-SUFFIX,fireemblemawakening.com
 DOMAIN-SUFFIX,firesidegatherings.com
 DOMAIN-SUFFIX,flipnotestudio.com
 DOMAIN-SUFFIX,fortnite.com
-DOMAIN-SUFFIX,forzamotorsport.net
-DOMAIN-SUFFIX,forzaracingchampionship.com
-DOMAIN-SUFFIX,forzarc.com
 DOMAIN-SUFFIX,frostbite.com
 DOMAIN-SUFFIX,futpromos.com
 DOMAIN-SUFFIX,futunited.com
 DOMAIN-SUFFIX,game.maj-soul.com
 DOMAIN-SUFFIX,gamedownloads-rockstargames-com.akamaized.net
-DOMAIN-SUFFIX,gamepass.com
 DOMAIN-SUFFIX,garena.co.id
 DOMAIN-SUFFIX,garena.co.th
 DOMAIN-SUFFIX,garena.com
@@ -184,7 +175,6 @@ DOMAIN-SUFFIX,gog.com
 DOMAIN-SUFFIX,gog.qtlglb.com
 DOMAIN-SUFFIX,hackyourconsole.com
 DOMAIN-SUFFIX,hearthstone.nosdn.127.net
-DOMAIN-SUFFIX,helpshift.com
 DOMAIN-SUFFIX,heroes.nos.netease.com
 DOMAIN-SUFFIX,heroesofdragonage.com
 DOMAIN-SUFFIX,heroesofthestorm.com
@@ -250,16 +240,12 @@ DOMAIN-SUFFIX,media-rockstargames-com.akamaized.net
 DOMAIN-SUFFIX,miitomo.com
 DOMAIN-SUFFIX,miitomo.com.cn
 DOMAIN-SUFFIX,miiverse.com
-DOMAIN-SUFFIX,minecraft.net
-DOMAIN-SUFFIX,minecraftshop.com
 DOMAIN-SUFFIX,mirrorsedge.com
 DOMAIN-SUFFIX,mirrorsedge.jp
 DOMAIN-SUFFIX,mirrorsedge.net
 DOMAIN-SUFFIX,mirrorsedge2.com
 DOMAIN-SUFFIX,mirrorsedge2d.com
-DOMAIN-SUFFIX,mojang.com
 DOMAIN-SUFFIX,molesports.com
-DOMAIN-SUFFIX,msgamestudios.com
 DOMAIN-SUFFIX,mysims.com
 DOMAIN-SUFFIX,mysimsracing.com
 DOMAIN-SUFFIX,mythicentertainment.com
@@ -330,7 +316,6 @@ DOMAIN-SUFFIX,opgg-static.akamaized.net
 DOMAIN-SUFFIX,origin-a.akamaihd.net
 DOMAIN-SUFFIX,origin.com
 DOMAIN-SUFFIX,origin.tv
-DOMAIN-SUFFIX,orithegame.com
 DOMAIN-SUFFIX,overwatch.nosdn.127.net
 DOMAIN-SUFFIX,paragon.com
 DOMAIN-SUFFIX,personaltrainermath.com
@@ -378,7 +363,6 @@ DOMAIN-SUFFIX,pvp.net
 DOMAIN-SUFFIX,pvp.tv
 DOMAIN-SUFFIX,pvzgw2.com
 DOMAIN-SUFFIX,pvzheroes.com
-DOMAIN-SUFFIX,renovacionxboxlive.com
 DOMAIN-SUFFIX,rgpub.io
 DOMAIN-SUFFIX,riot-games.com
 DOMAIN-SUFFIX,riot.com
@@ -441,9 +425,7 @@ DOMAIN-SUFFIX,steambroadcast.akamaized.net
 DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
 DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,steamcommunity-a.akamaihd.net
-DOMAIN-SUFFIX,steamcommunity.com
 DOMAIN-SUFFIX,steamconnecttest.com
-DOMAIN-SUFFIX,steamcontent.com
 DOMAIN-SUFFIX,steamcontent.tnkjmec.com
 DOMAIN-SUFFIX,steamdeck.com
 DOMAIN-SUFFIX,steamgames.com
@@ -478,7 +460,6 @@ DOMAIN-SUFFIX,swjfo.com
 DOMAIN-SUFFIX,swtor.com
 DOMAIN-SUFFIX,swtor.net
 DOMAIN-SUFFIX,teamneedforspeed.com
-DOMAIN-SUFFIX,tellmewhygame.com
 DOMAIN-SUFFIX,thedreadwolfrises.com
 DOMAIN-SUFFIX,thelegendarystarfy.com
 DOMAIN-SUFFIX,thesims.com
@@ -523,28 +504,8 @@ DOMAIN-SUFFIX,wmsjsteam.com
 DOMAIN-SUFFIX,worldofwarcraft.com
 DOMAIN-SUFFIX,wow.nosdn.127.net
 DOMAIN-SUFFIX,wowchina.com
-DOMAIN-SUFFIX,xbox.co
-DOMAIN-SUFFIX,xbox.com
-DOMAIN-SUFFIX,xbox.eu
-DOMAIN-SUFFIX,xbox.org
-DOMAIN-SUFFIX,xbox360.co
-DOMAIN-SUFFIX,xbox360.com
-DOMAIN-SUFFIX,xbox360.eu
-DOMAIN-SUFFIX,xbox360.org
-DOMAIN-SUFFIX,xboxab.com
 DOMAIN-SUFFIX,xboxab.net
-DOMAIN-SUFFIX,xboxgamepass.com
-DOMAIN-SUFFIX,xboxgamestudios.com
-DOMAIN-SUFFIX,xboxlive.cn
-DOMAIN-SUFFIX,xboxlive.com
-DOMAIN-SUFFIX,xboxone.co
-DOMAIN-SUFFIX,xboxone.com
-DOMAIN-SUFFIX,xboxone.eu
-DOMAIN-SUFFIX,xboxplayanywhere.com
 DOMAIN-SUFFIX,xboxservice.com
-DOMAIN-SUFFIX,xboxservices.com
-DOMAIN-SUFFIX,xboxstudios.com
-DOMAIN-SUFFIX,xbx.lv
 DOMAIN-SUFFIX,xdsummit.com
 DOMAIN-SUFFIX,xenoblade.com
 DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn
