@@ -1,6 +1,0 @@
-# NAME: Proxy
-# MAINTAINER: mickeu
-# UPDATED: 2026-11-29
-# 仅 2 条：会被 Ad 的 DOMAIN-KEYWORD 误杀、必须前置走代理；其余域名下方无覆盖，由 FINAL 兜底走代理，等价冗余已删
-DOMAIN-SUFFIX,pancakeswap.finance
-DOMAIN-SUFFIX,plausible.io
