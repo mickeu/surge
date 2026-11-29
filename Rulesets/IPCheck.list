@@ -1,11 +1,8 @@
 # NAME: IPCheck
 # MAINTAINER: mickeu
 # UPDATED: 2026-11-29
-DOMAIN,cloudflare.com
 DOMAIN,ip.skk.moe
 DOMAIN,myip.ipip.net
-DOMAIN,one.one.one.one
-DOMAIN,speed.cloudflare.com
 DOMAIN-SUFFIX,2ip.io
 DOMAIN-SUFFIX,ident.me
 DOMAIN-SUFFIX,ifconfig.co
@@ -15,7 +12,6 @@ DOMAIN-SUFFIX,ip.cn
 DOMAIN-SUFFIX,ip.me
 DOMAIN-SUFFIX,ip111.cn
 DOMAIN-SUFFIX,ip125.com
-DOMAIN-SUFFIX,ipapi.co
 DOMAIN-SUFFIX,ipcheck.ing
 DOMAIN-SUFFIX,ipdata.co
 DOMAIN-SUFFIX,iplocation.io
