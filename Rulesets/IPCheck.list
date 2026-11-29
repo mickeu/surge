@@ -1,18 +1,18 @@
 # NAME: IPCheck
 # MAINTAINER: mickeu
 # UPDATED: 2026-11-29
-DOMAIN,ip.skk.moe
-DOMAIN,ipinfo.io
 DOMAIN,api.ip.sb
+DOMAIN,ip.cn
+DOMAIN,ip.me
+DOMAIN,ip.skk.moe
+DOMAIN,ip111.cn
+DOMAIN,ipinfo.io
 DOMAIN,myip.ipip.net
 DOMAIN-SUFFIX,2ip.io
 DOMAIN-SUFFIX,ident.me
 DOMAIN-SUFFIX,ifconfig.co
 DOMAIN-SUFFIX,ifconfig.me
 DOMAIN-SUFFIX,ip-api.com
-DOMAIN,ip.cn
-DOMAIN,ip.me
-DOMAIN,ip111.cn
 DOMAIN-SUFFIX,ip125.com
 DOMAIN-SUFFIX,ipcheck.ing
 DOMAIN-SUFFIX,ipdata.co
