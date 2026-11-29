@@ -9,7 +9,6 @@ DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
-DOMAIN,api3.siftscience.com
 DOMAIN,bag.itunes.apple.com
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,chat.openai.com.cdn.cloudflare.net
@@ -47,7 +46,6 @@ DOMAIN-SUFFIX,arkoselabs.com
 DOMAIN-SUFFIX,atmeta.com
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,bard.google.com
-DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,chatgpt.livekit.cloud
 DOMAIN-SUFFIX,clau.de
@@ -56,7 +54,6 @@ DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudemcpclient.com
 DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,claudeusercontent.com
-DOMAIN-SUFFIX,client-api.arkoselabs.com
 DOMAIN-SUFFIX,clients6.google.com
 DOMAIN-SUFFIX,cloudclientservices.googleapis.com
 DOMAIN-SUFFIX,content-googleapis.googleapis.com
@@ -70,7 +67,6 @@ DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,dify.ai
 DOMAIN-SUFFIX,elevenlabs.io
-DOMAIN-SUFFIX,events.statsigapi.net
 DOMAIN-SUFFIX,fireworks.ai
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,generativeai.google
@@ -125,7 +121,6 @@ DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,together.ai
-DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,us-central1-aiplatform.googleapis.com
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,xkiro.com

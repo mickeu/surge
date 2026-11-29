@@ -1,33 +1,22 @@
 # NAME: GlobalMedia
 # MAINTAINER: mickeu
 # UPDATED: 2026-11-29
-DOMAIN,akmcdnoversea-tw.inter.ptqy.gitv.tv
 DOMAIN,api.githubcopilot.com
-DOMAIN,api.groq.com
 DOMAIN,api.okzy.tv
 DOMAIN,api.together.xyz
-DOMAIN,apm-misaka.biliapi.net
 DOMAIN,bcbolt446c5271-a.akamaihd.net
-DOMAIN,chuangcachecdnoversea-tw.inter.ptqy.gitv.tv
-DOMAIN,console.groq.com
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,cs428.wpc.edgecastcdn.net
 DOMAIN,dashasiafox.akamaized.netflix
 DOMAIN,daznfeeds.com.edgekey.net
 DOMAIN,dca-lm-livedazn.secure.footprint.net
 DOMAIN,edge.cwtv-vod-ext.top.comcast.net
-DOMAIN,gspe1-ssl.ls.apple.com
-DOMAIN,h-dazn.online-metrix.net
 DOMAIN,hamifans.emome.net
 DOMAIN,hulu.com.c.footprint.net
 DOMAIN,hulu.map.fastly.net
 DOMAIN,images-daznservices-com.cdn.ampproject.org
 DOMAIN,itvpnpmobile-a.akamaihd.net
 DOMAIN,ktpx.amazon.com
-DOMAIN,news-client.apple.com
-DOMAIN,news-edge.apple.com
-DOMAIN,news-events.apple.com
-DOMAIN,ocvideo.apple.com
 DOMAIN,rpg.pic-imges.com
 DOMAIN,rthklive2-lh.akamaihd.net
 DOMAIN-SUFFIX,112263.com
@@ -41,7 +30,6 @@ DOMAIN-SUFFIX,adx.promo
 DOMAIN-SUFFIX,afewmomentswith.com
 DOMAIN-SUFFIX,afp.com
 DOMAIN-SUFFIX,afpforum.com
-DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,akamaized.net
@@ -152,8 +140,6 @@ DOMAIN-SUFFIX,cobeuz.fr
 DOMAIN-SUFFIX,cobuz.fr
 DOMAIN-SUFFIX,cobuzz.fr
 DOMAIN-SUFFIX,content.jwplatform.com
-DOMAIN-SUFFIX,control.kochava.com
-DOMAIN-SUFFIX,copilot.cloud.microsoft
 DOMAIN-SUFFIX,coronavirusnow.com
 DOMAIN-SUFFIX,cstatic.net
 DOMAIN-SUFFIX,curbed.com
@@ -462,9 +448,7 @@ DOMAIN-SUFFIX,huffpostmaghreb.com
 DOMAIN-SUFFIX,huloo.cc
 DOMAIN-SUFFIX,huloo.tv
 DOMAIN-SUFFIX,hulu.com
-DOMAIN-SUFFIX,hulu.hb.omtrdc.net
 DOMAIN-SUFFIX,hulu.jp
-DOMAIN-SUFFIX,hulu.sc.omtrdc.net
 DOMAIN-SUFFIX,hulu.tv
 DOMAIN-SUFFIX,hulu.us
 DOMAIN-SUFFIX,huluaction.com
@@ -499,10 +483,6 @@ DOMAIN-SUFFIX,imkan.tv
 DOMAIN-SUFFIX,indazn.com
 DOMAIN-SUFFIX,indaznlab.com
 DOMAIN-SUFFIX,insidevoa.com
-DOMAIN-SUFFIX,inter.iqiyi.com
-DOMAIN-SUFFIX,intl-rcd.iqiyi.com
-DOMAIN-SUFFIX,intl-subscription.iqiyi.com
-DOMAIN-SUFFIX,intl.iqiyi.com
 DOMAIN-SUFFIX,iole.tv
 DOMAIN-SUFFIX,italkbb.com
 DOMAIN-SUFFIX,italkbbtv.com
@@ -547,7 +527,6 @@ DOMAIN-SUFFIX,linetv.tw
 DOMAIN-SUFFIX,litv.tv
 DOMAIN-SUFFIX,livestream.com
 DOMAIN-SUFFIX,llnwd.net
-DOMAIN-SUFFIX,logx.optimizely.com
 DOMAIN-SUFFIX,londonreal.tv
 DOMAIN-SUFFIX,m-content-viki.s.llnwi.net
 DOMAIN-SUFFIX,manifest.prod.boltdns.net
@@ -596,8 +575,6 @@ DOMAIN-SUFFIX,myfoxzone.com
 DOMAIN-SUFFIX,myhulu.com
 DOMAIN-SUFFIX,myq2.com
 DOMAIN-SUFFIX,mytvsuper.com
-DOMAIN-SUFFIX,mytvsuperlimited.hb.omtrdc.net
-DOMAIN-SUFFIX,mytvsuperlimited.sc.omtrdc.net
 DOMAIN-SUFFIX,naver.com
 DOMAIN-SUFFIX,nbc-sports.go-vip.net
 DOMAIN-SUFFIX,nbc.co
@@ -641,7 +618,6 @@ DOMAIN-SUFFIX,nyt.net
 DOMAIN-SUFFIX,nytchina.com
 DOMAIN-SUFFIX,nytcn.me
 DOMAIN-SUFFIX,nytco.com
-DOMAIN-SUFFIX,nyti.ms
 DOMAIN-SUFFIX,nytimes.com
 DOMAIN-SUFFIX,nytimg.com
 DOMAIN-SUFFIX,nytstyle.com
@@ -741,7 +717,6 @@ DOMAIN-SUFFIX,skyking.com.tw
 DOMAIN-SUFFIX,smartmediarep.com
 DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,soccermatchpass.com
-DOMAIN-SUFFIX,socdm.com
 DOMAIN-SUFFIX,soundcloud.app.goo.gl
 DOMAIN-SUFFIX,soundcloud.com
 DOMAIN-SUFFIX,soundcloudmail.com
@@ -764,10 +739,8 @@ DOMAIN-SUFFIX,theplatform.com
 DOMAIN-SUFFIX,theverge.com
 DOMAIN-SUFFIX,tidal.com
 DOMAIN-SUFFIX,tidalhifi.com
-DOMAIN-SUFFIX,tiktok.us
 DOMAIN-SUFFIX,timestalks.com
 DOMAIN-SUFFIX,ttvnw.net
-DOMAIN-SUFFIX,tv.apple.com
 DOMAIN-SUFFIX,tvb.com.au
 DOMAIN-SUFFIX,tvbanywhere.com
 DOMAIN-SUFFIX,tvbanywhere.com.sg
@@ -786,7 +759,6 @@ DOMAIN-SUFFIX,universalkids.com
 DOMAIN-SUFFIX,uplynk.com
 DOMAIN-SUFFIX,urduvoa.com
 DOMAIN-SUFFIX,usanetwork.com
-DOMAIN-SUFFIX,v.smtcdns.net
 DOMAIN-SUFFIX,vhx.tv
 DOMAIN-SUFFIX,vhxqa1.com
 DOMAIN-SUFFIX,vhxqa2.com
@@ -866,7 +838,6 @@ DOMAIN-SUFFIX,wofl.tv
 DOMAIN-SUFFIX,woflthenewsstation.com
 DOMAIN-SUFFIX,wogx.com
 DOMAIN-SUFFIX,wwwhuluplus.com
-DOMAIN-SUFFIX,yb.uncn.jp
 DOMAIN-SUFFIX,z5.app
 DOMAIN-SUFFIX,z5.com
 DOMAIN-SUFFIX,zee5.com
@@ -878,12 +849,9 @@ DOMAIN-SUFFIX,zeetv.com
 DOMAIN-SUFFIX,zeeuk.com
 DOMAIN-SUFFIX,zeriamerikes.com
 DOMAIN-SUFFIX,zype.com
-DOMAIN-KEYWORD,abematv.akamaized.net
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,avoddashs
 DOMAIN-KEYWORD,bbcfmt
-DOMAIN-KEYWORD,discovery.uplynk.com
-DOMAIN-KEYWORD,hamivideo.cdn.hinet.net
 DOMAIN-KEYWORD,hbogoasia
 DOMAIN-KEYWORD,japonx
 DOMAIN-KEYWORD,japronx
@@ -892,7 +860,6 @@ DOMAIN-KEYWORD,nivod
 DOMAIN-KEYWORD,nowtv100
 DOMAIN-KEYWORD,olevod
 DOMAIN-KEYWORD,rthklive
-DOMAIN-KEYWORD,tiktokcdn
 DOMAIN-KEYWORD,ttvnw
 DOMAIN-KEYWORD,tvbanywhere
 DOMAIN-KEYWORD,uk-live
