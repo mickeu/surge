@@ -1,0 +1,16 @@
+# NAME: IPCheck-Unlock
+# DESC: 解锁检测专用域名，由 IP-Quality 模块导向所选策略组
+# MAINTAINER: mickeu
+# UPDATED: 2026-11-30
+DOMAIN,www.netflix.com
+DOMAIN,www.disneyplus.com
+DOMAIN,www.youtube.com
+DOMAIN,www.primevideo.com
+DOMAIN,www.tiktok.com
+DOMAIN,open.spotify.com
+DOMAIN,chatgpt.com
+DOMAIN,claude.ai
+DOMAIN,grok.com
+DOMAIN,www.perplexity.ai
+DOMAIN,gemini.google.com
+DOMAIN,copilot.microsoft.com

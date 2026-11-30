@@ -16,7 +16,7 @@
  *  - 估算分数标注"纯净度"（Scamalytics 分数高=危险，估算分数高=安全，语义区分）
  */
 
-const META = "IP 纯净度检测";
+const META = "IP纯净度，AI流媒体解锁";
 
 // ---------- 参数解析 ----------
 let groupName = "PROXY", scamKey = "", scamUser = "";
@@ -187,8 +187,101 @@ function normIpwho(d) {
   return { ip: d.ip, country: d.country, code: d.country_code, region: d.region, city: d.city, isp: c.isp || c.org, org: c.org, as: c.asn ? "AS" + c.asn : "" };
 }
 
+// ---------- 流媒体 / AI 解锁检测 ----------
+// 检测域名由模块 [Rule] 的 IPCheck-Unlock.list 指向 {{{GROUP}}}，结果反映目标策略组节点
+const UNLOCK_TIMEOUT = 6000;
+
+function probeUnlock(url, badKeyword) {
+  return new Promise(resolve => {
+    const t = setTimeout(() => resolve(false), UNLOCK_TIMEOUT);
+    try {
+      $httpClient.get({ url: url }, (err, resp, data) => {
+        safeClearTimeout(t);
+        if (err) return resolve(false);
+        const st = (resp && resp.status) || 0;
+        const body = String(data || "");
+        if (badKeyword && body.indexOf(badKeyword) >= 0) return resolve(false);
+        resolve(st >= 200 && st < 400);
+      });
+    } catch (e) { safeClearTimeout(t); resolve(false); }
+  });
+}
+
+function cfLoc(host) {
+  return new Promise(resolve => {
+    const t = setTimeout(() => resolve(null), UNLOCK_TIMEOUT);
+    try {
+      $httpClient.get({ url: "https://" + host + "/cdn-cgi/trace" }, (err, resp, data) => {
+        safeClearTimeout(t);
+        if (err || !data) return resolve(null);
+        const m = /(?:^|\n)loc=([A-Z]{2})/.exec(String(data));
+        resolve(m ? m[1] : null);
+      });
+    } catch (e) { safeClearTimeout(t); resolve(null); }
+  });
+}
+
+// OpenAI / Anthropic / xAI 支持地区白名单（CN/HK/RU/KP 等不在内）
+const AI_REGIONS = new Set(("US CA GB DE FR NL BE CH AT IT ES PT IE SE NO DK FI PL CZ SK HU RO BG GR HR SI LT LV EE LU MT JP KR SG TW MY TH VN PH ID IN AU NZ AE IL SA QA KW BH OM JO BR MX AR CL CO PE UY CR PA DO GT EC PY BO ZA NG KE EG MA GH TZ UG RW SN CI CM").split(" "));
+function regionOk(loc) { return !!loc && AI_REGIONS.has(loc); }
+
+function detectMediaUnlock() {
+  return Promise.all([
+    probeUnlock("https://www.netflix.com/", "Netflix is not available in your country"),
+    probeUnlock("https://www.disneyplus.com/"),
+    probeUnlock("https://www.youtube.com/premium"),
+    probeUnlock("https://www.primevideo.com/"),
+    probeUnlock("https://www.tiktok.com/"),
+    probeUnlock("https://open.spotify.com/")
+  ]).then(r => [
+    { name: "Netflix", ok: r[0] }, { name: "Disney+", ok: r[1] },
+    { name: "YouTube", ok: r[2] }, { name: "Prime",   ok: r[3] },
+    { name: "TikTok",  ok: r[4] }, { name: "Spotify", ok: r[5] }
+  ]);
+}
+
+function detectAIUnlock() {
+  return Promise.all([
+    cfLoc("chatgpt.com"),
+    cfLoc("claude.ai"),
+    cfLoc("grok.com"),
+    cfLoc("www.perplexity.ai"),
+    probeUnlock("https://gemini.google.com/", "isn't currently available in your country"),
+    probeUnlock("https://copilot.microsoft.com/")
+  ]).then(r => [
+    { name: "ChatGPT", ok: regionOk(r[0]) }, { name: "Claude",  ok: regionOk(r[1]) },
+    { name: "Gemini",  ok: r[4] },           { name: "Copilot", ok: r[5] },
+    { name: "Grok",    ok: regionOk(r[2]) }, { name: "Perplex", ok: regionOk(r[3]) }
+  ]);
+}
+
+// 显示宽度（emoji / 汉字按 2 算），用于两列对齐
+function dw(s) {
+  let w = 0;
+  for (const ch of String(s)) {
+    const c = ch.codePointAt(0);
+    const wide = (c >= 0x1100 && (c <= 0x115f || (c >= 0x2e80 && c <= 0xa4cf) || (c >= 0xac00 && c <= 0xd7a3) || (c >= 0xf900 && c <= 0xfaff) || (c >= 0xfe30 && c <= 0xfe4f) || (c >= 0xff00 && c <= 0xff60) || (c >= 0xffe0 && c <= 0xffe6) || (c >= 0x1f000 && c <= 0x1faff)));
+    w += wide ? 2 : 1;
+  }
+  return w;
+}
+function padW(s, n) { const w = dw(s); return w >= n ? s : s + " ".repeat(n - w); }
+function twoCols(items) {
+  const out = [];
+  for (let i = 0; i < items.length; i += 2) {
+    const a = items[i], b = items[i + 1];
+    let line = padW(a.name, 8) + (a.ok ? "✅" : "🚫");
+    if (b) line += "  " + padW(b.name, 8) + (b.ok ? "✅" : "🚫");
+    out.push(line);
+  }
+  return out;
+}
+
 // ---------- 主流程 ----------
 (async () => {
+  // 解锁检测与 IP 查询并行，不叠加耗时
+  const unlockP = Promise.all([detectMediaUnlock(), detectAIUnlock()]).catch(() => [[], []]);
+
   // Phase 1: 多源并发取出口 IP
   const [ipapi, ipinfo, ipwho, ipsb, ipcfg] = await Promise.all([
     fetchJson(SOURCES.ipapi).then(normIpapi),
@@ -218,7 +311,9 @@ function normIpwho(d) {
   }
   if (cur && typeof cur === "string" && cur !== groupName && !cur.includes("DIRECT")) nodeName = cur;
   // 节点名自带国旗则直接用(不重复加)，回退到策略组名时再补归属国旗
-  if (nodeName === groupName && !/^[\uD83C][\uDDE6-\uDDFF]/.test(nodeName)) nodeName = f + " " + nodeName;
+  if (nodeName === groupName && !/^[\uD83C][\uDDE6-\uDDFF]/.test(nodeName)) {
+    nodeName = flag(main.code || (ipinfo && ipinfo.code) || (ipwho && ipwho.code)) + " " + nodeName;
+  }
 
   // Phase 2: 交叉验证（v4/v6 分组）
   const allIPs = [ipapi && ipapi.ip, ipinfo && ipinfo.ip, ipwho && ipwho.ip, ipsb, ipcfg].filter(Boolean);
@@ -270,11 +365,19 @@ function normIpwho(d) {
     "类型: " + r.type,
     "风险: " + r.risk + " | " + scamDisplay.scoreLabel
   ];
+  // 代理/VPN 与黑名单同一行
   if (scamDisplay.proxyStatus && scamDisplay.proxyStatus !== "API失败") {
-    panelLines.push("代理/VPN: " + scamDisplay.proxyStatus);
+    panelLines.push("代理/VPN: " + (scamDisplay.proxyStatus || "未检测") + " | 黑名单: " + (scamDisplay.blacklisted ? "⚠️ 已收录" : "未收录"));
   }
-  if (scamDisplay.blacklisted) panelLines.push("黑名单: ⚠️ 已收录");
-  else if (scamDisplay.proxyStatus !== "" && scamDisplay.proxyStatus !== "API失败") panelLines.push("黑名单: 未收录");
+
+  // 解锁检测（两列）
+  const unlockRes = await unlockP;
+  const mediaUnlock = unlockRes[0] || [], aiUnlock = unlockRes[1] || [];
+  if (mediaUnlock.length || aiUnlock.length) {
+    panelLines.push("━━━━━━━━━━━━");
+    if (mediaUnlock.length) { panelLines.push("🎬 流媒体解锁"); panelLines.push.apply(panelLines, twoCols(mediaUnlock)); }
+    if (aiUnlock.length) { panelLines.push("🤖 AI 解锁"); panelLines.push.apply(panelLines, twoCols(aiUnlock)); }
+  }
 
   // 通知完整版
   const notifyLines = [
@@ -285,10 +388,11 @@ function normIpwho(d) {
     "AS: " + as,
     "类型: " + r.type,
     "风险: " + r.risk + " | 评分: " + scamDisplay.scoreLabel,
-    "代理/VPN: " + scamDisplay.proxyStatus,
-    "黑名单: " + (scamDisplay.blacklisted ? "⚠️ 已收录" : "未收录"),
-    "数据源: " + (scamDisplay.proxyStatus ? "Scamalytics" : sources)
+    "代理/VPN: " + (scamDisplay.proxyStatus || "未检测") + " | 黑名单: " + (scamDisplay.blacklisted ? "⚠️ 已收录" : "未收录")
   ];
+  if (mediaUnlock.length) notifyLines.push("流媒体: " + mediaUnlock.map(x => x.name + (x.ok ? "✅" : "🚫")).join(" "));
+  if (aiUnlock.length) notifyLines.push("AI: " + aiUnlock.map(x => x.name + (x.ok ? "✅" : "🚫")).join(" "));
+  notifyLines.push("数据源: " + (scamDisplay.proxyStatus ? "Scamalytics" : sources));
   try { $notification.post(META, main.ip + " " + r.risk, notifyLines.join("\n")); } catch (e) {}
 
   // 图标 4 色盾牌跟随风险等级（🔴🟠🟡🟢）
