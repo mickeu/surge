@@ -398,7 +398,7 @@ function maskIP(ip) {
   if (mediaUnlock.length || aiUnlock.length) {
     panelLines.push("━━━━━━━━━━━━");
     if (mediaUnlock.length) { panelLines.push("🎬 流媒体解锁"); panelLines.push.apply(panelLines, twoCols(mediaUnlock)); }
-    if (aiUnlock.length) { panelLines.push("🤖 AI 解锁"); panelLines.push.apply(panelLines, twoCols(aiUnlock)); }
+    if (aiUnlock.length) { panelLines.push("✨ AI 解锁"); panelLines.push.apply(panelLines, twoCols(aiUnlock)); }
   }
 
   // 通知完整版
