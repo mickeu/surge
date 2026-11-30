@@ -259,14 +259,14 @@ function detectAIUnlock() {
 // Surge 面板用比例字体，且连续 ASCII 空格会被折叠。改用 em/en/thin/hair 四种不折叠空白，
 // 按 iOS CoreText 实测的 em 宽度补位：名称列、解锁符号、第二列起点全部固定。
 const SP_EM = "\u2003", SP_EN = "\u2002", SP_TH = "\u2009", SP_HA = "\u200a";
-const W_EM = 0.9844, W_EN = 0.4844, W_TH = 0.125, W_HA = 0.0547;
-const SYM_OK_W = 1.4, SYM_NO_W = 1.4;  // 🟢 / 🚫 实测 advance 均为 1.4em
+const W_EM = 0.9805, W_EN = 0.4805, W_TH = 0.1211, W_HA = 0.0508;
+const SYM_OK_W = 1.4375, SYM_NO_W = 1.4375;  // 🟢 / 🚫 实测 advance 相同
 
 // 12 个名称在系统字体下的实测 em 宽（SF Pro 100pt 实测后归一，非估算）
 const NAME_W = {
-  "Netflix": 2.954, "Disney+": 3.696, "YouTube": 3.889, "Prime": 2.626,
-  "TikTok": 2.937, "Spotify": 3.244, "ChatGPT": 4.125, "Claude": 3.196,
-  "Gemini": 3.172, "Copilot": 3.262, "Grok": 2.184, "Perplex": 3.413
+  "Netflix": 2.926, "Disney+": 3.669, "YouTube": 3.861, "Prime": 2.607,
+  "TikTok": 2.913, "Spotify": 3.217, "ChatGPT": 4.098, "Claude": 3.172,
+  "Gemini": 3.148, "Copilot": 3.234, "Grok": 2.169, "Perplex": 3.385
 };
 
 function charEm(ch) {
@@ -292,19 +292,31 @@ function emOf(s) { let w = 0; for (const ch of String(s)) w += charEm(ch); retur
 
 function nameW(n) { return NAME_W[n] !== undefined ? NAME_W[n] : emOf(n); }
 
-// 从 cur 宽度补到 target 宽度，用四种空白贪心逼近（误差 < 0.05em）
+// 从 cur 宽度补到 target 宽度：四种空白穷举组合取误差最小者（< 0.01em）
+const FILL_UNITS = [[W_EM, SP_EM], [W_EN, SP_EN], [W_TH, SP_TH], [W_HA, SP_HA]];
 function fillTo(cur, target) {
-  let need = target - cur, out = "";
-  const units = [[W_EM, SP_EM], [W_EN, SP_EN], [W_TH, SP_TH], [W_HA, SP_HA]];
-  for (const u of units) {
-    while (need >= u[0] - 1e-4) { out += u[1]; need -= u[0]; }
+  const need = target - cur;
+  if (need <= 0) return "";
+  let best = null, bestErr = 1e9;
+  for (let a = 0; a <= 6; a++) {
+    for (let b = 0; b <= 12; b++) {
+      for (let c = 0; c <= 10; c++) {
+        for (let d = 0; d <= 16; d++) {
+          const w = a * W_EM + b * W_EN + c * W_TH + d * W_HA;
+          if (w > need + 0.02 || w < need - 0.06) continue;
+          const err = Math.abs(need - w);
+          if (err < bestErr) { bestErr = err; best = [a, b, c, d]; }
+        }
+      }
+    }
   }
-  return out;
+  if (!best) return "";
+  return SP_EM.repeat(best[0]) + SP_EN.repeat(best[1]) + SP_TH.repeat(best[2]) + SP_HA.repeat(best[3]);
 }
 
 function twoCols(items) {
-  const NAME_T = 4.3;   // 名称列宽（ChatGPT 4.125 最长）
-  const COL2_T = 6.2;   // 第二列名称起点（4.3 + 符号 1.4 + 间隔 0.5）
+  const NAME_T = 4.25;  // 名称列宽（ChatGPT 4.098 最长）
+  const COL2_T = 6.9;   // 第二列名称起点（4.25 + 符号 1.4375 + 间隔 1.2）
   const out = [];
   for (let i = 0; i < items.length; i += 2) {
     const a = items[i], b = items[i + 1];
