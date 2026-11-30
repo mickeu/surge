@@ -255,23 +255,64 @@ function detectAIUnlock() {
   ]);
 }
 
-// 显示宽度（emoji / 汉字按 2 算），用于两列对齐
-function dw(s) {
-  let w = 0;
-  for (const ch of String(s)) {
-    const c = ch.codePointAt(0);
-    const wide = (c >= 0x1100 && (c <= 0x115f || (c >= 0x2e80 && c <= 0xa4cf) || (c >= 0xac00 && c <= 0xd7a3) || (c >= 0xf900 && c <= 0xfaff) || (c >= 0xfe30 && c <= 0xfe4f) || (c >= 0xff00 && c <= 0xff60) || (c >= 0xffe0 && c <= 0xffe6) || (c >= 0x1f000 && c <= 0x1faff)));
-    w += wide ? 2 : 1;
-  }
-  return w;
+// ---------- 两列对齐 ----------
+// Surge 面板用比例字体，且连续 ASCII 空格会被折叠。改用 em/en/thin/hair 四种不折叠空白，
+// 按 iOS CoreText 实测的 em 宽度补位：名称列、解锁符号、第二列起点全部固定。
+const SP_EM = "\u2003", SP_EN = "\u2002", SP_TH = "\u2009", SP_HA = "\u200a";
+const W_EM = 0.9844, W_EN = 0.4844, W_TH = 0.125, W_HA = 0.0547;
+const SYM_OK_W = 1.2021, SYM_NO_W = 2.2949;  // ✅ / 🚫 实测宽度
+
+// 12 个名称在系统字体下的实测 em 宽（SF Pro 100pt 实测后归一，非估算）
+const NAME_W = {
+  "Netflix": 2.954, "Disney+": 3.696, "YouTube": 3.889, "Prime": 2.626,
+  "TikTok": 2.937, "Spotify": 3.244, "ChatGPT": 4.125, "Claude": 3.196,
+  "Gemini": 3.172, "Copilot": 3.262, "Grok": 2.184, "Perplex": 3.413
+};
+
+function charEm(ch) {
+  const c = ch.codePointAt(0);
+  if (c === 0x2003) return W_EM;
+  if (c === 0x2002) return W_EN;
+  if (c === 0x2009) return W_TH;
+  if (c === 0x200a) return W_HA;
+  if (c === 0x2705) return SYM_OK_W;
+  if (c === 0x1f6ab) return SYM_NO_W;
+  if ((c >= 0x1100 && c <= 0x115f) || (c >= 0x2e80 && c <= 0xa4cf) ||
+      (c >= 0xac00 && c <= 0xd7a3) || (c >= 0xf900 && c <= 0xfaff) ||
+      (c >= 0xfe30 && c <= 0xfe4f) || (c >= 0xff00 && c <= 0xff60)) return 1;
+  if (ch === "W" || ch === "M") return 0.92;
+  if (ch === "m" || ch === "w") return 0.78;
+  if ("iljtfr".indexOf(ch) >= 0) return 0.3;
+  if (ch >= "A" && ch <= "Z") return 0.7;
+  if (ch >= "0" && ch <= "9") return 0.56;
+  if (ch === "+") return 0.6;
+  return 0.5;
 }
-function padW(s, n) { const w = dw(s); return w >= n ? s : s + " ".repeat(n - w); }
+function emOf(s) { let w = 0; for (const ch of String(s)) w += charEm(ch); return w; }
+
+function nameW(n) { return NAME_W[n] !== undefined ? NAME_W[n] : emOf(n); }
+
+// 从 cur 宽度补到 target 宽度，用四种空白贪心逼近（误差 < 0.05em）
+function fillTo(cur, target) {
+  let need = target - cur, out = "";
+  const units = [[W_EM, SP_EM], [W_EN, SP_EN], [W_TH, SP_TH], [W_HA, SP_HA]];
+  for (const u of units) {
+    while (need >= u[0] - 1e-4) { out += u[1]; need -= u[0]; }
+  }
+  return out;
+}
+
 function twoCols(items) {
+  const NAME_T = 4.3;   // 名称列宽（ChatGPT 4.125 最长）
+  const COL2_T = 7.1;   // 第二列名称起点
   const out = [];
   for (let i = 0; i < items.length; i += 2) {
     const a = items[i], b = items[i + 1];
-    let line = padW(a.name, 8) + (a.ok ? "✅" : "🚫");
-    if (b) line += "  " + padW(b.name, 8) + (b.ok ? "✅" : "🚫");
+    let line = a.name + fillTo(nameW(a.name), NAME_T) + (a.ok ? "✅" : "🚫");
+    if (b) {
+      line += fillTo(NAME_T + (a.ok ? SYM_OK_W : SYM_NO_W), COL2_T);
+      line += b.name + fillTo(nameW(b.name), NAME_T) + (b.ok ? "✅" : "🚫");
+    }
     out.push(line);
   }
   return out;
