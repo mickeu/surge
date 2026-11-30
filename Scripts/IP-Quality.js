@@ -234,9 +234,9 @@ function detectMediaUnlock() {
     probeUnlock("https://www.tiktok.com/"),
     probeUnlock("https://open.spotify.com/")
   ]).then(r => [
-    { name: "Netflix", ok: r[0] }, { name: "Disney+", ok: r[1] },
-    { name: "YouTube", ok: r[2] }, { name: "Prime",   ok: r[3] },
-    { name: "TikTok",  ok: r[4] }, { name: "Spotify", ok: r[5] }
+    { name: "Netflix", cn: "奈飞",   ok: r[0] }, { name: "Disney+", cn: "迪士尼", ok: r[1] },
+    { name: "YouTube", cn: "油管",   ok: r[2] }, { name: "Prime",   cn: "亚马逊", ok: r[3] },
+    { name: "TikTok",  cn: "抖音",   ok: r[4] }, { name: "Spotify", cn: "声田",   ok: r[5] }
   ]);
 }
 
@@ -249,85 +249,44 @@ function detectAIUnlock() {
     probeUnlock("https://gemini.google.com/", "isn't currently available in your country"),
     probeUnlock("https://copilot.microsoft.com/")
   ]).then(r => [
-    { name: "ChatGPT", ok: regionOk(r[0]) }, { name: "Claude",  ok: regionOk(r[1]) },
-    { name: "Gemini",  ok: r[4] },           { name: "Copilot", ok: r[5] },
-    { name: "Grok",    ok: regionOk(r[2]) }, { name: "Perplex", ok: regionOk(r[3]) }
+    { name: "ChatGPT", cn: "智聊",   ok: regionOk(r[0]) }, { name: "Claude",  cn: "克劳德", ok: regionOk(r[1]) },
+    { name: "Gemini",  cn: "双子星", ok: r[4] },           { name: "Copilot", cn: "副驾",   ok: r[5] },
+    { name: "Grok",    cn: "格罗克", ok: regionOk(r[2]) }, { name: "Perplex", cn: "困惑",   ok: regionOk(r[3]) }
   ]);
 }
 
 // ---------- 两列对齐 ----------
-// Surge 面板用比例字体，且连续 ASCII 空格会被折叠。改用 em/en/thin/hair 四种不折叠空白，
-// 按 iOS CoreText 实测的 em 宽度补位：名称列、解锁符号、第二列起点全部固定。
-const SP_EM = "\u2003", SP_EN = "\u2002", SP_TH = "\u2009", SP_HA = "\u200a";
-const W_EM = 0.9805, W_EN = 0.4805, W_TH = 0.1211, W_HA = 0.0508;
-const SYM_OK_W = 1.4375, SYM_NO_W = 1.4375;  // 🟢 / 🚫 实测 advance 相同
-
-// 12 个名称在系统字体下的实测 em 宽（SF Pro 100pt 实测后归一，非估算）
-const NAME_W = {
-  "Netflix": 2.926, "Disney+": 3.669, "YouTube": 3.861, "Prime": 2.607,
-  "TikTok": 2.913, "Spotify": 3.217, "ChatGPT": 4.098, "Claude": 3.172,
-  "Gemini": 3.148, "Copilot": 3.234, "Grok": 2.169, "Perplex": 3.385
-};
-
-function charEm(ch) {
-  const c = ch.codePointAt(0);
-  if (c === 0x2003) return W_EM;
-  if (c === 0x2002) return W_EN;
-  if (c === 0x2009) return W_TH;
-  if (c === 0x200a) return W_HA;
-  if (c === 0x1f7e2) return SYM_OK_W;
-  if (c === 0x1f6ab) return SYM_NO_W;
-  if ((c >= 0x1100 && c <= 0x115f) || (c >= 0x2e80 && c <= 0xa4cf) ||
-      (c >= 0xac00 && c <= 0xd7a3) || (c >= 0xf900 && c <= 0xfaff) ||
-      (c >= 0xfe30 && c <= 0xfe4f) || (c >= 0xff00 && c <= 0xff60)) return 1;
-  if (ch === "W" || ch === "M") return 0.92;
-  if (ch === "m" || ch === "w") return 0.78;
-  if ("iljtfr".indexOf(ch) >= 0) return 0.3;
-  if (ch >= "A" && ch <= "Z") return 0.7;
-  if (ch >= "0" && ch <= "9") return 0.56;
-  if (ch === "+") return 0.6;
-  return 0.5;
+// 面板是比例字体，英文名宽度随字母变化，空格/细空白补不齐（真机实测差 5px）。
+// 改用中文名：汉字与全角空格在 CJK 字体里严格等宽，列宽恒为 3 个汉字。
+const CELL = 3;
+const GAP = "\u3000\u3000\u3000";
+function cnCell(sname) {
+  const arr = Array.from(String(sname));
+  const pad = CELL - arr.length;
+  return arr.join("") + (pad > 0 ? "\u3000".repeat(pad) : "");
 }
-function emOf(s) { let w = 0; for (const ch of String(s)) w += charEm(ch); return w; }
-
-function nameW(n) { return NAME_W[n] !== undefined ? NAME_W[n] : emOf(n); }
-
-// 从 cur 宽度补到 target 宽度：四种空白穷举组合取误差最小者（< 0.01em）
-const FILL_UNITS = [[W_EM, SP_EM], [W_EN, SP_EN], [W_TH, SP_TH], [W_HA, SP_HA]];
-function fillTo(cur, target) {
-  const need = target - cur;
-  if (need <= 0) return "";
-  let best = null, bestErr = 1e9;
-  for (let a = 0; a <= 6; a++) {
-    for (let b = 0; b <= 12; b++) {
-      for (let c = 0; c <= 10; c++) {
-        for (let d = 0; d <= 16; d++) {
-          const w = a * W_EM + b * W_EN + c * W_TH + d * W_HA;
-          if (w > need + 0.02 || w < need - 0.06) continue;
-          const err = Math.abs(need - w);
-          if (err < bestErr) { bestErr = err; best = [a, b, c, d]; }
-        }
-      }
-    }
-  }
-  if (!best) return "";
-  return SP_EM.repeat(best[0]) + SP_EN.repeat(best[1]) + SP_TH.repeat(best[2]) + SP_HA.repeat(best[3]);
-}
-
 function twoCols(items) {
-  const NAME_T = 4.25;  // 名称列宽（ChatGPT 4.098 最长）
-  const COL2_T = 6.9;   // 第二列名称起点（4.25 + 符号 1.4375 + 间隔 1.2）
   const out = [];
   for (let i = 0; i < items.length; i += 2) {
     const a = items[i], b = items[i + 1];
-    let line = a.name + fillTo(nameW(a.name), NAME_T) + (a.ok ? "🟢" : "🚫");
-    if (b) {
-      line += fillTo(NAME_T + (a.ok ? SYM_OK_W : SYM_NO_W), COL2_T);
-      line += b.name + fillTo(nameW(b.name), NAME_T) + (b.ok ? "🟢" : "🚫");
-    }
+    let line = cnCell(a.cn || a.name) + (a.ok ? "🟢" : "🚫");
+    if (b) line += GAP + cnCell(b.cn || b.name) + (b.ok ? "🟢" : "🚫");
     out.push(line);
   }
   return out;
+}
+
+// ---------- IP 打码（面板与通知都只显示打码后的地址） ----------
+function maskIP(ip) {
+  if (!ip) return ip;
+  const t = String(ip);
+  if (t.indexOf(":") >= 0) {
+    const p = t.split(":");
+    return p.slice(0, 2).join(":") + ":**:****";
+  }
+  const p = t.split(".");
+  if (p.length === 4) return p[0] + ".***.***." + p[3];
+  return t;
 }
 
 // ---------- 主流程 ----------
@@ -411,7 +370,7 @@ function twoCols(items) {
   // 面板详细版
   const panelLines = [
     "策略组: " + groupName,
-    "IP: " + main.ip + ipMismatch,
+    "IP: " + maskIP(main.ip) + ipMismatch,
     "归属: " + f + loc + (code ? " (" + code + ")" : ""),
     "ISP: " + isp,
     "AS: " + as,
@@ -435,7 +394,7 @@ function twoCols(items) {
   // 通知完整版
   const notifyLines = [
     "策略组: " + groupName,
-    "IP: " + main.ip + ipMismatch,
+    "IP: " + maskIP(main.ip) + ipMismatch,
     "归属: " + f + loc + (code ? " (" + code + ")" : ""),
     "ISP: " + isp,
     "AS: " + as,
