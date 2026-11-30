@@ -260,7 +260,7 @@ function detectAIUnlock() {
 // 按 iOS CoreText 实测的 em 宽度补位：名称列、解锁符号、第二列起点全部固定。
 const SP_EM = "\u2003", SP_EN = "\u2002", SP_TH = "\u2009", SP_HA = "\u200a";
 const W_EM = 0.9844, W_EN = 0.4844, W_TH = 0.125, W_HA = 0.0547;
-const SYM_OK_W = 1.2021, SYM_NO_W = 2.2949;  // ✅ / 🚫 实测宽度
+const SYM_OK_W = 1.4, SYM_NO_W = 1.4;  // 🟢 / 🚫 实测 advance 均为 1.4em
 
 // 12 个名称在系统字体下的实测 em 宽（SF Pro 100pt 实测后归一，非估算）
 const NAME_W = {
@@ -275,7 +275,7 @@ function charEm(ch) {
   if (c === 0x2002) return W_EN;
   if (c === 0x2009) return W_TH;
   if (c === 0x200a) return W_HA;
-  if (c === 0x2705) return SYM_OK_W;
+  if (c === 0x1f7e2) return SYM_OK_W;
   if (c === 0x1f6ab) return SYM_NO_W;
   if ((c >= 0x1100 && c <= 0x115f) || (c >= 0x2e80 && c <= 0xa4cf) ||
       (c >= 0xac00 && c <= 0xd7a3) || (c >= 0xf900 && c <= 0xfaff) ||
@@ -304,14 +304,14 @@ function fillTo(cur, target) {
 
 function twoCols(items) {
   const NAME_T = 4.3;   // 名称列宽（ChatGPT 4.125 最长）
-  const COL2_T = 7.1;   // 第二列名称起点
+  const COL2_T = 6.2;   // 第二列名称起点（4.3 + 符号 1.4 + 间隔 0.5）
   const out = [];
   for (let i = 0; i < items.length; i += 2) {
     const a = items[i], b = items[i + 1];
-    let line = a.name + fillTo(nameW(a.name), NAME_T) + (a.ok ? "✅" : "🚫");
+    let line = a.name + fillTo(nameW(a.name), NAME_T) + (a.ok ? "🟢" : "🚫");
     if (b) {
       line += fillTo(NAME_T + (a.ok ? SYM_OK_W : SYM_NO_W), COL2_T);
-      line += b.name + fillTo(nameW(b.name), NAME_T) + (b.ok ? "✅" : "🚫");
+      line += b.name + fillTo(nameW(b.name), NAME_T) + (b.ok ? "🟢" : "🚫");
     }
     out.push(line);
   }
@@ -431,8 +431,8 @@ function twoCols(items) {
     "风险: " + r.risk + " | 评分: " + scamDisplay.scoreLabel,
     "代理/VPN: " + (scamDisplay.proxyStatus || "未检测") + " | 黑名单: " + (scamDisplay.blacklisted ? "⚠️ 已收录" : "未收录")
   ];
-  if (mediaUnlock.length) notifyLines.push("流媒体: " + mediaUnlock.map(x => x.name + (x.ok ? "✅" : "🚫")).join(" "));
-  if (aiUnlock.length) notifyLines.push("AI: " + aiUnlock.map(x => x.name + (x.ok ? "✅" : "🚫")).join(" "));
+  if (mediaUnlock.length) notifyLines.push("流媒体: " + mediaUnlock.map(x => x.name + (x.ok ? "🟢" : "🚫")).join(" "));
+  if (aiUnlock.length) notifyLines.push("AI: " + aiUnlock.map(x => x.name + (x.ok ? "🟢" : "🚫")).join(" "));
   notifyLines.push("数据源: " + (scamDisplay.proxyStatus ? "Scamalytics" : sources));
   try { $notification.post(META, main.ip + " " + r.risk, notifyLines.join("\n")); } catch (e) {}
 
