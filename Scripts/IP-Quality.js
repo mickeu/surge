@@ -279,8 +279,8 @@ function twoCols(items) {
   const out = [];
   for (let i = 0; i < items.length; i += 2) {
     const a = items[i], b = items[i + 1];
-    let line = a.name + (PAD[a.name] || "") + (a.ok ? "\u{1F7E2}" : "\u{1F6AB}");
-    if (b) line += GAP + b.name + (PAD[b.name] || "") + (b.ok ? "\u{1F7E2}" : "\u{1F6AB}");
+    let line = a.name + (PAD[a.name] || "") + (a.ok ? "\u{1F331}" : "\u{1F6AB}");
+    if (b) line += GAP + b.name + (PAD[b.name] || "") + (b.ok ? "\u{1F331}" : "\u{1F6AB}");
     out.push(line);
   }
   return out;
@@ -397,7 +397,7 @@ function maskIP(ip) {
   const mediaUnlock = unlockRes[0] || [], aiUnlock = unlockRes[1] || [];
   if (mediaUnlock.length || aiUnlock.length) {
     panelLines.push("━━━━━━━━━━━━");
-    if (mediaUnlock.length) { panelLines.push("🎬 流媒体解锁"); panelLines.push.apply(panelLines, twoCols(mediaUnlock)); }
+    if (mediaUnlock.length) { panelLines.push("💿 媒体解锁"); panelLines.push.apply(panelLines, twoCols(mediaUnlock)); }
     if (aiUnlock.length) { panelLines.push("✨ AI 解锁"); panelLines.push.apply(panelLines, twoCols(aiUnlock)); }
   }
 
@@ -412,8 +412,8 @@ function maskIP(ip) {
     "风险: " + r.risk + " | 评分: " + scamDisplay.scoreLabel,
     "代理/VPN: " + (scamDisplay.proxyStatus || "未检测") + " | 黑名单: " + (scamDisplay.blacklisted ? "⚠️ 已收录" : "未收录")
   ];
-  if (mediaUnlock.length) notifyLines.push("流媒体: " + mediaUnlock.map(x => x.name + (x.ok ? "🟢" : "🚫")).join(" "));
-  if (aiUnlock.length) notifyLines.push("AI: " + aiUnlock.map(x => x.name + (x.ok ? "🟢" : "🚫")).join(" "));
+  if (mediaUnlock.length) notifyLines.push("流媒体: " + mediaUnlock.map(x => x.name + (x.ok ? "🌱" : "🚫")).join(" "));
+  if (aiUnlock.length) notifyLines.push("AI: " + aiUnlock.map(x => x.name + (x.ok ? "🌱" : "🚫")).join(" "));
   notifyLines.push("数据源: " + (scamDisplay.proxyStatus ? "Scamalytics" : sources));
   try { $notification.post(META, main.ip + " " + r.risk, notifyLines.join("\n")); } catch (e) {}
 
