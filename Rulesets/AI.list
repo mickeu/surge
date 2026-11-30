@@ -9,7 +9,6 @@ DOMAIN,antigravity.googleapis.com
 DOMAIN,api3.siftscience.com
 DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
-DOMAIN,bag.itunes.apple.com
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,cdn.usefathom.com
@@ -34,7 +33,6 @@ DOMAIN,pplx-res.cloudinary.com
 DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,production.museai.com
 DOMAIN,robinfrontend-pa.googleapis.com
-DOMAIN,sandbox.itunes.apple.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,signaler-pa.googleapis.com
 DOMAIN,static.cloudflareinsights.com
@@ -184,7 +182,6 @@ DOMAIN-SUFFIX,llamameta.net
 DOMAIN-SUFFIX,lmstudio.ai
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
-DOMAIN-SUFFIX,ls.apple.com
 DOMAIN-SUFFIX,magnific.com
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manuscdn.com
@@ -233,14 +230,12 @@ DOMAIN-SUFFIX,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,production-copilot-host-westus.webpubsub.azure.com
-DOMAIN-SUFFIX,push.apple.com
 DOMAIN-SUFFIX,qoder.com
 DOMAIN-SUFFIX,replicate.com
 DOMAIN-SUFFIX,runwayml.com
 DOMAIN-SUFFIX,segment.io
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,sider.ai
-DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,statsigapi.net
@@ -261,7 +256,6 @@ DOMAIN-SUFFIX,windsurf.build
 DOMAIN-SUFFIX,windsurf.com
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,xkiro.com
-DOMAIN-SUFFIX,xp.apple.com
 DOMAIN-SUFFIX,youmind.ai
 DOMAIN-SUFFIX,youmind.com
 DOMAIN-SUFFIX,youmind.site

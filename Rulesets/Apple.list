@@ -979,3 +979,9 @@ IP-CIDR,65.199.22.0/23,no-resolve
 IP-CIDR6,2403:300::/32,no-resolve
 IP-CIDR6,2620:149::/32,no-resolve
 IP-CIDR6,2a01:b740::/32,no-resolve
+DOMAIN,bag.itunes.apple.com
+DOMAIN,sandbox.itunes.apple.com
+DOMAIN-SUFFIX,ls.apple.com
+DOMAIN-SUFFIX,push.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN-SUFFIX,xp.apple.com
