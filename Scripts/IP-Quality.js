@@ -273,6 +273,7 @@ const PAD = {
   "Perplex": "\u2009\u2009\u2009\u2009\u2009\u2009\u200a\u200a\u200a\u200a\u200a",
   "Grok": "\u2003\u2009\u2009\u2009\u2009\u2009\u2009\u2009\u2009\u200a\u200a\u200a\u200a\u200a\u200a",
 };
+const CAL_MODE = true;              // 标定完成后改 false
 const GAP = "\u3000\u3000\u3000";   // 两列之间 3 个全角空格
 
 function twoCols(items) {
@@ -399,6 +400,14 @@ function maskIP(ip) {
     panelLines.push("━━━━━━━━━━━━");
     if (mediaUnlock.length) { panelLines.push("🎬 流媒体解锁"); panelLines.push.apply(panelLines, twoCols(mediaUnlock)); }
     if (aiUnlock.length) { panelLines.push("🤖 AI 解锁"); panelLines.push.apply(panelLines, twoCols(aiUnlock)); }
+    // 临时标定标尺：全角竖线之间是 1.02em，量出每个名称的真实 em 宽后整行删掉
+    if (CAL_MODE) {
+      panelLines.push("━━━━━━━━━━━━");
+      panelLines.push("📏 口径标定（截图给 R，随后移除）");
+      for (const key of Object.keys(PAD)) {
+        panelLines.push("\uFF5C" + key + "\uFF5C\uFF5C\uFF5C\uFF5C\uFF5C\uFF5C\uFF5C\uFF5C\uFF5C\uFF5C");
+      }
+    }
   }
 
   // 通知完整版
