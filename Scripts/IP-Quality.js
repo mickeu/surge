@@ -256,21 +256,31 @@ function detectAIUnlock() {
 }
 
 // ---------- 两列对齐 ----------
-// 面板是比例字体，英文名宽度随字母变化，空格/细空白补不齐（真机实测差 5px）。
-// 改用中文名：汉字与全角空格在 CJK 字体里严格等宽，列宽恒为 3 个汉字。
-const CELL = 3;
-const GAP = "\u3000\u3000\u3000";
-function cnCell(sname) {
-  const arr = Array.from(String(sname));
-  const pad = CELL - arr.length;
-  return arr.join("") + (pad > 0 ? "\u3000".repeat(pad) : "");
-}
+// Surge 面板是比例字体（连空格都会被折叠），英文名的渲染宽度无法用公式推算。
+// 这 12 个填充串是拿真机截图反标定出来的：GreenDot 位置 → 每个名称的实际 em 宽 → 补齐到 4.50em。
+// 换字号或改名字必须重新标定，否则会错位。
+const PAD = {
+  "Netflix": "\u2009\u2009\u2009\u2009\u2009\u2009\u2009\u2009\u2009\u200a\u200a\u200a\u200a\u200a",
+  "Disney+": "\u2002\u200a\u200a",
+  "YouTube": "\u2009\u200a\u200a\u200a\u200a\u200a\u200a",
+  "Prime": "\u2002\u2002\u2002\u2009\u2009",
+  "TikTok": "\u2002\u2002\u2009\u200a\u200a\u200a\u200a\u200a\u200a\u200a",
+  "Spotify": "\u2009\u2009\u2009\u2009\u2009\u2009\u200a\u200a\u200a\u200a\u200a\u200a",
+  "ChatGPT": "\u200a\u200a\u200a\u200a",
+  "Claude": "\u2002\u2009\u2009\u2009\u200a\u200a\u200a\u200a\u200a",
+  "Gemini": "\u2002\u2009\u2009\u200a\u200a\u200a\u200a\u200a\u200a\u200a\u200a\u200a",
+  "Copilot": "\u2002\u2009\u2009\u2009\u2009\u200a",
+  "Perplex": "\u2002\u200a\u200a\u200a\u200a\u200a\u200a\u200a\u200a",
+  "Grok": "\u2002\u2002\u2009\u2009\u2009\u2009\u2009\u2009\u2009\u2009\u2009\u200a",
+};
+const GAP = "\u3000\u3000\u3000";   // 两列之间 3 个全角空格
+
 function twoCols(items) {
   const out = [];
   for (let i = 0; i < items.length; i += 2) {
     const a = items[i], b = items[i + 1];
-    let line = cnCell(a.cn || a.name) + (a.ok ? "🟢" : "🚫");
-    if (b) line += GAP + cnCell(b.cn || b.name) + (b.ok ? "🟢" : "🚫");
+    let line = a.name + (PAD[a.name] || "") + (a.ok ? "\u{1F7E2}" : "\u{1F6AB}");
+    if (b) line += GAP + b.name + (PAD[b.name] || "") + (b.ok ? "\u{1F7E2}" : "\u{1F6AB}");
     out.push(line);
   }
   return out;
