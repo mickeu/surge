@@ -1,10 +1,6 @@
 # NAME: Direct
 # 国内直连（ChinaMax + 局域网 + 媒体 + ASN.China）
 # 内网域名与局域网服务；保留在现有 Direct 规则集中
-DOMAIN,local.adguard.org
-DOMAIN,localhost.weixin.qq.com
-DOMAIN,localhost.work.weixin.qq.com
-DOMAIN,oasisauth.h3c.com
 DOMAIN-SUFFIX,kis.v2.scr.kaspersky-labs.com
 DOMAIN-SUFFIX,tplogin.cn
 DOMAIN-SUFFIX,corp
@@ -24441,7 +24437,6 @@ DOMAIN-SUFFIX,congzao.com
 DOMAIN-SUFFIX,congzhi.com
 DOMAIN-SUFFIX,conhagroup.com
 DOMAIN-SUFFIX,conlerpharm.com
-DOMAIN-SUFFIX,connectivitycheck.gstatic.com
 DOMAIN-SUFFIX,conodmedical.com
 DOMAIN-SUFFIX,conoha.vip
 DOMAIN-SUFFIX,conpak.com
