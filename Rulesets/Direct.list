@@ -1,5 +1,20 @@
 # NAME: Direct
 # 国内直连（ChinaMax + 局域网 + 媒体 + ASN.China）
+# 内网域名与局域网服务；保留在现有 Direct 规则集中
+DOMAIN,local.adguard.org
+DOMAIN,localhost.weixin.qq.com
+DOMAIN,localhost.work.weixin.qq.com
+DOMAIN,oasisauth.h3c.com
+DOMAIN-SUFFIX,kis.v2.scr.kaspersky-labs.com
+DOMAIN-SUFFIX,tplogin.cn
+DOMAIN-SUFFIX,corp
+DOMAIN-SUFFIX,home
+DOMAIN-SUFFIX,internal
+DOMAIN-SUFFIX,intranet
+DOMAIN-SUFFIX,lan
+DOMAIN-SUFFIX,local
+DOMAIN-SUFFIX,localhost
+DOMAIN-SUFFIX,private
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,14033.live.streamtheworld.com
 DOMAIN,156zy.suyunbo.tv
@@ -120596,7 +120611,6 @@ IP-CIDR,196.58.67.0/24,no-resolve
 IP-CIDR,198.11.128.0/18,no-resolve
 IP-CIDR,198.145.146.0/24,no-resolve
 IP-CIDR,198.175.100.0/22,no-resolve
-IP-CIDR,198.18.0.0/15,no-resolve
 IP-CIDR,198.20.172.16/28,no-resolve
 IP-CIDR,198.200.33.240/28,no-resolve
 IP-CIDR,198.208.112.0/23,no-resolve
