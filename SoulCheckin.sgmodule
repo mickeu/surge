@@ -1,0 +1,17 @@
+#!name=Soul 自动签到
+#!desc=捕获一次真实签到请求后每日自动重放；含面板手动执行
+#!author=mickeu
+#!category=mickeu
+
+[Rule]
+DOMAIN-SUFFIX,soulapp.cn,DIRECT
+
+[MITM]
+hostname = %APPEND% api-user.soulapp.cn, api-a.soulapp.cn
+
+[Script]
+soul_sign_capture = type=http-request, pattern=^https?://api-(user|a)\.soulapp\.cn/increase/sign/(signGift|operationSignGift), script-path=https://raw.githubusercontent.com/mickeu/surge/main/scripts/soul_sign_capture.js, requires-body=true, max-size=262144, timeout=15, binary-body-mode=true
+soul_sign_cron = type=cron, cronexp=5 8 * * *, script-path=https://raw.githubusercontent.com/mickeu/surge/main/scripts/soul_sign_run.js, wake-system=true, timeout=30
+
+[Panel]
+Soul 签到 = script-name=soul_sign_run, title-color=#FFFFFF, content-color=#FFFFFF, icon=checkmark.seal.fill, background-color=#2C2C2E
