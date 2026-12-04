@@ -7,10 +7,10 @@
 DOMAIN-SUFFIX,soulapp.cn,DIRECT
 
 [MITM]
-hostname = %APPEND% api-user.soulapp.cn, api-a.soulapp.cn
+hostname = %APPEND% api-user.soulapp.cn, api-a.soulapp.cn, api.soulapp.cn, api-play.soulapp.cn, api-ucc.soulapp.cn, soul-permanent.soulapp.cn, app.soulapp.cn
 
 [Script]
-soul_sign_capture = type=http-request, pattern=^https?://api-(user|a)\.soulapp\.cn/increase/sign/(signGift|operationSignGift), script-path=https://raw.githubusercontent.com/mickeu/surge/main/scripts/soul_sign_capture.js, requires-body=true, max-size=262144, timeout=15, binary-body-mode=true
+soul_sign_capture = type=http-request, pattern=^https?://[^/]*soulapp\.cn/.*(sign|task|gift|reward|checkin), script-path=https://raw.githubusercontent.com/mickeu/surge/main/scripts/soul_sign_capture.js, requires-body=true, max-size=262144, timeout=15, binary-body-mode=true
 soul_sign_cron = type=cron, cronexp=5 8 * * *, script-path=https://raw.githubusercontent.com/mickeu/surge/main/scripts/soul_sign_run.js, wake-system=true, timeout=30
 
 [Panel]
