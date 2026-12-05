@@ -607,12 +607,6 @@ function render() {
         ""
     ];
 
-    var tsLines = tailscaleLines();
-    for (var i = 0; i < tsLines.length; i++) {
-        lines.push(tsLines[i]);
-    }
-
-    lines.push("");
     lines.push("Surge " + version + " · Build " + build);
 
     var iconName = "speedometer";
@@ -672,8 +666,7 @@ function loadMetrics() {
                 } else {
                     metricsError = err2;
                 }
-                armWatchdog();
-                loadRuntime(render);
+                render();
             });
             return;
         }
@@ -682,8 +675,7 @@ function loadMetrics() {
         } else {
             metricsBody = body;
         }
-        armWatchdog();
-        loadRuntime(render);
+        render();
     });
 }
 
