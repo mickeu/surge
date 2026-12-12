@@ -1,0 +1,28 @@
+# NAME: IPCheck
+# MAINTAINER: mickeu
+# UPDATED: 2026-11-29
+DOMAIN,api.ip.sb
+DOMAIN,ip.cn
+DOMAIN,ip.me
+DOMAIN,ip.skk.moe
+DOMAIN,ip111.cn
+DOMAIN,ipinfo.io
+DOMAIN,myip.ipip.net
+DOMAIN-SUFFIX,2ip.io
+DOMAIN-SUFFIX,ident.me
+DOMAIN-SUFFIX,ifconfig.co
+DOMAIN-SUFFIX,ifconfig.me
+DOMAIN-SUFFIX,ip-api.com
+DOMAIN-SUFFIX,ip125.com
+DOMAIN-SUFFIX,ipcheck.ing
+DOMAIN-SUFFIX,ipdata.co
+DOMAIN-SUFFIX,iplocation.io
+DOMAIN-SUFFIX,iplocation.net
+DOMAIN-SUFFIX,ipqualityscore.com
+DOMAIN-SUFFIX,ipwho.is
+DOMAIN-SUFFIX,ipwhois.io
+DOMAIN-SUFFIX,myip.com
+DOMAIN-SUFFIX,ping0.cc
+DOMAIN-SUFFIX,scamalytics.com
+DOMAIN-SUFFIX,whatismyipaddress.com
+DOMAIN-SUFFIX,whatsmyip.org

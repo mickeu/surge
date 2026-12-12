@@ -1,0 +1,11 @@
+#!name=Reloc Anti-Snapback
+#!desc=Block Apple / AMap Wi-Fi+Cell location verification (gs-loc, gsp-ssl, bluedot) so long-distance virtual GPS stays put without breaking Apple Maps.
+#!author=mickeu
+#!category=mickeu
+
+[Rule]
+DOMAIN,gs-loc.apple.com,REJECT
+DOMAIN,gs-loc-cn.apple.com,REJECT
+DOMAIN,gsp-ssl.ls.apple.com,REJECT
+DOMAIN,bluedot.is.autonavi.com,REJECT
+DOMAIN,bluedot.is.autonavi.com.gds.alibabadns.com,REJECT
