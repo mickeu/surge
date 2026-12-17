@@ -276,9 +276,6 @@ IP-CIDR,17.249.0.0/16,no-resolve
 IP-CIDR,17.252.0.0/16,no-resolve
 IP-CIDR,2604:f20::/32,no-resolve
 IP-CIDR,2607:6bc0::/32,no-resolve
-IP-ASN,20473,no-resolve
-IP-ASN,399358,no-resolve
-IP-ASN,401518,no-resolve
 
 # ---------------- Meta 全家桶（来自 xxzhil/loon Muse.plugin，2026-12-02） ----------------
 # Facebook / Instagram / Messenger / WhatsApp / Threads / Meta AI / Oculus / Workplace / 开发者平台 / CDN
