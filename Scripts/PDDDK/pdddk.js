@@ -14,6 +14,7 @@ Surge 模块：拼多多打卡.sgmodule
   notify     1 开启通知（默认）/ 0 静默
   skip_draw  1 抽奖日跳过（默认）/ 0 自动抽奖一次
   dry_run    1 只查询不打卡（演练）/ 0 正常打卡（默认）
+  cookie_enabled  1 开启抓 CK（默认）/ 0 关闭（命中直接放行，不写状态）
 
 首次使用：打开拼多多 → 百亿补贴会员打卡页一次，自动捕获 CK。
 */
@@ -84,6 +85,7 @@ function pddFlag(name, dflt) {
 const PDD_NOTIFY = pddFlag("notify", true);
 const PDD_SKIP_DRAW = pddFlag("skip_draw", true);
 const PDD_DRY_RUN = pddFlag("dry_run", false);
+const PDD_CAPTURE = pddFlag("cookie_enabled", true);
 
 function pddHeader(headers, name) {
     const keys = Object.keys(headers || {});
@@ -478,10 +480,12 @@ function pddToday() {
 const pddIsRequest = typeof $request !== "undefined" && $request !== null;
 
 if (pddIsRequest) {
-    try {
-        pddCaptureRequest($request);
-    } catch (e) {
-        pddLog("hook 异常：" + pddError(e));
+    if (PDD_CAPTURE) {
+        try {
+            pddCaptureRequest($request);
+        } catch (e) {
+            pddLog("hook 异常：" + pddError(e));
+        }
     }
     $done({});
 } else {
