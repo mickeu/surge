@@ -1,5 +1,6 @@
 #!name=蛋蛋不语VIP解锁
 #!desc=蛋蛋不语 - 解锁会员（1.0.2 起主后端改用 https://supabase.opengl.top/，备用 sb.danboxingqiu.cn，故同时覆盖 IP 与两个域名）
+#!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/VIP.png
 #!author=mickeu
 #!category=mickeu
 

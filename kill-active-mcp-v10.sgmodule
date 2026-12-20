@@ -1,5 +1,6 @@
 #!name=打断连接 (MCP)
 #!desc=通过 Surge 内置 MCP 管理连接：定时/面板/请求/网络变化四种打断，外加链路卡住自动重连。支持 RULE、EXCLUDE、POLICY 三层筛选，DRY 试跑，MAX 上限，分场景通知
+#!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Reject.png
 #!author=mickeu
 #!category=mickeu
 #!arguments=PANEL_NAME:打断连接(MCP),REQ_NAME:请求打断连接(MCP),CRON_NAME:自动打断连接(MCP),CRON_EXP:*/30 * * * *,CRON_WAKE_SYSTEM:0,EVENT_NAME:网络变化打断连接(MCP),EVENT_MODE:offline,EVENT_COOLDOWN:60,HEALTH_NAME:卡住自动重连(MCP),HEALTH_EXP:*/10 * * * *,HEALTH_URL:http://captive.apple.com/hotspot-detect.html,HEALTH_FAILS:2,HEALTH_TIMEOUT:5,HEALTH_RECONNECT:1,RULE:.*,EXCLUDE:^$,POLICY:.*,KILL_ALL:0,DRY:0,MAX:200,ENGINE:auto,NOTIFY:1,NOTIFY_CRON:1,NOTIFY_EVENT:1,NOTIFY_REQ:1,NOTIFY_HEALTH:1,DISMISS:2,ICON:xmark.circle,ICON-COLOR:#C5424A,SCRIPT_URL:https://raw.githubusercontent.com/mickeu/surge/main/Scripts/kill-active-mcp-v6.js,TIMEOUT:15,PANEL_INTERVAL:30
