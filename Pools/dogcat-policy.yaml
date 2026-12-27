@@ -1,0 +1,102 @@
+schema-version: 1
+
+groups:
+  proxy:
+    name: PROXY
+    type: select
+    category: 地区
+    icon: https://iili.io/Kb9Iauj.png
+    include-all: true
+    filter: 'Oracle|STARLINK|新加坡家宽|phoenix'
+    members:
+      - us
+      - sg
+
+  aigc:
+    name: AIGC
+    type: select
+    category: 社交
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple_Intelligence.png
+    include-all: true
+    filter: 'Oracle|STARLINK|新加坡家宽'
+
+  telegram:
+    name: Telegram
+    type: smart
+    category: 社交
+    icon: https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Telegram_05.png
+    include-all: true
+    filter: 'Oracle|STARLINK|新加坡家宽'
+
+  apple: select, direct, proxy, uk, us, jp, sg, name=Apple, category=网络, icon=https://www.imgccc.com/2026/02/24/1347606a6d893.png
+  microsoft: select, direct, proxy, uk, us, jp, sg, name=Microsoft, category=网络, icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Windows.png
+  game: select, direct, proxy, uk, us, jp, sg, name=Game, category=网络, icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Round_Robin_1.png
+  global-media: select, uk, us, jp, sg, name=GlobalMedia, category=网络, icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ForeignMedia.png
+
+  youtube:
+    name: YouTube
+    type: smart
+    category: 媒体
+    icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/YouTube.png
+    include-all: true
+    filter: 'Oracle|STARLINK|新加坡家宽'
+
+  spotify:
+    name: Spotify
+    type: smart
+    category: 媒体
+    icon: https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Spotify_03.png
+    include-all: true
+    filter: (🇺🇸)|(美国)|(States)|(US)
+    exclude-filter: CF-Worker
+    url: https://connectivitycheck.gstatic.com/generate_204
+
+  uk:
+    name: 🇬🇧英国节点
+    type: smart
+    category: 地区
+    icon: https://iili.io/KQXYSGR.png
+    include-all: true
+    filter: (🇬🇧)|(英国)|(United Kingdom)|(UK)|(Britain)
+    exclude-filter: Oracle|STARLINK|新加坡家宽|美国-Wuyi|phoenix-666|CF-Worker
+    url: https://connectivitycheck.gstatic.com/generate_204
+
+  us:
+    name: 🇺🇸美国节点
+    type: smart
+    category: 地区
+    icon: https://iili.io/FaAug7s.png
+    include-all: true
+    filter: (🇺🇸)|(美国)|(States)|(US)
+    exclude-filter: CF-Worker
+    url: https://connectivitycheck.gstatic.com/generate_204
+
+  jp:
+    name: 🇯🇵日本节点
+    type: smart
+    category: 地区
+    icon: https://iili.io/Fa5AnTb.png
+    include-all: true
+    filter: (🇯🇵)|(日本)|(Japan)|(JP)
+    exclude-filter: Oracle|STARLINK|新加坡家宽|美国-Wuyi|phoenix-666|CF-Worker
+    url: https://connectivitycheck.gstatic.com/generate_204
+
+  sg:
+    name: 🇭🇰香港节点
+    type: smart
+    category: 地区
+    icon: https://iili.io/FaAI3Bt.png
+    include-all: true
+    filter: (🇭🇰)|(香港)|(Hong Kong)|(HK)
+    exclude-filter: Oracle|STARLINK|新加坡家宽|美国-Wuyi|phoenix-666|CF-Worker
+    url: https://connectivitycheck.gstatic.com/generate_204
+
+  tw:
+    name: 🇨🇳台湾节点
+    type: smart
+    category: 地区
+    icon: https://iili.io/KBona4t.png
+    include-all: true
+    filter: (🇹🇼)|(台湾)|(Tai)|(TW)
+    exclude-filter: Oracle|STARLINK|新加坡家宽|美国-Wuyi|phoenix-666|CF-Worker
+    url: https://connectivitycheck.gstatic.com/generate_204
