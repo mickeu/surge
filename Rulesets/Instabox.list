@@ -1,4 +1,0 @@
-# NAME: Instabox
-# Instabox 云电脑 SSH 网关（公网直连，不走代理）
-DOMAIN,ssh.instabox.sh
-IP-CIDR,34.215.27.177/32
