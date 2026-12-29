@@ -127722,3 +127722,7 @@ IP-ASN,9819,no-resolve
 IP-ASN,9886,no-resolve
 IP-ASN,9929,no-resolve
 IP-ASN,9939,no-resolve
+
+# Instabox 云电脑 SSH（公网直连，不走代理）
+DOMAIN,ssh.instabox.sh
+IP-CIDR,34.215.27.177/32
