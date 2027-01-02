@@ -400,3 +400,6 @@ IP-CIDR,74.119.76.0/22,no-resolve
 IP-CIDR,185.89.216.0/23,no-resolve
 IP-CIDR,185.89.218.0/23,no-resolve
 IP-CIDR6,2a03:2880::/32,no-resolve
+
+// solare-vps SSH 入口走 AIGC 组（VPS 公网，Minis 电脑条目专用）
+IP-CIDR,140.245.52.38/32,no-resolve
